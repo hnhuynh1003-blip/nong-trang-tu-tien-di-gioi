@@ -552,3 +552,14 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Đề xuất mạng lưới địa điểm: Thành Hợp Lưu, Trấn Bờ Cao, Bến Tam Triều, Sơn Từ Đầu Nguồn, Đại Tự Mùa Gặt, Hải Miếu Người Trở Về, Rừng Giới Hạn, Đầm Cổ, Di Tích Bậc Nước, Cổ Đạo Qua Núi, phân viện/đạo trường và trạm khảo sát linh thực.
 - Phân định cách mỗi địa điểm có thể phục vụ cả tuyến tiểu thuyết gốc (tu luyện, nhiệm vụ, thế lực, di tích, bí mật) và tuyến thực tế (nông nghiệp, giao thương, sinh hoạt, du hành, quan hệ và khám phá), không buộc nữ chính tham gia mọi sự kiện.
 - Không chốt địa danh, chủng tộc độc quyền, quốc gia, vị trí chính xác, tông môn cụ thể hoặc sự thật siêu hình. Tên gọi hiện tại chỉ là tên làm việc.
+
+
+## 18. Lịch sử toàn cầu, di cư và cấu trúc quyền lực
+
+- Tài liệu: [01_WORLD/13_GLOBAL_HISTORY_MIGRATION_AND_POWER_DRAFT_0.1.md](01_WORLD/13_GLOBAL_HISTORY_MIGRATION_AND_POWER_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, khung tổng hợp áp dụng cho toàn thế giới, không lấy lưu vực C làm trung tâm mặc định.
+- Triển khai lịch sử sáu thời đại ở cấp toàn cầu; phân biệt chủng tộc, cộng đồng văn hóa, thiết chế, quyền lãnh thổ và mạng lưới giao thông.
+- Bổ sung cơ chế hình thành/di cư/giao thoa cộng đồng; ma trận khu vực làm việc A–E; mô hình quản trị phân lớp cho đô thị, cảng, đất đai, tài nguyên và tuyến giao thương.
+- Phân tích nguồn quyền lực, giới hạn và xung đột giữa tông môn, thương hội, đền thờ và liên minh bộ tộc.
+- Đề xuất khung liên kết di tích/sự kiện/tín ngưỡng với tiểu thuyết gốc mà không tự ý chốt các bí mật còn OPEN; xây dựng mạng lưới điểm dừng chân và địa bàn khám phá cho nữ chính trên nhiều khu vực.
+- C được giữ như một trường hợp khu vực đã có dữ liệu; A, B, D, E cần được phát triển song song. Không khu vực nào mặc định đại diện độc quyền cho một chủng tộc.
