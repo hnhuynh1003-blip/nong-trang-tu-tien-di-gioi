@@ -540,3 +540,15 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - [Global Atmospheric Circulation & Ocean Currents v0.1](01_WORLD/10_GLOBAL_ATMOSPHERIC_CIRCULATION_AND_OCEAN_CURRENTS_DRAFT_0.1.md) — **PROVISIONAL**, mô hình hoàn lưu gió, gió mùa, hải lưu, bão và rủi ro hàng hải.
 - [Representative Watershed Profile — C Southern Monsoon Basin v0.1](01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, nghiên cứu chi tiết một lưu vực ở C: địa hình, thủy văn, đất, thảm thực vật, linh thú, cây trồng, mùa vụ, cộng đồng và kinh tế.
 - **Lựa chọn làm việc:** chọn lưu vực C, thượng nguồn miền nâng C-1 và cửa thoát ra hải vực phía nam làm lưu vực đại diện. Đây không phải CANON, không xác định vị trí nông trang và chưa đặt tên riêng/tọa độ.
+
+
+## 18. Cộng đồng, tín ngưỡng và địa điểm cốt truyện tại lưu vực C
+
+- Tài liệu triển khai: [01_WORLD/12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md](01_WORLD/12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- Xây dựng sáu cộng đồng tiêu biểu theo sinh cảnh/sinh kế: Sơn Khê (thượng nguồn), Lâm Uyển (rừng và vườn), Bình Điền (đồng bằng), Hà Tân (bến sông/thương lộ), Hải Triều (cửa sông/duyên hải), Du cư Bãi Cỏ (chăn thả theo mùa). Đây là cộng đồng văn hóa, không mặc định là sáu chủng tộc riêng.
+- Đề xuất sáu hình tượng thần linh được thờ phụng: Sơn Mẫu, Hà Bá, Mẫu Mộc, Thần Điền, Mẫu Triều và Ông Gió Đường Xa. Tính có thật, bản chất và giới hạn của các thực thể vẫn OPEN; cần phân biệt thần linh, linh thể, tổ tiên được thần thánh hóa và biểu tượng tín ngưỡng.
+- Thiết lập các dạng miếu làng, đền bến, sơn từ, điện thờ mùa vụ, hải miếu và đại tự liên vùng; tín ngưỡng gắn với đời sống, mùa vụ, giao thông và ký ức cộng đồng.
+- Đề xuất mạng lưới địa điểm: Thành Hợp Lưu, Trấn Bờ Cao, Bến Tam Triều, Sơn Từ Đầu Nguồn, Đại Tự Mùa Gặt, Hải Miếu Người Trở Về, Rừng Giới Hạn, Đầm Cổ, Di Tích Bậc Nước, Cổ Đạo Qua Núi, phân viện/đạo trường và trạm khảo sát linh thực.
+- Phân định cách mỗi địa điểm có thể phục vụ cả tuyến tiểu thuyết gốc (tu luyện, nhiệm vụ, thế lực, di tích, bí mật) và tuyến thực tế (nông nghiệp, giao thương, sinh hoạt, du hành, quan hệ và khám phá), không buộc nữ chính tham gia mọi sự kiện.
+- Không chốt địa danh, chủng tộc độc quyền, quốc gia, vị trí chính xác, tông môn cụ thể hoặc sự thật siêu hình. Tên gọi hiện tại chỉ là tên làm việc.
