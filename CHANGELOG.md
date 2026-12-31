@@ -31,3 +31,9 @@
 - Tạo bản nháp `01_WORLD/01_HUMAN_CIVILIZATION_DRAFT_0.1.md` về nền văn minh nhân tộc: mô hình chính trị, triều đại, tầng lớp xã hội, kinh tế, nông nghiệp, quan hệ tông môn–chính quyền, luật pháp và đời sống thường ngày.
 - Bản nháp được đánh dấu PROVISIONAL, chưa chuyển thành CANON; chưa đặt tên triều đại/quốc gia/nhân vật lịch sử trước khi có bản đồ và niên đại.
 - Ghi nhận liên hệ giữa thiết chế nhân tộc với tuyến nông trang, thương mại và hành trình của nữ chính.
+
+
+## v0.5 — 31/12/2026
+- Tạo `01_WORLD/02_HUMAN_HISTORY_TIMELINE_DRAFT_0.1.md`, triển khai lịch sử nhân tộc xuyên sáu thời đại của World Bible.
+- Bổ sung các chuỗi nhân quả về định cư/nông nghiệp, thương mại/đô thị, tri thức/quyền lực và đứt gãy/tái thiết hậu Đại Kiếp.
+- Bản nháp giữ trạng thái PROVISIONAL; chưa gán năm tháng tuyệt đối, tên triều đại, quốc gia hoặc nhân vật lịch sử.
