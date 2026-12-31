@@ -166,3 +166,14 @@
 - Mỗi vùng có khung sinh thái, cộng đồng và lịch sử di cư, dấu ấn sáu thời đại, mô hình quản trị, tín ngưỡng, địa điểm làm việc và chất liệu cho hai tuyến truyện.
 - Bổ sung mạng lưới trao đổi liên vùng, so sánh đặc trưng khu vực, tiêu chí chọn địa bàn cho nữ chính và danh sách câu hỏi OPEN.
 - Cập nhật Master Story Bible và README. Toàn bộ hồ sơ mới giữ trạng thái PROVISIONAL; không xác lập tên riêng, chính thể, chủng tộc độc quyền hay địa điểm nông trang.
+
+
+## v2.2 — 31/12/2026
+- Tạo `01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md` để kết nối hồ sơ khu vực A–E thành mạng lưới lịch sử và giao lưu toàn cầu.
+- Phân loại di chuyển dân cư: theo mùa, định cư, cưỡng bức/tị nạn, nghề nghiệp–học tập, khai phá có tổ chức và xuyên địa vực năng lượng; bổ sung bộ lọc khả thi về địa hình, mùa, hậu cần, sức khỏe, quyền đi lại và năng lực tiếp nhận.
+- Xây dựng các hành lang giao lưu chức năng A–E, A–C, B–A, hàng hải qua đại dương trung tâm, quần đảo D và mạng lưới học thuật–tu luyện; giữ các tuyến cụ thể ở trạng thái PROVISIONAL.
+- Triển khai động lực di cư qua sáu thời đại, nhấn mạnh nhịp độ không đồng nhất giữa các vùng và không quy mọi biến động cho một cuộc đại di cư hoặc Đại Kiếp Phân Thiên.
+- Đề xuất mô hình nền văn minh theo sinh kế, hạ tầng, thiết chế, tri thức, bản sắc, mạng lưới và năng lực thích ứng; phân biệt tan rã chính trị với biến mất văn hóa.
+- Bổ sung cộng đồng xuyên vùng, mạng lưới hàng hóa/giống cây/tri thức, hiệp ước, xung đột, ký ức lịch sử và diễn giải cạnh tranh.
+- Liên kết lịch sử di cư với tuyến nông trang thông qua giống cây, kỹ thuật canh tác, cộng đồng di cư và di tích; không biến nữ chính thành trung tâm của mọi biến cố.
+- Cập nhật Master Story Bible và README; toàn bộ nội dung module 15 vẫn PROVISIONAL, chưa xác lập tên nền văn minh, niên đại, hiệp ước hoặc tuyến giao thông chính thức.
