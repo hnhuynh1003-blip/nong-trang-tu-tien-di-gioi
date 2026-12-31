@@ -51,3 +51,11 @@
 - Bổ sung quan hệ phụ thuộc về lương thực, thương mại, khoáng sản, dược liệu, tài chính, an ninh và tri thức.
 - Phác thảo các điểm nóng có thể tạo cốt truyện, gắn với thủy lợi, tuyến hàng, linh mạch, khai hoang, giống cây và quyền tài phán.
 - Tài liệu giữ trạng thái PROVISIONAL; ký hiệu A–D không phải tên quốc gia canon và chưa xác lập bản đồ/đường biên.
+
+
+## v0.8 — 31/12/2026
+- Tạo `01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md`, đề xuất bố trí địa lý tương đối cho bốn chính thể A–D.
+- Xây dựng cấu hình lưu vực thử nghiệm C–A–B: sơn địa/thượng nguồn, đồng bằng/trung lưu, cụm thành bang/hạ lưu; D là vùng biên sinh thái phân mảnh.
+- Bổ sung khung địa hình, thủy hệ, vận tải đường sông/đường bộ, hành lang thương mại, luồng hàng hai chiều, nút giao, thuế phí, tín dụng, vùng ảnh hưởng tông môn và điểm tranh chấp.
+- Làm rõ các cửa tiếp xúc với Phàm vực, Linh vực và Hoang vực chỉ là hướng nghiên cứu; không xác lập ranh giới địa vực hoặc coi năm địa vực là tầng thế giới.
+- Cập nhật Story Bible và README; toàn bộ module địa lý–giao thương vẫn PROVISIONAL, không chuyển thành CANON.
