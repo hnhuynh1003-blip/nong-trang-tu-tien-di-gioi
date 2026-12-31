@@ -111,3 +111,10 @@
 - Bổ sung ba cơ chế khả dĩ hình thành kết nối đất liền của E; giữ OPEN việc E nối với A hay B.
 - Bổ sung nguyên tắc nhân quả để đặt sơn mạch, lưu vực, sông, hồ, đồng bằng và vùng khô hạn; quy định giới hạn tác động của yếu tố fantasy.
 - Cập nhật Master Story Bible và README; mọi giả thuyết kiến tạo/địa mạo mới vẫn PROVISIONAL, không tự chuyển thành CANON.
+
+## v1.5 — 31/12/2026
+- Người biên soạn tự đánh giá hai phương án kết nối phía bắc và đề xuất E nối với A thay vì B; lý do gồm tính liên tục địa chất khả dĩ, hành lang sinh thái vĩ độ cao, tiềm năng di cư và sự tương phản với địa hình phân cắt dự kiến ở B.
+- Giữ lựa chọn E–A ở trạng thái PROVISIONAL, chưa phải CANON; cơ chế cầu đất cổ/eo đất rộng được ưu tiên để kiểm tra, nhưng hình dạng và vị trí chưa chốt.
+- Bổ sung cấu hình chức năng các hệ thống sơn mạch A-1, A-E, B-1, B-2, C-1 và cung đảo D; chưa đặt tên địa danh hoặc tọa độ.
+- Bổ sung hướng thoát nước dự kiến cho A, B, C, D, E; các loại hồ kiến tạo/băng hà/núi lửa/nội lưu; vùng đồng bằng tiềm năng và kiểm tra mâu thuẫn thủy văn.
+- Cập nhật Master Story Bible và README; toàn bộ địa hình, thủy hệ và lựa chọn E–A vẫn PROVISIONAL, tác giả có thể điều chỉnh.
