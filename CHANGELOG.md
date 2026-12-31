@@ -133,3 +133,11 @@
 - Tạo `01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md`: phát triển địa hình, khí hậu, thủy văn, đất, thảm thực vật, cây trồng, linh thực, linh thú, mùa vụ, cộng đồng cư trú, kinh tế và rủi ro sinh thái.
 - Giữ toàn bộ cấu hình khí quyển/hải lưu/lưu vực ở trạng thái PROVISIONAL; việc chọn lưu vực C chỉ là quyết định làm việc, không phải CANON hoặc vị trí nông trang.
 - Đồng bộ liên kết trong Global World Map, Master Story Bible và README.
+
+
+## v1.8 — 31/12/2026
+- Tái biên tập `01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md` thành v0.2 theo định hướng phục vụ tiểu thuyết: giảm mạnh phần địa chất/kiến tạo, giữ địa hình và thủy văn ở mức giải thích được cảnh quan.
+- Tổ chức lại hồ sơ lưu vực quanh bốn vùng đời sống: thượng nguồn, trung lưu, hạ lưu và cửa sông; bổ sung nhịp mùa, đất canh tác, hệ nông nghiệp, sinh cảnh, linh thực/linh thú, cộng đồng và chất liệu tình tiết.
+- Bổ sung các quy tắc nhất quán khi viết về sông ngòi, lũ, đất, mùa vụ, sinh thái và sinh kế; tránh biến mọi biến cố môi trường thành đại nạn.
+- Làm rõ các câu hỏi chi tiết chưa cần giải quyết ngay và giữ toàn bộ hồ sơ ở trạng thái PROVISIONAL; không chốt địa danh, tọa độ, quốc gia, chủng tộc hoặc vị trí nông trang.
+- Cập nhật mô tả tài liệu trong README.
