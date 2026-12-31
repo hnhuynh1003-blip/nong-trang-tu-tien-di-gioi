@@ -185,5 +185,5 @@
 - Đưa sáu thời đại CANON vào registry với ERA-ID ổn định; xác lập quy tắc đặt tên, alias, đổi tên, chống trùng lặp và phân biệt trạng thái biên tập với độ chắc chắn trong thế giới.
 - Tập hợp các tên địa điểm làm việc từ Module 12 và 14 thành danh mục tra cứu có mã tạm; giữ nguyên trạng thái PROVISIONAL.
 - Bổ sung danh sách động vật thông thường ứng viên theo A–E dựa trên sinh cảnh khái quát; không xác nhận phân bố cụ thể hoặc bắt buộc sử dụng mọi loài.
-- Thiết lập biểu mẫu registry linh thú, hồ sơ loài, liên kết loài–sinh cảnh–địa điểm–thời đại và quy trình đăng ký tên mới; chưa tự ý tạo tên linh thú chính thức.
+- Thiết lập biểu mẫu registry linh thú, hồ sơ loài, liên kết loài–sinh cảnh–địa điểm–thời đại và quy trình đăng ký tên mới; bổ sung 10 tên linh thú ứng viên theo A–E, tất cả vẫn PROVISIONAL.
 - Cập nhật Master Story Bible và README; danh mục ứng viên và quy chuẩn Module 16 chờ tác giả duyệt.
