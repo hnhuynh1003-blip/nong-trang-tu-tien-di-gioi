@@ -79,3 +79,11 @@
 - Làm rõ quan hệ giữa địa lý vật chất và năm địa vực năng lượng CANON; không đồng nhất địa vực với lục địa hoặc tầng thế giới.
 - Bổ sung logic hình thành/biến đổi địa hình, hệ quả giao thông, hậu cần, nền văn minh và tuyến truyện nông trang.
 - Cập nhật Master Story Bible và README; toàn bộ đề xuất vẫn PROVISIONAL, chưa chốt bản đồ hoặc địa danh.
+
+
+## v1.1 — 31/12/2026
+- Tác giả duyệt cấu trúc tổng thể thế giới tiên hiệp–fantasy trong `01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md`.
+- Chuyển mô hình nhiều lục địa, đại dương, hải vực, quần đảo và các vùng không gian dị thường có chọn lọc sang CANON ở cấp nguyên tắc cấu trúc.
+- Xác nhận năm địa vực năng lượng không đồng nhất với lục địa hoặc năm tầng không gian; tiếp tục giữ quan hệ chồng lấn/tiếp giáp/đan xen ở mức khái niệm.
+- Giữ OPEN các chi tiết: số lượng, tên gọi, hình dạng, phương hướng, kích thước, vị trí lục địa và đại dương; ranh giới năm địa vực; cấu trúc Thiên khuyết; vị trí nông trang và các địa danh.
+- Cập nhật tài liệu cấu trúc, Master Story Bible và README; chưa tạo bản đồ chi tiết hoặc tự ý chốt địa danh.
