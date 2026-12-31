@@ -478,3 +478,22 @@ Trục vận tải đề xuất là sông từ C qua A đến B, kết hợp đ�
 Các điểm chưa chốt gồm: B có giáp biển không; hình dạng và số lượng lưu vực; vị trí chính xác D; cửa tiếp xúc Phàm vực/Linh vực/Hoang vực; khí hậu; tên địa danh; quyền kiểm soát các tuyến và vùng ảnh hưởng tông môn.
 
 **Nguyên tắc:** Không biến sơ đồ khái niệm thành bản đồ canon. Năm địa vực vẫn là khung không gian–sinh thái–năng lượng, không phải năm tầng xếp chồng. Mọi địa điểm mới phải có nguồn nước, sinh kế, tuyến tiếp cận và cơ chế quản lý hợp lý.
+
+
+---
+
+## 14. Tái thiết kế địa lý tổng thể theo hướng tiên hiệp–fantasy
+
+**Trạng thái: PROVISIONAL — khung mới, chờ tác giả duyệt.**
+
+Tài liệu nền tảng mới: [01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md](01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md).
+
+- Tái thiết kế ở cấp toàn thế giới, không lấy bản đồ một vùng nhân tộc làm bản đồ tổng thể.
+- Phân biệt ba lớp: địa lý vật chất; địa vực năng lượng; không gian quyền lực và giao thông.
+- Giữ năm địa vực CANON từ World Bible: Phàm vực, Linh vực, Hoang vực, Ma vực, Thiên khuyết; không coi chúng là năm tầng xếp chồng hoặc lãnh thổ độc quyền của từng chủng tộc.
+- Bổ sung khung địa hình fantasy: đại lục, quần đảo, biển sâu, tiên sơn, linh mạch, động thiên phúc địa, bí cảnh, cấm địa, đảo bay, không gian ngầm và di tích cổ.
+- Bổ sung phương thức di chuyển của thế giới tu luyện: linh chu, phi chu, ngự kiếm, truyền tống trận, cổ đạo và cổng giới; tất cả phải có giới hạn, chi phí và rủi ro.
+- Mở rộng mô hình thế lực ngoài chính thể phong kiến: đế quốc tu tiên, thánh địa, tông môn, thế gia, thương minh, học cung, thành bang và lãnh địa chủng tộc.
+- Bản đồ nhân tộc A–D và mạng lưới giao thương cũ được tạm giữ ở trạng thái tư liệu tham khảo; chưa dùng làm cấu trúc địa lý mặc định.
+
+**Nguyên tắc:** Chỉ phát triển chi tiết bản đồ nhân tộc sau khi khung toàn thế giới được tác giả duyệt.
