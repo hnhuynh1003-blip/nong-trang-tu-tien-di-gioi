@@ -429,3 +429,12 @@ Khung đã duyệt gồm:
 - **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
 - Nội dung gồm các mô hình chính trị, cách xây dựng triều đại, tầng lớp xã hội, kinh tế/nông nghiệp, quan hệ tông môn–chính quyền, luật pháp, đời sống thường ngày và ký ức lịch sử.
 - Chưa đặt tên triều đại, quốc gia hoặc nhân vật lịch sử; cần thống nhất bản đồ và niên đại trước.
+
+
+## 15. Bản nháp lịch sử nhân tộc qua sáu thời đại
+
+- Tài liệu: [01_WORLD/02_HUMAN_HISTORY_TIMELINE_DRAFT_0.1.md](01_WORLD/02_HUMAN_HISTORY_TIMELINE_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- Triển khai khung lịch sử nhân tộc xuyên sáu thời đại: Sơ Khai, Vạn Tộc Khai Minh, Thịnh Thế Vạn Pháp, Đại Kiếp Phân Thiên, Chư Tộc Phân Trị và Hiện Tại.
+- Tập trung vào chuyển biến xã hội, nông nghiệp, thương mại, tri thức, quyền lực, di cư, đứt gãy và di sản lịch sử.
+- Chưa gán niên đại tuyệt đối, tên triều đại, quốc gia hoặc nhân vật lịch sử.
