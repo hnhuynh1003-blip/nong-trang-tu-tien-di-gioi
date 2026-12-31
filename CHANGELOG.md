@@ -215,3 +215,12 @@
 - Xây dựng 4 công thức thực phẩm thường, 3 linh thiện, 3 dược phẩm không phải đan, 4 đan dược mẫu và 5 khẩu phần thức ăn chuyên biệt; các công thức giữ PROVISIONAL, nguyên liệu chưa xác định ID chính xác được ghi OPEN thay vì tự tạo mã.
 - Bổ sung ma trận nguồn cung, kinh tế thương mại, khác biệt vùng miền, liên hệ nông trang, tác động sinh thái, lỗi thường gặp và checklist continuity.
 - Cập nhật Master Story Bible và README; toàn bộ nội dung Module 19 vẫn PROVISIONAL, chờ tác giả phản biện/duyệt.
+
+
+## v2.7 — 01/01/2027
+- Tạo `01_WORLD/20_CULTIVATION_ROOTS_BODIES_AND_PATHS_DRAFT_0.1.md` theo định hướng xây dựng toàn thế giới, mọi chủng tộc và truyền thống.
+- Xây dựng khung năng lượng; phân biệt linh căn, thể chất, huyết mạch, thần thức, căn cơ, kinh mạch/đan điền và cảnh giới; giữ ba học thuyết năng lượng hiện có ở trạng thái giả thuyết cạnh tranh.
+- Đề xuất ngũ hành Kim–Mộc–Thủy–Hỏa–Thổ làm nền phân loại linh căn, mở rộng bằng linh căn biến dị và linh căn đặc thù; nhấn mạnh thiên phú không quyết định nghề hoặc thành tựu.
+- Tạo `01_WORLD/21_PROFESSIONS_OCCUPATIONS_AND_TRADITIONS_DRAFT_0.1.md` với taxonomy nghề nghiệp toàn thế giới, hồ sơ nghề chuẩn, đào tạo/truyền thừa, tổ chức nghề, kinh tế và đạo đức nghề.
+- Phân biệt y sư, dược sư và đan sư; làm rõ chức năng phù sư, trận sư, khí sư, kiếm tu, pháp sư, vu sư; bổ sung nghề nông nghiệp, sinh thái, chế tác, thương mại, vận tải và tri thức.
+- Cập nhật Master Story Bible và README. Toàn bộ cơ chế chi tiết Module 20–21 vẫn PROVISIONAL; chưa chốt sinh lý/cảnh giới từng chủng tộc, bản chất linh căn, hệ ma pháp, chuẩn chứng nhận nghề hoặc khả năng phục hồi Kim Đan của nguyên chủ.
