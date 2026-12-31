@@ -88,6 +88,75 @@ Không phân phối khí hậu chỉ theo tên địa vực. Khí hậu phải c
 | E — vùng đất bắc | Băng nguyên, rừng lạnh, sơn mạch băng, biển lạnh; nối đất liền với A hoặc B | Cơ chế hình thành eo đất/cầu đất, băng tan, mùa tối/sáng, nguồn thức ăn, tuyến mùa vụ |
 | Quần đảo/chuỗi đảo | Đảo núi lửa, đảo san hô, đảo đá, đảo rừng; gồm cụm hành lang, cửa ngõ, cách ly và sinh thái đặc hữu | Nguồn nước ngọt, đất, bão, dòng biển, khả năng cư trú và vai trò trên tuyến hàng hải |
 
+### 3.1. Mô hình kiến tạo làm việc — PROVISIONAL
+
+Phần này đề xuất một cơ chế địa chất nền để các địa hình sau này có quan hệ nhân quả. Đây là mô hình thử nghiệm, chưa phải chân lý địa chất CANON của thế giới. Không cần mô phỏng Trái Đất tuyệt đối; tuy nhiên, các quy luật cục bộ phải nhất quán và những ngoại lệ fantasy cần có nguyên nhân.
+
+#### 3.1.1. Giả thuyết hình thành đại dương trung tâm
+
+**Giả thuyết làm việc:** đại dương trung tâm có thể là phần còn lại của một vùng vỏ đại dương cổ hình thành trong quá trình các khối lục địa lớn tách giãn và dịch chuyển. Vì vậy, đại dương này không nhất thiết có hình tròn, không nhất thiết nằm chính giữa hình học của thế giới, và đáy biển có thể chứa nhiều sống núi ngầm, bồn trũng sâu, cao nguyên đại dương cùng các đới đứt gãy.
+
+Hệ quả có thể khai thác:
+- Một số bờ lục địa có rìa thụ động tương đối ổn định: thềm lục địa rộng, đồng bằng ven biển và các cửa sông lớn có điều kiện phát triển.
+- Một số bờ khác là rìa hoạt động: rãnh biển sâu, động đất, núi lửa, cung đảo và sơn mạch ven biển có thể xuất hiện.
+- Giữa các vùng rìa khác nhau có thể tồn tại các bồn biển sâu, sống núi giữa đại dương và cao nguyên ngầm; không nên vẽ toàn bộ đáy đại dương bằng phẳng.
+- Đại dương trung tâm có thể là tuyến kết nối quan trọng nhưng không phải tuyến dễ đi: hải lưu, bão, vùng biển sâu và các chuỗi đảo quyết định tuyến hàng hải thực tế.
+
+#### 3.1.2. Các miền kiến tạo lớn — không chốt số mảng
+
+Để tránh đặt số lượng mảng kiến tạo tùy tiện, tạm chia thành **miền kiến tạo chức năng**. Một miền có thể gồm nhiều mảng nhỏ hoặc chỉ là phần của một mảng lớn; ranh giới chính xác chưa xác định.
+
+| Miền kiến tạo làm việc | Cơ chế có thể xảy ra | Địa hình có thể hình thành |
+|---|---|---|
+| Rìa tây đại dương trung tâm | Có thể là rìa thụ động hoặc vùng chuyển tiếp | Thềm lục địa, đồng bằng ven biển, cửa sông, bồn trũng |
+| Rìa đông/đông bắc đại dương trung tâm | Có thể có hút chìm hoặc va chạm | Rãnh biển, cung núi lửa, sơn mạch ven biển, động đất |
+| Miền nam | Có thể là vùng hội tụ, nâng cao hoặc tái hoạt động đứt gãy | Sơn mạch lớn, cao nguyên, bồn địa nội lục, thung lũng sâu |
+| Miền ngoại hải | Có thể gồm các mảng đại dương và khối lục địa nhỏ | Cung đảo, đảo núi lửa, bồn biển sâu, sống núi ngầm |
+| Miền bắc quanh E | Có thể là vùng va chạm cổ hoặc nền lục địa liên tục | Eo đất/cầu đất, sơn mạch cổ, cao nguyên lạnh, bồn địa băng hà |
+
+Không bắt buộc các miền này tương ứng lần lượt với A–E. Đây là cách phân loại cơ chế để kiểm tra địa hình, không phải bản đồ mảng kiến tạo cuối cùng.
+
+#### 3.1.3. Ba kiểu ranh giới kiến tạo cần sử dụng có chọn lọc
+
+1. **Ranh giới hội tụ:** nơi các mảng tiến lại gần nhau. Có thể tạo sơn mạch do va chạm lục địa, hoặc rãnh biển và cung núi lửa khi một mảng đại dương chìm xuống dưới mảng khác.
+2. **Ranh giới phân kỳ:** nơi vỏ trái đất tách giãn. Có thể tạo sống núi giữa đại dương, thung lũng tách giãn, biển non trẻ và hoạt động núi lửa.
+3. **Ranh giới trượt ngang:** nơi các mảng trượt tương đối theo phương ngang. Có thể tạo đới đứt gãy dài, thung lũng tuyến tính, hồ kéo giãn và động đất; không mặc định tạo ra một dãy núi liên tục.
+
+Không nên rải núi lửa, vực sâu và sơn mạch ngẫu nhiên. Mỗi cụm địa hình lớn cần gắn với một cơ chế hình thành hoặc một lịch sử địa chất được nêu rõ.
+
+#### 3.1.4. Cơ chế hình thành vùng đất E
+
+E đã được tác giả xác nhận là nối với một lục địa khác, nhưng chưa chọn lục địa tiếp giáp. Có ba cơ chế địa chất khả dĩ:
+
+- **Cầu đất cổ:** E và lục địa tiếp giáp từng thuộc cùng một khối đất, bị biển xâm lấn một phần nhưng vẫn còn dải đất nối. Cơ chế này thuận lợi để giải thích trao đổi sinh vật và di cư lâu dài.
+- **Eo đất kiến tạo:** một dải đất hẹp hình thành do nâng kiến tạo, bồi tụ hoặc biến động mực nước biển. Dễ tạo điểm nghẽn giao thông và khí hậu tương phản giữa hai bờ.
+- **Dải đất nối theo chu kỳ:** kết nối có thể bị thu hẹp, ngập hoặc đóng băng theo chu kỳ khí hậu/địa chất. Khi dùng phương án này phải xác định rõ mùa nào đi lại được và hệ quả đối với sinh thái, cư dân.
+
+Chưa chọn cơ chế nào. Cũng chưa quyết định E nối với A hay B. Khi lựa chọn, cần kiểm tra lịch sử di cư, phân bố loài, dòng sông, sơn mạch và khả năng phòng thủ/giao thương.
+
+#### 3.1.5. Nguyên tắc đặt sơn mạch và lưu vực
+
+- Sơn mạch va chạm thường kéo dài theo vùng tiếp xúc kiến tạo; có thể có nhiều nhánh, vùng nâng cao và bồn địa xen kẽ.
+- Sơn mạch do hút chìm thường đi kèm cung núi lửa, rãnh biển hoặc các đới động đất; không phải mọi núi lửa đều nằm trên bờ biển.
+- Dãy núi cần tạo ra đường phân thủy. Hai sườn núi có thể dẫn nước về hai lưu vực khác nhau.
+- Sông lớn thường bắt nguồn từ vùng cao, sơn mạch, cao nguyên ẩm hoặc băng tuyết; sau đó nhận phụ lưu và chảy về biển, hồ kín hoặc bồn địa nội lục.
+- Hồ nội lục cần có cân bằng giữa lượng nước vào, bốc hơi, thấm và dòng thoát. Hồ mặn có thể hình thành ở bồn địa khô hạn không có cửa thoát.
+- Đồng bằng châu thổ cần có nguồn phù sa, lưu lượng sông và bờ biển tương đối phù hợp; không đặt châu thổ lớn ở nơi không có lưu vực cấp nước.
+- Bồn địa khô hạn có thể hình thành do bóng mưa sau sơn mạch, vị trí sâu trong lục địa hoặc dòng biển lạnh; cần chọn nguyên nhân phù hợp với vị trí.
+
+#### 3.1.6. Giới hạn của yếu tố fantasy
+
+Linh mạch, ma mạch, vùng năng lượng và dị thường không gian có thể tác động cục bộ đến địa hình, nhiệt độ, nước ngầm hoặc tốc độ biến đổi sinh thái, nhưng không được thay thế toàn bộ kiến tạo địa chất.
+
+Nếu một vùng có núi bay, vực không gian, đảo trôi hoặc địa tầng bất thường, hồ sơ vùng đó phải nêu:
+- Hiện tượng quan sát được.
+- Phạm vi ảnh hưởng và mức độ ổn định.
+- Cơ chế được cư dân tin tưởng hoặc học giả đề xuất.
+- Phần nào đã được kiểm chứng, phần nào chỉ là truyền thuyết/giả thuyết.
+- Hệ quả với cư trú, nông nghiệp, giao thông và sinh vật.
+
+Không mặc định lời giải thích của cư dân là sự thật khách quan. Cần giữ cách phân biệt sự thật, học thuyết, truyền thuyết và tuyên truyền theo World Bible.
+
 **Kiểm tra địa lý bắt buộc ở bước sau:**
 - Các dãy núi phải có vai trò trong phân chia lưu vực và khí hậu.
 - Sông lớn phải có vùng đầu nguồn, lưu vực, phụ lưu và cửa thoát hợp lý.
@@ -203,6 +272,7 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 | Số lượng/ranh giới đại dương và biển nội địa | OPEN |
 | Vị trí năm địa vực năng lượng | OPEN |
 | Cấu trúc Thiên khuyết | OPEN |
+| Hệ thống mảng/miền kiến tạo và cơ chế hình thành địa hình | PROVISIONAL |
 | Hệ thống sơn mạch, sông, hồ và khí hậu | OPEN |
 | Vị trí các nền văn minh/chủng tộc | OPEN |
 | Tuyến giao thông chính | OPEN |
@@ -211,7 +281,7 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 ## 10. Lộ trình hoàn thiện bản đồ
 
 1. **Bố cục khái niệm:** tác giả đã chọn các lục địa bao quanh một đại dương trung tâm; E nối với một lục địa khác; quần đảo kết hợp chức năng cầu nối và cách ly. Các chi tiết hình học vẫn PROVISIONAL.
-2. **Dựng địa mạo:** đặt sơn mạch, cao nguyên, lưu vực, sông lớn, hồ và vùng cực.
+2. **Dựng kiến tạo – địa mạo:** xác lập các miền kiến tạo chức năng, cơ chế hình thành đại dương trung tâm, sơn mạch, cao nguyên, lưu vực, sông lớn, hồ và vùng cực.
 3. **Dựng khí hậu – sinh thái:** kiểm tra gió, mưa, dòng biển, rừng, sa mạc, băng nguyên và vùng chuyển tiếp.
 4. **Chồng lớp năm địa vực:** chỉ xác định vùng lõi, vùng chuyển tiếp và vùng giao thoa khi có cơ sở.
 5. **Dựng lớp fantasy:** đảo bay, địa vực ngầm, bí cảnh, động thiên, vùng dị thường và di tích.
@@ -224,4 +294,4 @@ Bản nháp hiện lấy bố cục các lục địa bao quanh một đại dư
 
 Các chi tiết còn PROVISIONAL/OPEN gồm: A–D có tương ứng với các lục địa cuối cùng hay không; E nối với A hay B; hình dạng và độ rộng eo đất/cầu đất; vị trí và quy mô các đại dương ngoại vi; số lượng, hình dạng, vị trí và chức năng cụ thể của từng quần đảo; địa mạo, khí hậu, hải lưu, thủy hệ và tỷ lệ bản đồ.
 
-Bước tiếp theo là dựng **khung kiến tạo – sơn mạch – lưu vực** dựa trên đại dương trung tâm và kết nối phía bắc. Sau đó mới xác định sông lớn, hồ, khí hậu, hải lưu và các cụm quần đảo; không đặt quốc gia, chủng tộc hoặc địa danh cụ thể trước khi nền địa lý tự nhiên đủ nhất quán.
+Bước tiếp theo là kiểm tra mô hình kiến tạo làm việc, sau đó dựng sơn mạch, lưu vực, sông lớn, hồ, khí hậu, hải lưu và các cụm quần đảo. Các miền kiến tạo trong bản nháp chỉ là giả thuyết chức năng, chưa phải số lượng hoặc ranh giới mảng đã chốt. Không đặt quốc gia, chủng tộc hoặc địa danh cụ thể trước khi nền địa lý tự nhiên đủ nhất quán.
