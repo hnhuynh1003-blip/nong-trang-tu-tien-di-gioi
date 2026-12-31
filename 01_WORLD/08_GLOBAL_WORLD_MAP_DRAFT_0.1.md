@@ -124,15 +124,30 @@ Không bắt buộc các miền này tương ứng lần lượt với A–E. Đ
 
 Không nên rải núi lửa, vực sâu và sơn mạch ngẫu nhiên. Mỗi cụm địa hình lớn cần gắn với một cơ chế hình thành hoặc một lịch sử địa chất được nêu rõ.
 
+#### 3.1.4. Quyết định làm việc: E nối với A
+
+**Lựa chọn đề xuất của người biên soạn: E nối với A, không nối với B.** Đây là quyết định triển khai bản đồ ở trạng thái **PROVISIONAL**, chưa phải CANON; tác giả có thể đổi nếu bản đồ địa mạo sau này cho thấy phương án khác hợp lý hơn.
+
+Lý do chọn A:
+- A hiện được định hướng có nhiều lưu vực, đồng bằng và sơn mạch. Một dải đất phía bắc nối với E có thể phát triển như phần kéo dài của nền lục địa A mà không buộc phải xuyên qua vùng địa hình phân cắt mạnh.
+- B đang được định hướng có cao nguyên, vực sâu và sơn mạch phân nhánh. Đặt kết nối E ở A giúp tránh tạo thêm một hành lang đất liền xuyên qua địa hình phức tạp của B, đồng thời giữ khác biệt địa mạo giữa hai khối.
+- Kết nối E–A tạo một hành lang sinh thái vĩ độ cao: các quần xã rừng lạnh, đồng cỏ lạnh, đầm lầy băng hà và vùng núi có thể chuyển tiếp dần, thay vì tạo một bức tường sinh thái đột ngột.
+- Hành lang này có thể giải thích các đợt di cư sinh vật và cư dân trong những thời kỳ khí hậu thuận lợi; đồng thời tạo ra lịch sử tranh chấp, giao thương và kiểm soát đường bộ ở một điểm nghẽn phía bắc.
+- E vẫn có thể có bản sắc địa chất, khí hậu và sinh thái riêng; nối đất liền không có nghĩa E là phần phụ thuộc hoặc chỉ là phần kéo dài văn hóa của A.
+
+**Cấu hình địa chất tạm chọn:** ưu tiên phương án cầu đất cổ hoặc eo đất rộng có nền địa chất tương đối ổn định. Một nhánh sơn mạch cổ có thể chạy qua một phần E–A, nhưng không nên chắn kín toàn bộ hành lang. Các thung lũng và bồn địa cần tạo ra những tuyến di chuyển khả thi.
+
+**Những gì chưa chốt:** vị trí chính xác của dải nối; độ rộng; cao độ; có bị băng tuyết chia cắt theo mùa hay không; số cửa ải; hướng các dòng sông; lịch sử mực nước biển; và việc E là một lục địa độc lập về địa chất hay một phần của khối A.
+
 #### 3.1.4. Cơ chế hình thành vùng đất E
 
-E đã được tác giả xác nhận là nối với một lục địa khác, nhưng chưa chọn lục địa tiếp giáp. Có ba cơ chế địa chất khả dĩ:
+E đã được xác nhận phải nối với một lục địa khác. Bản nháp hiện ưu tiên E nối với A theo đề xuất PROVISIONAL ở trên. Ba cơ chế địa chất dưới đây vẫn là các phương án cần kiểm tra:
 
 - **Cầu đất cổ:** E và lục địa tiếp giáp từng thuộc cùng một khối đất, bị biển xâm lấn một phần nhưng vẫn còn dải đất nối. Cơ chế này thuận lợi để giải thích trao đổi sinh vật và di cư lâu dài.
 - **Eo đất kiến tạo:** một dải đất hẹp hình thành do nâng kiến tạo, bồi tụ hoặc biến động mực nước biển. Dễ tạo điểm nghẽn giao thông và khí hậu tương phản giữa hai bờ.
 - **Dải đất nối theo chu kỳ:** kết nối có thể bị thu hẹp, ngập hoặc đóng băng theo chu kỳ khí hậu/địa chất. Khi dùng phương án này phải xác định rõ mùa nào đi lại được và hệ quả đối với sinh thái, cư dân.
 
-Chưa chọn cơ chế nào. Cũng chưa quyết định E nối với A hay B. Khi lựa chọn, cần kiểm tra lịch sử di cư, phân bố loài, dòng sông, sơn mạch và khả năng phòng thủ/giao thương.
+Hiện ưu tiên cầu đất cổ hoặc eo đất rộng cho cấu hình E–A, nhưng chưa chốt. Cần kiểm tra lịch sử di cư, phân bố loài, dòng sông, sơn mạch và khả năng phòng thủ/giao thương.
 
 #### 3.1.5. Nguyên tắc đặt sơn mạch và lưu vực
 
@@ -164,6 +179,61 @@ Không mặc định lời giải thích của cư dân là sự thật khách q
 - Quần đảo cần nguồn nước, sinh kế và điều kiện tiếp cận.
 - Băng nguyên và vùng cực phải có logic khí hậu riêng.
 - Vùng năng lượng bất thường có thể làm lệch quy luật cục bộ, nhưng không nên là lời giải thích cho mọi điểm bất hợp lý.
+
+### 3.2. Bố trí sơn mạch và thủy hệ — sơ đồ làm việc PROVISIONAL
+
+Phần này chuyển mô hình kiến tạo thành một bộ xương địa hình có thể kiểm tra. Các dãy núi và lưu vực dưới đây chỉ là **cấu hình chức năng**, chưa phải vị trí chính xác hoặc tên địa danh.
+
+#### 3.2.1. Các hệ thống sơn mạch đề xuất
+
+| Hệ thống | Vùng làm việc | Hướng/đặc điểm dự kiến | Vai trò địa lý |
+|---|---|---|---|
+| Sơn mạch A-1 | Nội lục A | Dải núi dài, có nhánh phụ và một số đèo thấp | Tạo đường phân thủy chính, chia các lưu vực lớn của A |
+| Sơn mạch A-E | Vùng tiếp giáp A–E | Sơn mạch cổ, thấp dần về hành lang nối | Tạo cao nguyên lạnh và thung lũng di cư; không bịt kín kết nối E–A |
+| Sơn mạch B-1 | Rìa B hướng về đại dương trung tâm | Cung núi có thể gắn với hút chìm, đới động đất và núi lửa | Tạo rãnh biển/cung đảo ngoài khơi, chắn gió và chia lưu vực |
+| Sơn mạch B-2 | Nội lục B | Hệ thống phân nhánh quanh cao nguyên và vực sâu | Tạo các lưu vực khép kín, thung lũng sâu và hành lang vượt núi hạn chế |
+| Sơn mạch C-1 | Miền C | Dải nâng cao hoặc vùng va chạm kéo dài | Cấp nước cho các sông lớn, phân chia cổ lâm, cao nguyên và hoang nguyên |
+| Cung đảo D | D và ngoại hải | Chuỗi đảo núi lửa/đảo nâng có thể cong theo rìa kiến tạo | Tạo vùng địa nhiệt, sinh thái đảo và tuyến hàng hải có rủi ro |
+
+**Nguyên tắc:** không cần tất cả hệ thống đều là núi cao. Cần có núi cổ đã bị bào mòn, cao nguyên, đồi thấp, bồn địa và các khoảng trũng xen kẽ để tránh cảm giác toàn thế giới bị phủ bởi tường núi.
+
+#### 3.2.2. Các lưu vực và hướng thoát nước
+
+- **A:** đề xuất có ít nhất một lưu vực lớn đổ về bờ A hướng đại dương trung tâm, cùng một hoặc nhiều lưu vực phía tây/ngoại hải đổ ra vùng biển ngoài. Sơn mạch A-1 là đường phân thủy chính. Các đồng bằng ven biển có thể hình thành tại cửa sông lớn nếu thềm biển và lượng phù sa phù hợp.
+- **E:** có thể có các sông ngắn, dốc ở vùng núi lạnh và các sông dài hơn từ bồn địa/đồi thấp chảy về biển lạnh. Một số thung lũng xuyên qua hành lang E–A có thể tạo tuyến giao thông tự nhiên, nhưng không được mặc định mọi thung lũng đều thông suốt.
+- **B:** có thể gồm một lưu vực hướng về đại dương trung tâm, một số lưu vực nội lục kết thúc ở hồ kín/biển nội địa và các sông dốc từ cao nguyên xuống vùng thấp. Không cho mọi con sông đều chảy ra biển.
+- **C:** có thể có hệ thống sông lớn bắt nguồn từ miền nâng cao C-1, chảy qua cổ lâm/đồng bằng/đầm lầy rồi đổ ra hải vực phía nam hoặc một nhánh biển của đại dương trung tâm. Cần xác định mùa lũ, phù sa và vùng ngập.
+- **D:** do tính chất ngoại hải và phân mảnh, ưu tiên nhiều lưu vực ngắn, sông dốc, hồ miệng núi lửa và nguồn nước ngầm; một vài đảo lớn có thể có sông dài hơn nếu địa hình cho phép.
+
+#### 3.2.3. Các loại hồ và vùng nước nội lục
+
+Tạm dành chỗ cho bốn loại, chưa xác định số lượng/vị trí:
+1. **Hồ kiến tạo:** nằm trong bồn địa do đứt gãy hoặc sụt lún; có thể sâu, kéo dài và chịu động đất.
+2. **Hồ băng hà:** hình thành trong vùng E hoặc núi cao do băng đào xói và vật liệu băng tích chắn dòng.
+3. **Hồ núi lửa:** xuất hiện trong miệng núi lửa hoặc hõm sụt; tính chất nước phụ thuộc địa nhiệt và nguồn cấp.
+4. **Hồ nội lưu:** nằm trong bồn địa không có cửa thoát; có thể mặn hoặc biến động mực nước mạnh theo mùa.
+
+Biển nội địa chỉ được xác lập khi có đủ diện tích và cơ chế thủy văn phù hợp; không dùng thuật ngữ này cho mọi hồ lớn.
+
+#### 3.2.4. Các vùng đồng bằng có tiềm năng nông nghiệp
+
+- Đồng bằng phù sa nên nằm ở hạ lưu các lưu vực có nguồn cấp nước và phù sa đáng kể.
+- Đồng bằng ven biển cần kiểm tra nguy cơ bão, triều, xâm nhập mặn, lũ và biến động bờ biển.
+- Cao nguyên có thể có đất núi lửa màu mỡ nhưng thường bị giới hạn bởi độ dốc, nhiệt độ và nguồn nước.
+- Vùng đất lạnh E có thể có đồng cỏ, đất than bùn, đất băng tan hoặc đất canh tác mùa ngắn; không mặc định phù hợp với nông nghiệp quanh năm.
+- Các bồn địa khô hạn có thể có ốc đảo và nông nghiệp tưới tiêu, nhưng cần nguồn nước đầu vào bền vững.
+
+Không xác định nơi nào là “vùng nông nghiệp tốt nhất” cho đến khi dựng khí hậu, thổ nhưỡng, thủy văn, sâu bệnh và sinh thái.
+
+#### 3.2.5. Những mâu thuẫn cần kiểm tra khi vẽ bản đồ
+
+- Một con sông không thể tự nhiên vượt qua đường phân thủy cao nếu không có cơ chế địa chất đặc biệt.
+- Hai lưu vực khép kín không thể cùng đổ ra một đại dương nếu không có cửa thoát hoặc thay đổi địa hình được giải thích.
+- Một đồng bằng châu thổ lớn cần sông có lưu lượng, phù sa và bờ biển thích hợp.
+- Một vùng núi cao chắn gió phải tạo khác biệt lượng mưa giữa sườn đón gió và khuất gió.
+- Một quần đảo khô hạn cần giải thích nguồn nước ngọt; đảo núi lửa không tự động có đất canh tác tốt.
+- Nếu E–A là hành lang di cư sinh vật, cần có cơ chế cách ly tương đối theo thời gian để giải thích vì sao hai vùng vẫn có hệ sinh thái riêng.
+- Nếu một dị thường fantasy làm thay đổi dòng sông hoặc địa hình, phải ghi rõ phạm vi và hệ quả, không dùng nó để vá mọi lỗi bản đồ.
 
 ## 4. Lớp năm địa vực năng lượng
 
@@ -265,7 +335,7 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 | Có vùng không gian dị thường có chọn lọc | CANON ở cấp nguyên tắc |
 | Số lượng khối lục địa cụ thể | OPEN |
 | Bố cục lục địa bao quanh đại dương trung tâm | CANON ở cấp lựa chọn bố cục |
-| E nối với một lục địa khác | CANON ở cấp lựa chọn bố cục; bên nối và hình thức kết nối PROVISIONAL |
+| E nối với một lục địa khác | CANON ở cấp lựa chọn bố cục; đề xuất nối A là PROVISIONAL |
 | Quần đảo vừa làm cầu nối vừa có vùng cách ly | CANON ở cấp nguyên tắc chức năng; từng cụm đảo PROVISIONAL |
 | A–D và E có tương ứng với lục địa thật không | PROVISIONAL |
 | Vị trí tương đối chính xác và tỷ lệ | OPEN |
@@ -273,7 +343,7 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 | Vị trí năm địa vực năng lượng | OPEN |
 | Cấu trúc Thiên khuyết | OPEN |
 | Hệ thống mảng/miền kiến tạo và cơ chế hình thành địa hình | PROVISIONAL |
-| Hệ thống sơn mạch, sông, hồ và khí hậu | OPEN |
+| Hệ thống sơn mạch, sông, hồ và khí hậu | PROVISIONAL ở cấp cấu hình chức năng; vị trí/chi tiết OPEN |
 | Vị trí các nền văn minh/chủng tộc | OPEN |
 | Tuyến giao thông chính | OPEN |
 | Vị trí nông trang | OPEN |
