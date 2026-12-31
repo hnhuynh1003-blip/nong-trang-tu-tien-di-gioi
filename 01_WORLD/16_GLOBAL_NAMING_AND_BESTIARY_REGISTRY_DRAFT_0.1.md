@@ -712,7 +712,18 @@ Một mục có thể có nhiều nguồn. Nguồn META không được tự đ�
 
 ---
 
-## 17. Kết luận trạng thái
+
+## 18. Liên kết sang sổ công dụng thực vật, động vật và thành phẩm
+
+- Tài liệu: [01_WORLD/17_GLOBAL_FLORA_FAUNA_AND_PRACTICAL_USE_REGISTRY_DRAFT_0.1.md](01_WORLD/17_GLOBAL_FLORA_FAUNA_AND_PRACTICAL_USE_REGISTRY_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, bổ sung lớp dữ liệu công dụng cho các loài và sản phẩm: vật cưỡi/vận tải, luyện đan, ẩm thực/linh thiện, chế tạo, nông nghiệp, sinh hoạt, quân sự và sinh thái.
+- Thiết lập mã USE/PROD/PILL/DISH/FORM và cơ chế truy ngược thành phẩm → nguyên liệu → loài nguồn → khu vực/sinh cảnh/mùa vụ/nguồn cung.
+- Bổ sung tiêu chuẩn kiểm tra vật cưỡi mặt đất, phi thú, thủy thú, thú thồ và thú kéo; không mặc định loài có cánh nào cũng chở được người.
+- Bổ sung danh mục nhu cầu nguyên liệu cho đan dược, món ăn và linh thiện, cùng các giới hạn về độc tính, đối tượng sử dụng, mùa vụ, chi phí và khai thác bền vững.
+
+---
+
+## 19. Kết luận trạng thái
 
 - Sáu thời đại lớn là CANON và đã được đưa vào registry với ERA-ID cố định.
 - A–E tiếp tục là mã khu vực làm việc; không biến thành tên lục địa chính thức.
