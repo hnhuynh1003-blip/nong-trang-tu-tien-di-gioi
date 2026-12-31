@@ -224,3 +224,11 @@
 - Tạo `01_WORLD/21_PROFESSIONS_OCCUPATIONS_AND_TRADITIONS_DRAFT_0.1.md` với taxonomy nghề nghiệp toàn thế giới, hồ sơ nghề chuẩn, đào tạo/truyền thừa, tổ chức nghề, kinh tế và đạo đức nghề.
 - Phân biệt y sư, dược sư và đan sư; làm rõ chức năng phù sư, trận sư, khí sư, kiếm tu, pháp sư, vu sư; bổ sung nghề nông nghiệp, sinh thái, chế tác, thương mại, vận tải và tri thức.
 - Cập nhật Master Story Bible và README. Toàn bộ cơ chế chi tiết Module 20–21 vẫn PROVISIONAL; chưa chốt sinh lý/cảnh giới từng chủng tộc, bản chất linh căn, hệ ma pháp, chuẩn chứng nhận nghề hoặc khả năng phục hồi Kim Đan của nguyên chủ.
+
+
+## v2.8 — Danh mục thế lực và hai đại cương cốt truyện
+- Thêm Module 22: danh mục PROVISIONAL bốn chính thể nhân tộc, sáu tông môn, sáu gia tộc và ba tổ chức thương mại/vận tải; giữ quy mô vừa đủ, chưa xác định tông môn của nguyên chủ.
+- Thêm Plot 00: đại cương PROVISIONAL tiểu thuyết gốc theo cấu trúc năm hồi; giữ các danh tính, động cơ, bí mật và kết cục chưa có quyết định ở trạng thái OPEN.
+- Thêm Plot 01: đại cương PROVISIONAL tuyến truyện sau xuyên việt theo tám quyển; nông trang là điểm tựa, du hành và quan hệ tạo trải nghiệm, chữa trị Kim Đan là động lực dài hạn.
+- Cập nhật Story Bible và README để điều phối các tài liệu mới.
+- Không thay đổi canon nền tảng; toàn bộ tên riêng và diễn biến mới vẫn PROVISIONAL.
