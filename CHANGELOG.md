@@ -69,3 +69,13 @@
 - Giữ nguyên năm địa vực CANON của World Bible; chưa chốt hình thái vật chất, vị trí hoặc ranh giới.
 - Đánh dấu `01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md` là SUPERSEDED; chỉ giữ làm tư liệu tham khảo, không dùng làm bản đồ mặc định.
 - Cập nhật Master Story Bible và README. Tất cả nội dung tái thiết kế vẫn PROVISIONAL, chờ tác giả duyệt.
+
+
+## v1.0 — 31/12/2026
+- Tạo `01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md` để cụ thể hóa cấu trúc vật chất toàn thế giới sau khi tái thiết kế địa lý.
+- So sánh ba mô hình: một đại lục trung tâm; nhiều lục địa và đại dương; thế giới phân mảnh bởi các vùng không gian dị thường.
+- Đề xuất mô hình nhiều lục địa, đại dương, hải vực, quần đảo làm nền chính; tiếp thu có chọn lọc các vùng không gian dị thường.
+- Bổ sung vai trò địa lý của các khối lục địa, đại dương, quần đảo, vùng trên không, địa vực ngầm, bí cảnh và động thiên.
+- Làm rõ quan hệ giữa địa lý vật chất và năm địa vực năng lượng CANON; không đồng nhất địa vực với lục địa hoặc tầng thế giới.
+- Bổ sung logic hình thành/biến đổi địa hình, hệ quả giao thông, hậu cần, nền văn minh và tuyến truyện nông trang.
+- Cập nhật Master Story Bible và README; toàn bộ đề xuất vẫn PROVISIONAL, chưa chốt bản đồ hoặc địa danh.
