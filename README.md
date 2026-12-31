@@ -51,3 +51,6 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 
 - [Khung lịch sử nhân tộc qua sáu thời đại 0.1](01_WORLD/02_HUMAN_HISTORY_TIMELINE_DRAFT_0.1.md) — **PROVISIONAL**, chưa được duyệt; xây dựng tiến trình xã hội và di sản nhân tộc từ Sơ Khai đến Hiện Tại.
+
+
+- [Cấu trúc chính trị nhân tộc hiện tại 0.1](01_WORLD/03_HUMAN_POLITICAL_MAP_DRAFT_0.1.md) — **PROVISIONAL**, khung đa cực về quốc gia, tông môn, gia tộc, thương hội, dân sinh và không gian quyền lực.
