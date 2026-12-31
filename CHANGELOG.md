@@ -187,3 +187,12 @@
 - Bổ sung danh sách động vật thông thường ứng viên theo A–E dựa trên sinh cảnh khái quát; không xác nhận phân bố cụ thể hoặc bắt buộc sử dụng mọi loài.
 - Thiết lập biểu mẫu registry linh thú, hồ sơ loài, liên kết loài–sinh cảnh–địa điểm–thời đại và quy trình đăng ký tên mới; bổ sung 10 tên linh thú ứng viên theo A–E, tất cả vẫn PROVISIONAL.
 - Cập nhật Master Story Bible và README; danh mục ứng viên và quy chuẩn Module 16 chờ tác giả duyệt.
+
+
+## v2.4 — 31/12/2026
+- Tạo `01_WORLD/17_GLOBAL_FLORA_FAUNA_AND_PRACTICAL_USE_REGISTRY_DRAFT_0.1.md` để bổ sung lớp công dụng thực tế cho hệ động thực vật, tránh phải thiết kế lại nguyên liệu và phương tiện khi viết truyện.
+- Thiết lập mã công dụng USE, sản phẩm PROD, đan dược PILL, món ăn/linh thiện DISH và công thức FORM; quy định liên kết truy ngược từ thành phẩm đến loài nguồn, bộ phận thu hoạch, sinh cảnh, mùa vụ và nguồn cung.
+- Bổ sung hệ phân loại vật cưỡi mặt đất, vật cưỡi bay, thủy thú, thú thồ, thú kéo, sinh vật đưa tin và trinh sát; đưa ra tiêu chuẩn kiểm tra tải trọng, sức bền, tầm hoạt động, thời gian nghỉ, huấn luyện, thức ăn và điều kiện môi trường.
+- Bổ sung nhóm nguyên liệu cần có cho luyện đan, dược liệu, ẩm thực/linh thiện, chế tạo, nông nghiệp và sinh hoạt; làm rõ độc tính, đối tượng sử dụng, giới hạn và khai thác bền vững.
+- Liên kết 10 linh thú ứng viên của Module 16 với các hướng ứng dụng có thể nghiên cứu, không tự ý xác nhận công dụng hoặc biến chúng thành vật cưỡi.
+- Cập nhật liên kết Module 17 trong Module 16, Master Story Bible và README. Toàn bộ loài, công dụng, công thức và phân bố trong Module 17 vẫn PROVISIONAL/OPEN, chờ tác giả duyệt.
