@@ -44,3 +44,10 @@
 - Bổ sung mô hình đa cực; phân tích quyền hạn nhà nước, quan hệ với tông môn/gia tộc/thương hội, vùng địa lý chức năng, dân sinh, kinh tế liên vùng và ngoại giao.
 - Thêm mẫu hồ sơ quốc gia/chính thể và danh sách lỗi logic cần tránh.
 - Tài liệu giữ trạng thái PROVISIONAL; chưa đặt tên quốc gia, thủ đô, đường biên, tiền tệ hoặc niên đại cụ thể.
+
+
+## v0.7 — 31/12/2026
+- Tạo `01_WORLD/04_HUMAN_POLITICAL_ENTITIES_DRAFT_0.1.md`, đề xuất bốn chính thể đại diện A–D để kiểm tra cấu hình quyền lực nhân tộc hiện tại.
+- Bổ sung quan hệ phụ thuộc về lương thực, thương mại, khoáng sản, dược liệu, tài chính, an ninh và tri thức.
+- Phác thảo các điểm nóng có thể tạo cốt truyện, gắn với thủy lợi, tuyến hàng, linh mạch, khai hoang, giống cây và quyền tài phán.
+- Tài liệu giữ trạng thái PROVISIONAL; ký hiệu A–D không phải tên quốc gia canon và chưa xác lập bản đồ/đường biên.
