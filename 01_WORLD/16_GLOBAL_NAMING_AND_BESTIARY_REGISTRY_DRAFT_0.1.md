@@ -395,6 +395,22 @@ Không tạo một bảng cấp bậc sức mạnh duy nhất cho mọi linh th�
 - Không mặc định các loài này cùng xuất hiện ở thời đại Hiện Tại. Cần ghi riêng thời đại hình thành, thời đại được ghi nhận và tình trạng hiện tại.
 - Không mặc định linh thú đều hiếm, mạnh hoặc có thể thuần dưỡng. Một số có thể đóng vai trò sinh thái bình thường, tránh tiếp xúc với người.
 
+### 8.4.1. Bổ sung pool linh thú ứng viên từ Regional Catalogue v0.1
+
+Các tên dưới đây được thêm từ Module 18. Tất cả vẫn **PROVISIONAL**; ID được cấp nối tiếp, không trùng với 10 ứng viên đầu tiên.
+
+| ID tạm | Tên linh thú ứng viên | Hình thái/nền tảng | Sinh cảnh dự kiến | Công dụng/hướng nghiên cứu | Giới hạn cần giữ |
+|---|---|---|---|---|---|
+| BST-SP-CAND-011 | Linh Mã Lưu Vân | Ngựa/thú móng guốc | Đồng cỏ, lưu vực A | Vật cưỡi đường bộ, bền bỉ đường dài | Không bay; tải và tầm hoạt động hữu hạn; cần cỏ/khoáng |
+| BST-SP-CAND-012 | Thanh Mộc Tằm | Tằm/dâu tằm | Vườn dâu, vùng trồng dâu A | Tạo tơ bền cho dệt vải/vật liệu nhẹ | Cần lá đúng loài; tơ thu theo chu kỳ |
+| BST-SP-CAND-013 | Thủy Văn Ngưu | Trâu nước | Ruộng lầy, vùng nước nông A/C | Kéo nông cụ, cảm nhận biến động nước nông | Không miễn nhiễm lũ; không kéo tải vô hạn |
+| BST-SP-CAND-014 | Thiết Bối Yak | Yak/bò lông dài vùng cao | Cao nguyên lạnh B | Thú thồ/vật cưỡi vùng núi sau huấn luyện | Tải và quãng đường hữu hạn; cần thức ăn thô và nghỉ |
+| BST-SP-CAND-015 | Hỏa Vĩ Trĩ | Chim trĩ vùng rừng ấm | Rừng ấm C | Trứng/thịt nếu nuôi; lông dùng trang sức/nghi lễ | Không phun lửa; tên không đồng nghĩa năng lực hỏa công |
+| BST-SP-CAND-016 | Lưu Sa Hải Mã | Cá ngựa/loài cá biển nhỏ | Thảm cỏ biển, vùng nước nông D | Cảm nhận dòng chảy cục bộ, hỗ trợ khảo sát sinh thái | Không phải vật cưỡi; kích thước nhỏ, dễ tổn thương |
+| BST-SP-CAND-017 | Lam Giáp Hải Ngưu | Thú biển ăn cỏ giả tưởng | Vịnh nông, thảm cỏ biển D | Có thể hỗ trợ kéo bè/vận tải ven bờ theo quan hệ cộng sinh | Không mặc định thuần dưỡng; cần nguồn cỏ biển lớn |
+| BST-SP-CAND-018 | Băng Nguyên Lộc | Tuần lộc/nai vùng lạnh | Đồng cỏ lạnh, rừng E | Vật cưỡi, thú thồ, kéo xe trượt | Cần thức ăn mùa đông; không chịu nóng kéo dài |
+| BST-SP-CAND-019 | Phong Tuyết Khuyển | Chó kéo xe vùng lạnh | Rừng lạnh/đồng cỏ E | Kéo xe, dẫn đường theo nhóm, cứu hộ bão tuyết | Cần huấn luyện theo đàn; tải và thời gian hoạt động hữu hạn |
+
 ### 8.5. Phân biệt loài và cá thể
 
 Một loài linh thú có thể có nhiều cá thể với tên riêng. Không đưa tên cá thể vào danh mục loài.
