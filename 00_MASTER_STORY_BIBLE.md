@@ -580,7 +580,7 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 ## 18. Mạng lưới di cư và giao thoa văn minh toàn cầu
 
 - Tài liệu: [01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md](01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md).
-- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- **Trạng thái: CANON ở cấp khung phương pháp và cấu trúc phân tích** theo duyệt của tác giả ngày 31/12/2026; các ví dụ, hành lang, giả thuyết, tên gọi và chi tiết lịch sử cụ thể vẫn PROVISIONAL/OPEN.
 - Xây dựng mô hình di chuyển dân cư gồm di cư theo mùa, định cư, tị nạn/cưỡng bức, di cư nghề nghiệp–học tập, khai phá có tổ chức và di chuyển xuyên địa vực năng lượng.
 - Phân tích động lực di cư và điều kiện khả thi: địa hình, mùa, hậu cần, sức khỏe, quyền đi lại, năng lực tiếp nhận và tác động sinh thái.
 - Đề xuất các hành lang giao lưu chức năng A–E: A–E, A–C, B–A, hàng hải qua đại dương trung tâm, quần đảo D và mạng lưới học thuật–tu luyện; mọi tuyến cụ thể vẫn PROVISIONAL.
@@ -590,3 +590,17 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Liên kết mạng lưới lịch sử với tuyến nông trang qua giống cây, kỹ thuật canh tác, cộng đồng di cư, di tích và giới hạn sinh thái; không biến nữ chính thành trung tâm của mọi biến cố.
 - Bổ sung quy trình hồ sơ dòng di cư/nền văn minh/hiệp ước, ma trận liên kết khu vực, checklist continuity và danh sách câu hỏi OPEN.
 - Không xác nhận tên nền văn minh, niên đại, quê hương chủng tộc, hiệp ước, sự kiện cụ thể hoặc tuyến giao thông chính thức; tất cả chi tiết triển khai trong module giữ trạng thái PROVISIONAL.
+
+
+---
+
+## 20. Sổ đăng ký danh pháp, linh thú, động vật và địa danh
+
+- Tài liệu: [01_WORLD/16_GLOBAL_NAMING_AND_BESTIARY_REGISTRY_DRAFT_0.1.md](01_WORLD/16_GLOBAL_NAMING_AND_BESTIARY_REGISTRY_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, là quy chuẩn quản lý dữ liệu và danh mục ứng viên; sáu tên thời đại lớn được kế thừa từ CANON của World Bible.
+- Thiết lập mã định danh ổn định cho thời đại (ERA), động vật thường (FAU), linh thú (BST), thực vật (FLO), khu vực/sinh cảnh/địa điểm (REG/HAB/LOC), bí danh (ALS) và thuật ngữ (TRM).
+- Phân biệt trạng thái biên tập với mức độ chắc chắn trong thế giới; một tên gọi/ghi chép không tự động chứng minh sự tồn tại của loài.
+- Tập hợp sáu thời đại CANON; tổng hợp danh sách động vật thông thường ứng viên theo A–E; không xác nhận toàn bộ loài hoặc phân bố cụ thể.
+- Thiết lập registry linh thú theo hình thái, năng lượng, sinh cảnh, sinh thái, hành vi, năng lực, giới hạn, mức nguy hiểm và quan hệ với cư dân; chưa tự ý tạo loài linh thú chính thức.
+- Tập hợp các địa danh làm việc từ Module 12 và 14, gắn mã tạm và nguồn tài liệu; các tên này vẫn PROVISIONAL.
+- Thiết lập bảng liên kết loài–sinh cảnh–địa điểm–thời đại, quy tắc alias, đổi tên, chống trùng lặp và checklist trước khi đưa tên vào bản thảo.
