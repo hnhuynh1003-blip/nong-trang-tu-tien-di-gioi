@@ -414,7 +414,16 @@ Nhờ đó, nếu một loài tuyệt chủng, bị cấm khai thác hoặc khô
 
 ---
 
-## 15. Kết luận trạng thái
+
+## 16. Danh mục loài khởi tạo theo khu vực
+
+- Tài liệu: [01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md](01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, tập hợp danh mục khởi tạo theo A–E, phân biệt thực vật/cây trồng, động vật thường, vật nuôi, loài hoang dã và biến thể fantasy.
+- Bổ sung công dụng và giới hạn cho từng mục; kiểm tra nhu cầu vật cưỡi, nguồn thực phẩm, vật liệu, nguyên liệu dược và vai trò sinh thái.
+
+---
+
+## 17. Kết luận trạng thái
 
 - Module 17 thiết lập lớp dữ liệu công dụng để liên kết loài với di chuyển, luyện đan, ẩm thực, chế tạo, nông nghiệp, sinh hoạt, quân sự, thương mại và sinh thái.
 - Nhu cầu vật cưỡi mặt đất, vùng núi, bay, thủy sinh, thú thồ và thú kéo đã được đưa vào danh mục thiết kế.
