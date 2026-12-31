@@ -99,3 +99,12 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [21 — Hệ thống nghề nghiệp, chức nghiệp và truyền thừa](01_WORLD/21_PROFESSIONS_OCCUPATIONS_AND_TRADITIONS_DRAFT_0.1.md) — PROVISIONAL. Phân nhóm nghề toàn thế giới; y sư, dược sư, đan sư, phù sư, trận sư, khí sư, kiếm tu, pháp sư, vu sư và nghề dân sinh; đào tạo, tổ chức, kinh tế và đạo đức nghề.
 
 **Lưu ý trạng thái:** phạm vi toàn thế giới và lựa chọn ngũ hành kết hợp biến dị/đặc thù là định hướng tác giả đã chọn. Nội dung chuyên môn chi tiết trong Module 20–21 chưa được duyệt thành CANON.
+
+
+## Danh mục thế lực và đại cương cốt truyện
+
+- [Danh mục quốc gia và thế lực trọng yếu 0.1](01_WORLD/22_POLITICAL_POWERS_REGISTRY_DRAFT_0.1.md) — **PROVISIONAL**, bốn chính thể đại diện, tông môn, gia tộc và tổ chức thương mại/vận tải; tên riêng chưa được duyệt.
+- [Đại cương tiểu thuyết gốc 0.1](04_PLOT/00_ORIGINAL_NOVEL_OUTLINE_DRAFT_0.1.md) — **PROVISIONAL**, khung năm hồi của câu chuyện nguyên tác mà nữ chính từng đọc.
+- [Đại cương câu chuyện sau xuyên việt 0.1](04_PLOT/01_POST_TRANSITION_STORY_OUTLINE_DRAFT_0.1.md) — **PROVISIONAL**, khung tám quyển cho tuyến truyện chính: nông trang, du hành, quan hệ và hành trình chữa trị Kim Đan.
+
+Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên chưa phải CANON. Xem Story Bible để theo dõi trạng thái và câu hỏi mở.
