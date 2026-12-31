@@ -118,3 +118,10 @@
 - Bổ sung cấu hình chức năng các hệ thống sơn mạch A-1, A-E, B-1, B-2, C-1 và cung đảo D; chưa đặt tên địa danh hoặc tọa độ.
 - Bổ sung hướng thoát nước dự kiến cho A, B, C, D, E; các loại hồ kiến tạo/băng hà/núi lửa/nội lưu; vùng đồng bằng tiềm năng và kiểm tra mâu thuẫn thủy văn.
 - Cập nhật Master Story Bible và README; toàn bộ địa hình, thủy hệ và lựa chọn E–A vẫn PROVISIONAL, tác giả có thể điều chỉnh.
+
+## v1.6 — 31/12/2026
+- Tạo `01_WORLD/09_GLOBAL_CLIMATE_AND_ECOLOGY_DRAFT_0.1.md` làm khung khí hậu–sinh thái toàn cầu: đới nhiệt theo vĩ độ/độ cao, hoàn lưu khí quyển, gió mùa, hải lưu, bão, biome và nguyên tắc chuyển tiếp sinh thái.
+- Phác thảo phân bố sinh thái làm việc cho A–E và D/quần đảo; bổ sung lớp sinh thái fantasy cho linh thực, ma thực, linh thú và vùng dị thường.
+- Bổ sung ma trận điều kiện đất/nước/mùa vụ phục vụ nông nghiệp, cùng checklist kiểm tra nhất quán khí hậu–thủy văn–chuỗi thức ăn–hậu cần.
+- Giữ toàn bộ nội dung khí hậu/sinh thái ở trạng thái PROVISIONAL; không tự chốt phân bố biome hoặc vị trí nông trang.
+- Đồng bộ liên kết tài liệu trong Master Story Bible, README và Global World Map; làm rõ đề xuất E nối A vẫn PROVISIONAL.
