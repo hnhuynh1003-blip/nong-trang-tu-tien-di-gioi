@@ -604,3 +604,13 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Thiết lập registry linh thú theo hình thái, năng lượng, sinh cảnh, sinh thái, hành vi, năng lực, giới hạn, mức nguy hiểm và quan hệ với cư dân; bổ sung 10 tên linh thú ứng viên theo A–E, chưa phải loài chính thức.
 - Tập hợp các địa danh làm việc từ Module 12 và 14, gắn mã tạm và nguồn tài liệu; các tên này vẫn PROVISIONAL.
 - Thiết lập bảng liên kết loài–sinh cảnh–địa điểm–thời đại, quy tắc alias, đổi tên, chống trùng lặp và checklist trước khi đưa tên vào bản thảo.
+
+
+## 21. Sổ công dụng thực vật, động vật và thành phẩm
+
+- Tài liệu: [01_WORLD/17_GLOBAL_FLORA_FAUNA_AND_PRACTICAL_USE_REGISTRY_DRAFT_0.1.md](01_WORLD/17_GLOBAL_FLORA_FAUNA_AND_PRACTICAL_USE_REGISTRY_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, thiết lập lớp dữ liệu công dụng gắn với loài: di chuyển/vật cưỡi/vận tải, tu luyện, luyện đan, ẩm thực/linh thiện, chế tạo, nông nghiệp, sinh hoạt, quân sự, thương mại và sinh thái.
+- Phân biệt vật cưỡi mặt đất, vật cưỡi bay, thủy thú, thú thồ, thú kéo, sinh vật đưa tin và trinh sát; mọi khả năng mang tải phải có giới hạn sinh học, năng lượng, thời gian nghỉ và điều kiện huấn luyện.
+- Thiết lập liên kết truy ngược thành phẩm đan dược/món ăn/vật liệu tới nguyên liệu, loài nguồn, bộ phận thu hoạch, khu vực, mùa vụ, nguồn cung và công dụng khác.
+- Bổ sung checklist continuity để tránh mâu thuẫn khi viết cảnh cưỡi linh thú, luyện đan, chế biến linh thiện và khai thác tài nguyên.
+- Không chốt loài, công thức, năng lực hoặc phân bố cụ thể thành CANON; mọi hồ sơ ứng viên vẫn PROVISIONAL/OPEN.
