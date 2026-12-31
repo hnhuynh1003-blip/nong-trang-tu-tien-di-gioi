@@ -54,3 +54,6 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 
 - [Cấu trúc chính trị nhân tộc hiện tại 0.1](01_WORLD/03_HUMAN_POLITICAL_MAP_DRAFT_0.1.md) — **PROVISIONAL**, khung đa cực về quốc gia, tông môn, gia tộc, thương hội, dân sinh và không gian quyền lực.
+
+
+- [Cấu hình chính thể nhân tộc đại diện 0.1](01_WORLD/04_HUMAN_POLITICAL_ENTITIES_DRAFT_0.1.md) — **PROVISIONAL**, bốn mô hình thử nghiệm về nông nghiệp, thương mại, tông môn và vùng biên.
