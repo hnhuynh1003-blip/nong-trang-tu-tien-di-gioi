@@ -438,3 +438,13 @@ Khung đã duyệt gồm:
 - Triển khai khung lịch sử nhân tộc xuyên sáu thời đại: Sơ Khai, Vạn Tộc Khai Minh, Thịnh Thế Vạn Pháp, Đại Kiếp Phân Thiên, Chư Tộc Phân Trị và Hiện Tại.
 - Tập trung vào chuyển biến xã hội, nông nghiệp, thương mại, tri thức, quyền lực, di cư, đứt gãy và di sản lịch sử.
 - Chưa gán niên đại tuyệt đối, tên triều đại, quốc gia hoặc nhân vật lịch sử.
+
+
+## 16. Bản nháp cấu trúc chính trị nhân tộc hiện tại
+
+- Tài liệu: [01_WORLD/03_HUMAN_POLITICAL_MAP_DRAFT_0.1.md](01_WORLD/03_HUMAN_POLITICAL_MAP_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- Xây dựng mô hình quyền lực đa cực, quan hệ giữa nhà nước, tông môn, gia tộc, thương hội, cộng đồng địa phương và vùng biên.
+- Làm rõ các cơ chế hành chính, thuế, tư pháp, quân sự, giao thông, thương mại, dân sinh và quyền sử dụng đất/nước.
+- Đưa ra các vùng địa lý chức năng và mẫu hồ sơ quốc gia/chính thể để sử dụng khi dựng bản đồ.
+- Chưa xác định số lượng quốc gia, tên riêng, thủ đô, đường biên, tiền tệ hoặc niên đại cụ thể.
