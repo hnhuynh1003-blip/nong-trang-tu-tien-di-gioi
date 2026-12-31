@@ -177,3 +177,13 @@
 - Bổ sung cộng đồng xuyên vùng, mạng lưới hàng hóa/giống cây/tri thức, hiệp ước, xung đột, ký ức lịch sử và diễn giải cạnh tranh.
 - Liên kết lịch sử di cư với tuyến nông trang thông qua giống cây, kỹ thuật canh tác, cộng đồng di cư và di tích; không biến nữ chính thành trung tâm của mọi biến cố.
 - Cập nhật Master Story Bible và README; toàn bộ nội dung module 15 vẫn PROVISIONAL, chưa xác lập tên nền văn minh, niên đại, hiệp ước hoặc tuyến giao thông chính thức.
+
+
+## v2.3 — 31/12/2026
+- Ghi nhận tác giả duyệt Module 15 ở cấp khung phương pháp và cấu trúc phân tích; các hành lang, dòng di cư, nền văn minh giả định, hiệp ước và chi tiết lịch sử vẫn PROVISIONAL/OPEN.
+- Tạo `01_WORLD/16_GLOBAL_NAMING_AND_BESTIARY_REGISTRY_DRAFT_0.1.md` làm sổ đăng ký trung tâm cho tên thời đại, động vật thường, linh thú, thực vật, địa danh, bí danh và thuật ngữ.
+- Đưa sáu thời đại CANON vào registry với ERA-ID ổn định; xác lập quy tắc đặt tên, alias, đổi tên, chống trùng lặp và phân biệt trạng thái biên tập với độ chắc chắn trong thế giới.
+- Tập hợp các tên địa điểm làm việc từ Module 12 và 14 thành danh mục tra cứu có mã tạm; giữ nguyên trạng thái PROVISIONAL.
+- Bổ sung danh sách động vật thông thường ứng viên theo A–E dựa trên sinh cảnh khái quát; không xác nhận phân bố cụ thể hoặc bắt buộc sử dụng mọi loài.
+- Thiết lập biểu mẫu registry linh thú, hồ sơ loài, liên kết loài–sinh cảnh–địa điểm–thời đại và quy trình đăng ký tên mới; chưa tự ý tạo tên linh thú chính thức.
+- Cập nhật Master Story Bible và README; danh mục ứng viên và quy chuẩn Module 16 chờ tác giả duyệt.
