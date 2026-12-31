@@ -304,3 +304,83 @@ Cấu trúc dự kiến khi dự án phát triển:
 - CHANGELOG.md — lịch sử cập nhật.
 
 Chỉ tạo thư mục khi có tài liệu thực tế để lưu; tránh tạo cấu trúc rỗng không cần thiết.
+
+
+---
+
+## 12. Phong cách kể chuyện và nguyên tắc triển khai cốt truyện
+
+**Trạng thái: CANON về định hướng sáng tác; chi tiết triển khai từng arc vẫn PROVISIONAL/OPEN.**
+
+### 12.1. Hai lớp cốt truyện
+
+- **Tiểu thuyết gốc** là nền tảng nhân quả: cung cấp lịch sử nhân vật, sự kiện, thế lực, bí mật, mối quan hệ và những biến cố có thể xảy ra.
+- **Câu chuyện thực tế sau xuyên việt** là tuyến kể chính. Các sự kiện nguyên tác không bắt buộc lặp lại theo đúng thứ tự hoặc kết quả cũ.
+- Nhân vật nguyên tác vẫn là những cá thể tồn tại trong thế giới thực. Không tạo một bản sao riêng chỉ vì vai trò của họ thay đổi.
+- Mỗi nhân vật dùng một hồ sơ định danh thống nhất; hồ sơ ghi riêng vai trò, quan hệ, lựa chọn và số phận trong nguyên tác và trong thực tế.
+- Khi nữ chính không can thiệp, thế giới và các nhân vật vẫn tiếp tục hành động theo mục tiêu, thông tin và lợi ích của họ.
+
+### 12.2. Phong thái nữ chính và nhịp truyện
+
+- Nữ chính có phong thái cá mặn, thích cuộc sống thoải mái, thực tế, lạc quan và không chủ động gánh vác đại cục.
+- Nữ chính thường ưu tiên lợi ích thiết thực, sự an toàn, đồ ăn ngon, nơi ở dễ chịu, nông trang và những mối quan hệ đáng quý.
+- Chất chill không đồng nghĩa với thụ động, thiếu mục tiêu hoặc không có xung đột. Nữ chính vẫn đưa ra lựa chọn, giải quyết vấn đề và chịu hậu quả, nhưng không bị ép thành người hùng cứu thế giới.
+- Xung đột có thể đến từ nhu cầu đời sống, tài nguyên, hiểu lầm, khác biệt văn hóa, lời hứa, trách nhiệm, bí mật, lợi ích thế lực hoặc những biến cố lớn.
+- Nữ chính có thể vô tình làm thay đổi đại cục thông qua những lựa chọn nhỏ và hợp tính cách; không biến mọi hành động đời thường thành âm mưu định mệnh.
+- Giữ cân bằng giữa sinh hoạt nông trang, khám phá, hài hước, phiêu lưu, tình cảm và các tuyến bí ẩn. Không để nhiều chương liên tiếp chỉ lặp lại một hoạt động mà không có thay đổi, phát hiện, quan hệ hoặc tiến triển.
+- Mỗi arc cần có điểm khởi phát, mong muốn/mục tiêu, trở ngại, lựa chọn, kết quả và hệ quả nối sang arc sau. Có thể kết thúc nhẹ nhàng, không nhất thiết phải bằng chiến đấu hoặc đại biến cố.
+- Nhịp truyện nên luân phiên giữa đoạn thư giãn, đoạn có tiến triển, đoạn căng thẳng vừa đủ và khoảng lắng để nhân vật tiêu hóa trải nghiệm. Sau biến cố lớn cần có thời gian hồi phục và sinh hoạt, không chuyển ngay sang khủng hoảng lớn tiếp theo.
+
+### 12.3. Tình cảm và quan hệ
+
+- Định hướng tuyến tình cảm là dạng ensemble: có thể tồn tại nhiều tuyến tình cảm song song, không mặc định chỉ có một người dành cho nữ chính.
+- Không biến ensemble thành hậu cung hời hợt. Mỗi quan hệ cần có nền tảng, tương tác riêng, nhịp phát triển và sự lựa chọn có ý nghĩa.
+- Tình cảm phát triển qua thời gian, hành động, sự tin tưởng, bất đồng, chia sẻ và hoàn cảnh chung; không mặc định yêu ngay khi gặp.
+- Các nhân vật nữ có mục tiêu, quan hệ, công việc và tuyến phát triển độc lập. Họ có thể yêu, không yêu, rời đi, lựa chọn người khác hoặc bất đồng với nữ chính.
+- Tình bạn, đồng minh, tri kỷ, đối thủ, cộng sự, sư đồ và tình yêu cần được phân biệt; không gắn nhãn tình cảm quá sớm.
+- Những tuyến tình cảm không nhất thiết có kết quả giống nhau. Có thể có tình cảm đơn phương, chậm nhận ra, không thành, xa cách hoặc phát triển thành quan hệ bền vững, miễn là được xây dựng thuyết phục.
+- Không dùng ghen tuông, hiểu lầm kéo dài hoặc tranh giành nữ chính làm xung đột mặc định. Ưu tiên khác biệt tính cách, nhu cầu, giá trị sống và hoàn cảnh.
+
+### 12.4. Quy mô hồ sơ nhân vật
+
+- Nhân vật trọng yếu phải có hồ sơ đầy đủ: danh tính/tên, tuổi, chủng tộc, xuất thân, ngoại hình, tính cách, thói quen, năng lực và giới hạn, quá khứ, mục tiêu, bí mật, quan hệ, tuyến nguyên tác, tuyến thực tế và kết cục dự kiến.
+- Nhân vật phụ có ảnh hưởng đáng kể cần hồ sơ vừa đủ để giữ continuity và giải thích động cơ.
+- Vai quần chúng hoặc vai chỉ xuất hiện ngắn có thể được ghi trong danh sách nhân vật theo nhóm/vai trò, không bắt buộc tạo hồ sơ dài.
+- Không cần tạo đủ mọi chức danh trong mỗi thế lực trước khi cốt truyện cần họ. Chỉ đặt tên và phát triển nhân vật khi vai trò, quan hệ hoặc sự kiện của họ có ích cho câu chuyện.
+- Tên, cách nói, tính cách và xuất thân phải đa dạng; tránh để các nhân vật cùng một kiểu “lạnh lùng”, “thông minh”, “bí ẩn” hoặc chỉ khác nhau ở tên.
+
+### 12.5. Thế giới, lịch sử và học thuyết
+
+- Hồ sơ thế giới cần có lịch sử theo thời đại, biến cố, sự hình thành và tan rã của thế lực, di cư/chia tách chủng tộc, thay đổi địa lý và di sản còn sót lại.
+- Xây dựng các học thuyết/giả thuyết trong thế giới về nguồn gốc linh khí, ma khí, linh căn, thần thức, thiên đạo, cảnh giới, sinh mệnh, linh thú, bí cảnh và quan hệ giữa các chủng tộc.
+- Phân biệt rõ: sự thật khách quan của thế giới; học thuyết được một trường phái/tông môn tin tưởng; truyền thuyết dân gian; tuyên truyền chính trị/tôn giáo; và giả thuyết chưa được kiểm chứng.
+- Mỗi học thuyết cần có nguồn gốc, người/nhóm đề xuất, luận cứ, giới hạn, phản biện và ảnh hưởng thực tế đến tu luyện, xã hội hoặc chính trị.
+- Không đưa thuật ngữ khoa học hiện đại vào như lời giải thích tuyệt đối nếu thế giới chưa có nền tảng tương ứng. Có thể dùng các học thuyết cạnh tranh và để nhân vật kiểm chứng dần.
+- Lịch sử và lý thuyết phải có tác dụng trong cốt truyện: giải thích cơ chế, tạo bất đồng, dẫn đến khám phá hoặc làm thay đổi quyết định; không chỉ là phần thuyết minh trang trí.
+
+### 12.6. Phong cách tiểu thuyết gốc và vị trí của nó
+
+- Định hướng tiểu thuyết gốc: tiên hiệp truyền thống, lấy tu luyện, tông môn, cơ duyên, bí cảnh và tranh đấu thế lực làm chất liệu; có các tuyến tình cảm ensemble.
+- Trong câu chuyện thực tế, nguyên tác chủ yếu là nền tảng và nguồn tham chiếu. Nữ chính, nông trang, các mối quan hệ và cuộc sống mới là trọng tâm kể chuyện.
+- Các nhân vật và sự kiện nguyên tác có thể xuất hiện trở lại, nhưng vai trò và kết quả thay đổi theo logic thế giới và hành động của từng nhân vật.
+- Không ép nữ chính tham gia mọi sự kiện nguyên tác. Việc nàng bỏ qua một sự kiện cũng có thể tạo hệ quả, nhưng không phải sự kiện nào cũng phải tìm cách kéo nàng vào.
+
+### 12.7. Quy trình duyệt và đối soát Gemini
+
+1. Hoàn thiện một cụm nội dung đủ rõ (hồ sơ nhân vật, lịch sử, học thuyết, arc, cơ chế hoặc quan hệ).
+2. Tự kiểm tra continuity, động cơ, nguyên nhân-kết quả, giới hạn năng lực và mâu thuẫn với CANON.
+3. Khi tác giả duyệt cụm nội dung để kiểm chứng, xuất một tài liệu Word có đủ hồ sơ, dàn ý, sơ đồ/bảng quan hệ, timeline, hướng dẫn sử dụng và danh sách câu hỏi cần phản biện.
+4. Tác giả gửi tài liệu Word thủ công cho Gemini vì Gemini không đọc trực tiếp repository GitHub trong quy trình này.
+5. Đối chiếu phản hồi Gemini với Story Bible; phân loại lỗi logic, đề xuất hữu ích, ý kiến chủ quan và nhận xét không phù hợp.
+6. Chỉ cập nhật CANON khi tác giả đồng ý. Gemini là người phản biện, không phải người quyết định.
+7. Ghi lại các thay đổi đã được duyệt trong GitHub và CHANGELOG.
+
+### 12.8. Hướng dẫn sử dụng quy tắc này
+
+- Khi viết đại cương, mỗi arc cần ghi: mục tiêu, nhân vật tham gia, xung đột, diễn biến chính, kết quả, thay đổi quan hệ, thông tin mới, hệ quả và nhịp cảm xúc.
+- Khi lập hồ sơ nhân vật, luôn kiểm tra cả tuyến nguyên tác lẫn tuyến thực tế; không nhân đôi một nhân vật thành hai cá thể.
+- Khi viết tình cảm, ghi nhận mức độ quan hệ theo tiến trình và bằng chứng tương tác; không nhảy cấp cảm xúc.
+- Khi xây dựng bí ẩn/lý thuyết, ghi rõ điều nhân vật tin, điều họ biết và sự thật khách quan (nếu đã xác định); tránh để nhân vật biết thông tin ngoài phạm vi tiếp cận.
+- Khi rà soát một arc, kiểm tra xem arc có thay đổi ít nhất một trong các yếu tố: tình trạng/mục tiêu, quan hệ, hiểu biết, tài nguyên, địa điểm, thế lực hoặc rủi ro. Nếu không có thay đổi đáng kể, cân nhắc rút gọn hoặc kết hợp.
+- Không áp dụng công thức này máy móc cho mọi chương; đây là công cụ giữ nhịp và continuity, không phải khuôn cứng.
+
