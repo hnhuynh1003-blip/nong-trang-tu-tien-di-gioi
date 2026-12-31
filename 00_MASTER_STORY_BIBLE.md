@@ -657,3 +657,17 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Các học thuyết năng lượng hiện có tiếp tục là giả thuyết cạnh tranh; không dùng một học thuyết chưa được xác nhận để giải thích mọi hiện tượng.
 
 **OPEN:** bản chất khách quan của linh căn; quy luật di truyền/thức tỉnh; cơ chế tu luyện riêng từng chủng tộc; chi tiết cảnh giới; hệ thống ma pháp; tiêu chuẩn chứng nhận nghề; cơ chế phục hồi Kim Đan và căn cơ của nguyên chủ.
+
+
+---
+
+## 25. Danh mục thế lực và hai đại cương cốt truyện
+
+**Trạng thái:** Các tài liệu mới đều PROVISIONAL; tên riêng và diễn biến chưa được tác giả duyệt thành CANON.
+
+- Module 22 `01_WORLD/22_POLITICAL_POWERS_REGISTRY_DRAFT_0.1.md`: đề xuất bốn chính thể đại diện (Vân Chiêu Hoàng Triều, Thương Hải Minh, Huyền Nhạc Quốc, Bắc Minh Liên Địa), sáu tông môn trọng yếu, sáu gia tộc và ba tổ chức thương mại/vận tải. Tên và quan hệ đều PROVISIONAL; tông môn của nguyên chủ chưa xác định. Chưa mở rộng danh mục ngoài quy mô vừa đủ.
+- Plot 00 `04_PLOT/00_ORIGINAL_NOVEL_OUTLINE_DRAFT_0.1.md`: khung tiểu thuyết gốc năm hồi, từ hành trình nữ chính nguyên tác đến đại hội luận võ, biến cố nguyên chủ, bí mật thế giới và kết cục. Danh tính, mục tiêu ám sát, người xúi giục, cơ chế hộ thể và kết thúc vẫn OPEN.
+- Plot 01 `04_PLOT/01_POST_TRANSITION_STORY_OUTLINE_DRAFT_0.1.md`: khung tám quyển cho tuyến truyện thực tế sau xuyên việt, lấy nông trang và đời sống làm điểm tựa, du hành và quan hệ làm trải nghiệm, tìm nguyên liệu/chuyên gia chữa Kim Đan làm động lực dài hạn.
+- Hướng tác giả vừa chọn: phong cách tên cổ phong Hán Việt; quy mô thế lực vừa đủ.
+- Hướng chữa trị Kim Đan: hệ thống cung cấp manh mối, nữ chính tự quyết định hành trình; nguyên liệu cần được đánh giá/sơ chế/điều chế bởi chuyên gia phù hợp. Không dựng cơ chế rườm rà chỉ để hợp thức hóa chữa trị. Đây là hướng triển khai PROVISIONAL cho đến khi tác giả duyệt chi tiết.
+- Không thay đổi các canon nền tảng về năm địa vực, sáu thời đại, thân phận nguyên chủ, tính cách nữ chính, nông trang cố định và giới hạn hệ thống.
