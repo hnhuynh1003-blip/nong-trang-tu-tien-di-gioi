@@ -421,3 +421,11 @@ Khung đã duyệt gồm:
 - Chiều sâu lịch sử và chính trị không được biến nữ chính thành người buộc phải tranh quyền hoặc cứu thế giới.
 - Nông trang và cộng đồng là trục đời sống; lịch sử, nền văn minh, du hành và bí ẩn mở rộng thế giới xung quanh trục đó.
 - Mỗi nền văn minh cần có lịch sử, kinh tế, xã hội, văn hóa, quyền lực, sinh thái và đời sống thường ngày; không áp một khuôn xã hội cho mọi chủng tộc.
+
+
+## 14. Bản nháp nền văn minh nhân tộc
+
+- Tài liệu nghiên cứu tiếp theo: [01_WORLD/01_HUMAN_CIVILIZATION_DRAFT_0.1.md](01_WORLD/01_HUMAN_CIVILIZATION_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- Nội dung gồm các mô hình chính trị, cách xây dựng triều đại, tầng lớp xã hội, kinh tế/nông nghiệp, quan hệ tông môn–chính quyền, luật pháp, đời sống thường ngày và ký ức lịch sử.
+- Chưa đặt tên triều đại, quốc gia hoặc nhân vật lịch sử; cần thống nhất bản đồ và niên đại trước.
