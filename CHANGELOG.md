@@ -87,3 +87,11 @@
 - Xác nhận năm địa vực năng lượng không đồng nhất với lục địa hoặc năm tầng không gian; tiếp tục giữ quan hệ chồng lấn/tiếp giáp/đan xen ở mức khái niệm.
 - Giữ OPEN các chi tiết: số lượng, tên gọi, hình dạng, phương hướng, kích thước, vị trí lục địa và đại dương; ranh giới năm địa vực; cấu trúc Thiên khuyết; vị trí nông trang và các địa danh.
 - Cập nhật tài liệu cấu trúc, Master Story Bible và README; chưa tạo bản đồ chi tiết hoặc tự ý chốt địa danh.
+
+
+## v1.2 — 31/12/2026
+- Tạo `01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md` để chuyển cấu trúc thế giới CANON thành bản đồ khung có bố cục không gian làm việc.
+- Đề xuất bốn khối lục địa lớn A–D và một vùng đất phía bắc E làm đơn vị thử nghiệm; nhấn mạnh số lượng, hình dạng và quan hệ kết nối vẫn OPEN.
+- Bổ sung sơ đồ khái niệm, khung địa mạo/khí hậu, lớp năm địa vực năng lượng, lớp địa hình fantasy, hành lang giao thông và tiêu chí kiểm tra khoảng cách.
+- Giữ nguyên CANON về mô hình nhiều lục địa, đại dương, quần đảo và vùng không gian dị thường có chọn lọc; không tự chốt ranh giới địa vực, địa danh hoặc vị trí nông trang.
+- Cập nhật Master Story Bible và README; bản đồ khung vẫn PROVISIONAL, chờ tác giả đánh giá bố cục.
