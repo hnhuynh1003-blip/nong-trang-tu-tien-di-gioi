@@ -528,3 +528,8 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Người biên soạn đề xuất E nối với A (PROVISIONAL), thay vì B, do A có thể tiếp nhận hành lang đất liền rộng và chuyển tiếp sinh thái vĩ độ cao mà không xung đột với địa hình phân cắt dự kiến của B.
 - Bổ sung cấu hình chức năng các hệ thống sơn mạch A, A–E, B, C và cung đảo D; đề xuất hướng thoát nước, các loại hồ, vùng đồng bằng tiềm năng và danh sách kiểm tra mâu thuẫn thủy văn. Tất cả vị trí và cấu hình cụ thể vẫn PROVISIONAL/OPEN.
 - Không xác lập vị trí nông trang, quốc gia, chủng tộc, tên địa danh hoặc ranh giới địa vực.
+
+
+## Khung khí hậu và sinh thái toàn cầu
+
+- [Global Climate & Ecology Framework v0.1](01_WORLD/09_GLOBAL_CLIMATE_AND_ECOLOGY_DRAFT_0.1.md) — **PROVISIONAL**, xây dựng đới khí hậu, hoàn lưu khí quyển, gió mùa, hải lưu, biome, sinh thái fantasy và điều kiện nông nghiệp. Không thay đổi CANON về cấu trúc thế giới; các phân bố cụ thể còn mở.
