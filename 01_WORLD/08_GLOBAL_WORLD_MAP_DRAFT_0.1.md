@@ -370,3 +370,11 @@ Bước tiếp theo là kiểm tra mô hình kiến tạo làm việc, sau đó 
 ## 12. Liên kết với khung khí hậu và sinh thái
 
 Khí hậu, gió mùa, hải lưu, biome và điều kiện nông nghiệp được phát triển riêng trong [Global Climate & Ecology Framework v0.1](09_GLOBAL_CLIMATE_AND_ECOLOGY_DRAFT_0.1.md). Tài liệu này giữ trạng thái PROVISIONAL và không thay thế các nguyên tắc địa mạo/thủy hệ ở đây. Lựa chọn E–A tiếp tục là đề xuất PROVISIONAL.
+
+
+## 13. Liên kết khí quyển, hải lưu và lưu vực đại diện
+
+- [Global Atmospheric Circulation & Ocean Currents v0.1](10_GLOBAL_ATMOSPHERIC_CIRCULATION_AND_OCEAN_CURRENTS_DRAFT_0.1.md) — **PROVISIONAL**, mô hình gió hành tinh, gió mùa, hải lưu, bão và rủi ro hàng hải.
+- [Representative Watershed Profile — C Southern Monsoon Basin v0.1](11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, lưu vực C bắt nguồn từ miền nâng C-1, đi qua đồng bằng ngập lũ và thoát ra hải vực phía nam; dùng làm lưu vực đại diện để nghiên cứu đất, sinh thái, nông nghiệp và cộng đồng.
+
+Việc chọn lưu vực C là quyết định làm việc cho vòng nghiên cứu này, không phải vị trí nông trang hay địa danh CANON.
