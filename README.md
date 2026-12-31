@@ -48,3 +48,6 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 ## Bản nháp đang phát triển
 
 - [Khung nền văn minh nhân tộc 0.1](01_WORLD/01_HUMAN_CIVILIZATION_DRAFT_0.1.md) — **PROVISIONAL**, chưa được duyệt thành CANON. Tài liệu nghiên cứu mô hình chính trị, triều đại, kinh tế, xã hội, tông môn, luật pháp và đời sống.
+
+
+- [Khung lịch sử nhân tộc qua sáu thời đại 0.1](01_WORLD/02_HUMAN_HISTORY_TIMELINE_DRAFT_0.1.md) — **PROVISIONAL**, chưa được duyệt; xây dựng tiến trình xã hội và di sản nhân tộc từ Sơ Khai đến Hiện Tại.
