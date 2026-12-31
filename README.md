@@ -84,4 +84,4 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 - [Mạng lưới di cư và giao thoa văn minh toàn cầu 0.1](01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md) — **PROVISIONAL**, mô hình di cư qua sáu thời đại, hành lang giao lưu A–E, hình thành/tan rã văn minh, cộng đồng xuyên vùng, luồng hàng hóa–giống cây–tri thức, hiệp ước, ký ức lịch sử và tác động đến tuyến nông trang.
 
-- [Sổ đăng ký danh pháp, linh thú, động vật và địa danh 0.1](01_WORLD/16_GLOBAL_NAMING_AND_BESTIARY_REGISTRY_DRAFT_0.1.md) — **PROVISIONAL**, quy chuẩn mã định danh và quản lý tên thời đại, động vật thường, linh thú, địa danh, alias và phân bố theo khu vực/sinh cảnh/thời đại; gồm danh sách động vật ứng viên A–E và các địa danh làm việc đã có.
+- [Sổ đăng ký danh pháp, linh thú, động vật và địa danh 0.1](01_WORLD/16_GLOBAL_NAMING_AND_BESTIARY_REGISTRY_DRAFT_0.1.md) — **PROVISIONAL**, quy chuẩn mã định danh và quản lý tên thời đại, động vật thường, linh thú, địa danh, alias và phân bố theo khu vực/sinh cảnh/thời đại; gồm danh sách động vật ứng viên A–E, 10 tên linh thú ứng viên và các địa danh làm việc đã có.
