@@ -601,6 +601,6 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Thiết lập mã định danh ổn định cho thời đại (ERA), động vật thường (FAU), linh thú (BST), thực vật (FLO), khu vực/sinh cảnh/địa điểm (REG/HAB/LOC), bí danh (ALS) và thuật ngữ (TRM).
 - Phân biệt trạng thái biên tập với mức độ chắc chắn trong thế giới; một tên gọi/ghi chép không tự động chứng minh sự tồn tại của loài.
 - Tập hợp sáu thời đại CANON; tổng hợp danh sách động vật thông thường ứng viên theo A–E; không xác nhận toàn bộ loài hoặc phân bố cụ thể.
-- Thiết lập registry linh thú theo hình thái, năng lượng, sinh cảnh, sinh thái, hành vi, năng lực, giới hạn, mức nguy hiểm và quan hệ với cư dân; chưa tự ý tạo loài linh thú chính thức.
+- Thiết lập registry linh thú theo hình thái, năng lượng, sinh cảnh, sinh thái, hành vi, năng lực, giới hạn, mức nguy hiểm và quan hệ với cư dân; bổ sung 10 tên linh thú ứng viên theo A–E, chưa phải loài chính thức.
 - Tập hợp các địa danh làm việc từ Module 12 và 14, gắn mã tạm và nguồn tài liệu; các tên này vẫn PROVISIONAL.
 - Thiết lập bảng liên kết loài–sinh cảnh–địa điểm–thời đại, quy tắc alias, đổi tên, chống trùng lặp và checklist trước khi đưa tên vào bản thảo.
