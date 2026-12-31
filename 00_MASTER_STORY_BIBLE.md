@@ -533,3 +533,10 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 ## Khung khí hậu và sinh thái toàn cầu
 
 - [Global Climate & Ecology Framework v0.1](01_WORLD/09_GLOBAL_CLIMATE_AND_ECOLOGY_DRAFT_0.1.md) — **PROVISIONAL**, xây dựng đới khí hậu, hoàn lưu khí quyển, gió mùa, hải lưu, biome, sinh thái fantasy và điều kiện nông nghiệp. Không thay đổi CANON về cấu trúc thế giới; các phân bố cụ thể còn mở.
+
+
+## Khí quyển, hải lưu và lưu vực đại diện
+
+- [Global Atmospheric Circulation & Ocean Currents v0.1](01_WORLD/10_GLOBAL_ATMOSPHERIC_CIRCULATION_AND_OCEAN_CURRENTS_DRAFT_0.1.md) — **PROVISIONAL**, mô hình hoàn lưu gió, gió mùa, hải lưu, bão và rủi ro hàng hải.
+- [Representative Watershed Profile — C Southern Monsoon Basin v0.1](01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, nghiên cứu chi tiết một lưu vực ở C: địa hình, thủy văn, đất, thảm thực vật, linh thú, cây trồng, mùa vụ, cộng đồng và kinh tế.
+- **Lựa chọn làm việc:** chọn lưu vực C, thượng nguồn miền nâng C-1 và cửa thoát ra hải vực phía nam làm lưu vực đại diện. Đây không phải CANON, không xác định vị trí nông trang và chưa đặt tên riêng/tọa độ.
