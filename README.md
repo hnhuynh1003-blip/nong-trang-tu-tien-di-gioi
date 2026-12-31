@@ -68,3 +68,5 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [Cấu trúc toàn thế giới tiên hiệp–fantasy 0.1](01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md) — **CANON ở cấp mô hình**, tác giả đã duyệt cấu trúc nhiều lục địa, đại dương, quần đảo và vùng không gian đặc biệt; số lượng, tên gọi, vị trí và bản đồ chi tiết vẫn OPEN.
 
 - [Bản đồ khung toàn thế giới — Global World Map v0.1](01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md) — **PROVISIONAL**, triển khai bố cục đã duyệt: các lục địa bao quanh đại dương trung tâm, E nối với một lục địa khác, quần đảo có cả vai trò cầu nối và cách ly; hình dạng/vị trí/số lượng cụ thể vẫn chưa chốt; đã bổ sung khung kiến tạo, đề xuất E nối A và cấu hình sơn mạch–thủy hệ ở trạng thái PROVISIONAL.
+
+- [Khung khí hậu và sinh thái toàn cầu 0.1](01_WORLD/09_GLOBAL_CLIMATE_AND_ECOLOGY_DRAFT_0.1.md) — **PROVISIONAL**, khung đới khí hậu, gió mùa/hải lưu, vùng sinh thái, sinh thái fantasy và điều kiện nông nghiệp; chưa chốt phân bố cụ thể.
