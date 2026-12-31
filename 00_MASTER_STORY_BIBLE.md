@@ -524,4 +524,5 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Bổ sung lớp địa mạo/khí hậu, lớp năm địa vực năng lượng, lớp địa hình fantasy và các hành lang giao thông.
 - Bố cục được tác giả duyệt ở cấp quan hệ không gian: các lục địa bao quanh một đại dương trung tâm; vùng đất E nối với một lục địa khác; quần đảo kết hợp cả vai trò cầu nối và vùng cách ly.
 - Hình dạng, vị trí, tỷ lệ, số lượng lục địa/đại dương, bên nối của E, từng cụm quần đảo, địa mạo và ranh giới địa vực vẫn PROVISIONAL/OPEN.
+- Đã bổ sung khung kiến tạo làm việc PROVISIONAL: giả thuyết nguồn gốc đại dương trung tâm, miền kiến tạo chức năng, ba kiểu ranh giới, các cơ chế có thể hình thành kết nối E, cùng nguyên tắc liên kết sơn mạch–lưu vực–sông–hồ. Chưa chốt số lượng hoặc ranh giới mảng kiến tạo.
 - Không xác lập vị trí nông trang, quốc gia, chủng tộc, tên địa danh hoặc ranh giới địa vực.
