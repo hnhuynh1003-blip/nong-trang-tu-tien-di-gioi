@@ -57,3 +57,6 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 
 - [Cấu hình chính thể nhân tộc đại diện 0.1](01_WORLD/04_HUMAN_POLITICAL_ENTITIES_DRAFT_0.1.md) — **PROVISIONAL**, bốn mô hình thử nghiệm về nông nghiệp, thương mại, tông môn và vùng biên.
+
+
+- [Địa lý và mạng lưới giao thương nhân tộc 0.1](01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md) — **PROVISIONAL**, đề xuất bố trí tương đối bốn chính thể A–D, thủy hệ, địa hình, tuyến vận tải, luồng hàng, vùng ảnh hưởng và cửa tiếp xúc liên địa vực.
