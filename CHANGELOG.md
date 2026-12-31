@@ -37,3 +37,10 @@
 - Tạo `01_WORLD/02_HUMAN_HISTORY_TIMELINE_DRAFT_0.1.md`, triển khai lịch sử nhân tộc xuyên sáu thời đại của World Bible.
 - Bổ sung các chuỗi nhân quả về định cư/nông nghiệp, thương mại/đô thị, tri thức/quyền lực và đứt gãy/tái thiết hậu Đại Kiếp.
 - Bản nháp giữ trạng thái PROVISIONAL; chưa gán năm tháng tuyệt đối, tên triều đại, quốc gia hoặc nhân vật lịch sử.
+
+
+## v0.6 — 31/12/2026
+- Tạo `01_WORLD/03_HUMAN_POLITICAL_MAP_DRAFT_0.1.md` về cấu trúc chính trị và không gian quyền lực nhân tộc trong thời đại Hiện Tại.
+- Bổ sung mô hình đa cực; phân tích quyền hạn nhà nước, quan hệ với tông môn/gia tộc/thương hội, vùng địa lý chức năng, dân sinh, kinh tế liên vùng và ngoại giao.
+- Thêm mẫu hồ sơ quốc gia/chính thể và danh sách lỗi logic cần tránh.
+- Tài liệu giữ trạng thái PROVISIONAL; chưa đặt tên quốc gia, thủ đô, đường biên, tiền tệ hoặc niên đại cụ thể.
