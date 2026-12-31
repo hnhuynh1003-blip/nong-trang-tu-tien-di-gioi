@@ -495,7 +495,7 @@ Không để một nhân vật kể chuyện hoặc một cuốn cổ thư tự 
 - **Nền tảng:** các trung tâm tri thức trao đổi học viên, bản thảo, khảo sát và chuyên gia.
 - **Thế mạnh:** tích lũy tri thức, nghiên cứu năng lượng, y dược, pháp khí, bản đồ và đào tạo.
 - **Điểm yếu:** bí truyền, tranh chấp truyền thừa, phụ thuộc tài trợ và nguy cơ tri thức bị quân sự hóa.
-- **Khả năng tan rã:** phân裂 học phái, mất thư viện, thanh trừng, cấm thuật hoặc đứt chuỗi truyền thừa.
+- **Khả năng tan rã:** phân rã học phái, mất thư viện, thanh trừng, cấm thuật hoặc đứt chuỗi truyền thừa.
 - **Di sản:** thuật ngữ, bản thảo, hệ thống khảo hạch, học phái hậu duệ và tranh luận học thuật.
 
 ### 11.5. Cộng đồng hỗn cư hậu biến cố
