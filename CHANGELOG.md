@@ -150,3 +150,11 @@
 - Xây dựng các thiết chế tôn giáo và mạng lưới địa điểm gồm đô thị, trấn nông nghiệp, bến cửa sông, đền miếu, rừng giới hạn, đầm cổ, di tích thủy lợi, cổ đạo, phân viện tu luyện và trạm khảo sát linh thực.
 - Phân định cách địa điểm/thế lực có thể phục vụ cả tuyến tiểu thuyết gốc và tuyến thực tế sau xuyên việt; giữ cho cộng đồng và thiết chế vận hành độc lập với nữ chính.
 - Cập nhật README, Master Story Bible và liên kết từ hồ sơ lưu vực C. Toàn bộ nội dung mới vẫn PROVISIONAL; tên gọi là tên làm việc, không xác lập chủng tộc, quốc gia, bản đồ hoặc sự thật siêu hình.
+
+
+## v2.0 — 31/12/2026
+- Tạo `01_WORLD/13_GLOBAL_HISTORY_MIGRATION_AND_POWER_DRAFT_0.1.md` để mở rộng thiết kế từ lưu vực C sang toàn thế giới.
+- Xây dựng khung lịch sử xuyên sáu thời đại, cơ chế hình thành/di cư/giao thoa cộng đồng và ma trận khu vực làm việc A–E; nhấn mạnh chủng tộc không đồng nhất với cộng đồng văn hóa hoặc chính thể.
+- Bổ sung mô hình quyền lực phân lớp cho đô thị, cảng, đất đai, tài nguyên và tuyến giao thương; phân tích nguồn lực, giới hạn và xung đột của tông môn, thương hội, đền thờ và liên minh bộ tộc.
+- Bổ sung khung liên kết di tích/sự kiện/tín ngưỡng với tiểu thuyết gốc, mạng lưới địa điểm phục vụ hành trình nữ chính và checklist continuity.
+- Cập nhật Master Story Bible và README. Toàn bộ nội dung mới giữ trạng thái PROVISIONAL; C là trường hợp địa phương, không phải trung tâm mặc định của toàn thế giới.
