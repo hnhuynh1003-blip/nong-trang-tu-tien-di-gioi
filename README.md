@@ -92,3 +92,10 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 
 - [Hệ thống linh dược, đan phương và linh thiện 0.1](01_WORLD/19_MEDICINE_PILLS_AND_SPIRIT_CUISINE_DRAFT_0.1.md) — **PROVISIONAL**, thiết kế phân loại thực phẩm/dược liệu/đan dược/linh thiện/thức ăn linh thú; công thức mẫu, sơ chế, độc tính, giới hạn, truy xuất nguồn gốc và chuỗi cung ứng.
+
+
+### Module 20–21 — Tu luyện và nghề nghiệp
+- [20 — Hệ thống tu luyện, linh căn và thể chất](01_WORLD/20_CULTIVATION_ROOTS_BODIES_AND_PATHS_DRAFT_0.1.md) — PROVISIONAL. Khung năng lượng đa truyền thống; ngũ hành làm nền kết hợp linh căn biến dị/đặc thù; thể chất, kinh mạch, cảnh giới và khác biệt chủng tộc.
+- [21 — Hệ thống nghề nghiệp, chức nghiệp và truyền thừa](01_WORLD/21_PROFESSIONS_OCCUPATIONS_AND_TRADITIONS_DRAFT_0.1.md) — PROVISIONAL. Phân nhóm nghề toàn thế giới; y sư, dược sư, đan sư, phù sư, trận sư, khí sư, kiếm tu, pháp sư, vu sư và nghề dân sinh; đào tạo, tổ chức, kinh tế và đạo đức nghề.
+
+**Lưu ý trạng thái:** phạm vi toàn thế giới và lựa chọn ngũ hành kết hợp biến dị/đặc thù là định hướng tác giả đã chọn. Nội dung chuyên môn chi tiết trong Module 20–21 chưa được duyệt thành CANON.
