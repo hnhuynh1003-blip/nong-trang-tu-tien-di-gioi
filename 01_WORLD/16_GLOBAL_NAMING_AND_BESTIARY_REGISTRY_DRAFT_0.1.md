@@ -723,7 +723,16 @@ Một mục có thể có nhiều nguồn. Nguồn META không được tự đ�
 
 ---
 
-## 19. Kết luận trạng thái
+
+## 20. Danh mục loài theo khu vực A–E
+
+- Tài liệu: [01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md](01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, danh mục khởi tạo cây trồng/thực vật, động vật thông thường, vật nuôi, loài hoang dã và biến thể fantasy theo A–E; bao gồm phân bố theo bốn miền của lưu vực C.
+- Mọi loài mới dùng ID FLO-REG, FAU-REG, BST-REG; tên/alias được quản lý theo Module 16; công dụng được liên kết với Module 17.
+
+---
+
+## 21. Kết luận trạng thái
 
 - Sáu thời đại lớn là CANON và đã được đưa vào registry với ERA-ID cố định.
 - A–E tiếp tục là mã khu vực làm việc; không biến thành tên lục địa chính thức.
