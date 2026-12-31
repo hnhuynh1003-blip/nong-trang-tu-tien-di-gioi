@@ -72,4 +72,4 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [Khung khí hậu và sinh thái toàn cầu 0.1](01_WORLD/09_GLOBAL_CLIMATE_AND_ECOLOGY_DRAFT_0.1.md) — **PROVISIONAL**, khung đới khí hậu, gió mùa/hải lưu, vùng sinh thái, sinh thái fantasy và điều kiện nông nghiệp; chưa chốt phân bố cụ thể.
 
 - [Mô hình hoàn lưu khí quyển và hải lưu toàn cầu 0.1](01_WORLD/10_GLOBAL_ATMOSPHERIC_CIRCULATION_AND_OCEAN_CURRENTS_DRAFT_0.1.md) — **PROVISIONAL**, gió hành tinh, gió mùa, hải lưu và rủi ro hàng hải.
-- [Lưu vực đại diện C — Southern Monsoon Basin 0.1](01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, nghiên cứu đất, thủy văn, sinh thái, linh thú, cây trồng, mùa vụ và cộng đồng cư trú.
+- [Lưu vực đại diện C — hồ sơ phục vụ truyện v0.2](01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, bản tinh gọn tập trung vào cảnh quan, sông ngòi, nhịp mùa, đất canh tác, sinh thái, nông nghiệp, cộng đồng và chất liệu cốt truyện; đã lược bỏ phần kiến tạo chuyên sâu.
