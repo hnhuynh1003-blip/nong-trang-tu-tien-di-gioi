@@ -158,3 +158,11 @@
 - Bổ sung mô hình quyền lực phân lớp cho đô thị, cảng, đất đai, tài nguyên và tuyến giao thương; phân tích nguồn lực, giới hạn và xung đột của tông môn, thương hội, đền thờ và liên minh bộ tộc.
 - Bổ sung khung liên kết di tích/sự kiện/tín ngưỡng với tiểu thuyết gốc, mạng lưới địa điểm phục vụ hành trình nữ chính và checklist continuity.
 - Cập nhật Master Story Bible và README. Toàn bộ nội dung mới giữ trạng thái PROVISIONAL; C là trường hợp địa phương, không phải trung tâm mặc định của toàn thế giới.
+
+
+## v2.1 — 31/12/2026
+- Tạo `01_WORLD/14_GLOBAL_REGIONAL_PROFILES_A_B_D_E_DRAFT_0.1.md` để cân bằng phát triển các khu vực, tránh tập trung quá sâu vào lưu vực C.
+- Xây dựng hồ sơ A (lưu vực/đồng bằng/hành lang đất liền), B (cao nguyên/sơn mạch/địa hình phân cắt), D (ngoại hải/quần đảo/hàng hải) và E (vùng đất phía bắc/hành lang lạnh).
+- Mỗi vùng có khung sinh thái, cộng đồng và lịch sử di cư, dấu ấn sáu thời đại, mô hình quản trị, tín ngưỡng, địa điểm làm việc và chất liệu cho hai tuyến truyện.
+- Bổ sung mạng lưới trao đổi liên vùng, so sánh đặc trưng khu vực, tiêu chí chọn địa bàn cho nữ chính và danh sách câu hỏi OPEN.
+- Cập nhật Master Story Bible và README. Toàn bộ hồ sơ mới giữ trạng thái PROVISIONAL; không xác lập tên riêng, chính thể, chủng tộc độc quyền hay địa điểm nông trang.
