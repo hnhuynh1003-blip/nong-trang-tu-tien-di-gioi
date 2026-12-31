@@ -80,3 +80,6 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [Lịch sử toàn cầu, di cư và cấu trúc quyền lực 0.1](01_WORLD/13_GLOBAL_HISTORY_MIGRATION_AND_POWER_DRAFT_0.1.md) — **PROVISIONAL**, khung sáu thời đại ở quy mô toàn thế giới; hình thành/di cư/giao thoa cộng đồng; quản trị đô thị, cảng, đất và tuyến giao thương; quan hệ quyền lực giữa tông môn, thương hội, đền thờ, liên minh bộ tộc; liên kết di tích/sự kiện với tiểu thuyết gốc và mạng lưới điểm dừng chân cho nữ chính.
 
 - [Lưu vực C — cộng đồng, tín ngưỡng và địa điểm cốt truyện v0.1](01_WORLD/12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md) — **PROVISIONAL**, thiết kế sáu cộng đồng/bộ tộc tiêu biểu, hệ thống tín ngưỡng và thần linh được thờ phụng, thiết chế tôn giáo, các nút địa lý–xã hội và địa điểm có thể phục vụ cả tuyến tiểu thuyết gốc lẫn tuyến thực tế sau xuyên việt.
+
+
+- [Mạng lưới di cư và giao thoa văn minh toàn cầu 0.1](01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md) — **PROVISIONAL**, mô hình di cư qua sáu thời đại, hành lang giao lưu A–E, hình thành/tan rã văn minh, cộng đồng xuyên vùng, luồng hàng hóa–giống cây–tri thức, hiệp ước, ký ức lịch sử và tác động đến tuyến nông trang.
