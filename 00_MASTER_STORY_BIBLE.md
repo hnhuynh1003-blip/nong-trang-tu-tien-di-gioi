@@ -638,3 +638,22 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Thiết lập truy xuất nguồn gốc thành phẩm → công thức → nguyên liệu → loài → bộ phận → sinh cảnh/mùa → thu hoạch/sơ chế/bảo quản; bổ sung kinh tế, thương mại, khác biệt vùng miền, lỗi thường gặp và checklist continuity.
 - Liên kết nông trang với canh tác, chăn nuôi, sơ chế, bảo quản, thử nghiệm và hợp tác chuyên môn; không biến hệ thống thành nguồn tài nguyên vô hạn hay thay thế y sư/đan sư.
 - Các câu hỏi về hệ y học, phân cấp đan dược, khác biệt sinh lý chủng tộc, dược học ma khí và chữa trị Kim Đan/kinh mạch/căn cơ tiếp tục OPEN.
+
+
+---
+
+## 24. Hệ thống tu luyện, linh căn và nghề nghiệp — Module 20–21
+
+**Trạng thái:** phạm vi toàn thế giới và định hướng ngũ hành kết hợp biến dị/đặc thù đã được tác giả lựa chọn; chi tiết cơ chế trong hai module vẫn PROVISIONAL, chưa phải CANON.
+
+- [Module 20 — Hệ thống tu luyện, linh căn và thể chất](01_WORLD/20_CULTIVATION_ROOTS_BODIES_AND_PATHS_DRAFT_0.1.md): khung năng lượng, linh căn ngũ hành, linh căn biến dị/đặc thù, thể chất, kinh mạch, đan điền/cơ quan tương đương, cảnh giới và so sánh liên chủng tộc.
+- [Module 21 — Hệ thống nghề nghiệp, chức nghiệp và truyền thừa](01_WORLD/21_PROFESSIONS_OCCUPATIONS_AND_TRADITIONS_DRAFT_0.1.md): taxonomy nghề toàn thế giới, hồ sơ nghề chuẩn, y sư–dược sư–đan sư, phù sư, trận sư, khí sư, kiếm tu, pháp sư, vu sư, nghề dân sinh, đào tạo và tổ chức nghề.
+
+### Nguyên tắc đã xác định cho hướng phát triển
+- Phạm vi nghiên cứu bao trùm mọi chủng tộc và truyền thống; không ép mọi loài dùng chung sinh lý, cảnh giới hoặc tên nghề.
+- Ngũ hành Kim–Mộc–Thủy–Hỏa–Thổ là nền phân loại linh căn của một số truyền thống, có thể mở rộng bằng biến dị và linh căn đặc thù.
+- Linh căn, thể chất, huyết mạch, thần thức, căn cơ, cảnh giới và nghề nghiệp là các khái niệm khác nhau.
+- Thiên phú không quyết định nghề; tu vi không thay thế tay nghề; mỗi chuyên môn cần đào tạo, công cụ, trách nhiệm và giới hạn.
+- Các học thuyết năng lượng hiện có tiếp tục là giả thuyết cạnh tranh; không dùng một học thuyết chưa được xác nhận để giải thích mọi hiện tượng.
+
+**OPEN:** bản chất khách quan của linh căn; quy luật di truyền/thức tỉnh; cơ chế tu luyện riêng từng chủng tộc; chi tiết cảnh giới; hệ thống ma pháp; tiêu chuẩn chứng nhận nghề; cơ chế phục hồi Kim Đan và căn cơ của nguyên chủ.
