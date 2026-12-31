@@ -1,3 +1,8 @@
+> **TRẠNG THÁI CẬP NHẬT: SUPERSEDED — bản nháp này không còn là nền tảng địa lý chính.**  
+> Sau khi tác giả nhận xét hướng xây dựng quá thiên về địa lý phong kiến–nông nghiệp cổ đại, module này được giữ lại như tư liệu tham khảo cho kinh tế và giao thương khu vực. Không sử dụng cấu hình C–A–B–D hoặc sơ đồ lưu vực làm bản đồ thế giới mặc định. Nền tảng tái thiết kế là [06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md](06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md). Các ý tưởng trong tài liệu này chỉ được tái sử dụng nếu phù hợp với bản đồ fantasy tổng thể sau khi tác giả duyệt.
+
+---
+
 # ĐỊA LÝ VÀ MẠNG LƯỚI GIAO THƯƠNG NHÂN TỘC (BẢN NHÁP 0.1)
 
 **Mã dự án:** NTTDD  
