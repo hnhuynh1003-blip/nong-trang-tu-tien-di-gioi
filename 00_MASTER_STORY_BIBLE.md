@@ -448,3 +448,12 @@ Khung đã duyệt gồm:
 - Làm rõ các cơ chế hành chính, thuế, tư pháp, quân sự, giao thông, thương mại, dân sinh và quyền sử dụng đất/nước.
 - Đưa ra các vùng địa lý chức năng và mẫu hồ sơ quốc gia/chính thể để sử dụng khi dựng bản đồ.
 - Chưa xác định số lượng quốc gia, tên riêng, thủ đô, đường biên, tiền tệ hoặc niên đại cụ thể.
+
+
+## 17. Cấu hình chính thể nhân tộc đại diện
+
+- Tài liệu: [01_WORLD/04_HUMAN_POLITICAL_ENTITIES_DRAFT_0.1.md](01_WORLD/04_HUMAN_POLITICAL_ENTITIES_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- Đề xuất bốn mẫu chính thể A–D: trung tâm đồng bằng nông nghiệp; cụm thành bang thương mại; vương quốc sơn địa có hiệp ước với tông môn; liên địa vùng biên tự trị.
+- Phân tích nền tảng quyền lực, kinh tế, đời sống, điểm mạnh/yếu, quan hệ trao đổi và các điểm nóng có thể phát triển thành cốt truyện.
+- Các ký hiệu A–D chỉ là nhãn làm việc; chưa xác lập tên, vị trí, biên giới, dân số, nhân vật hoặc sự kiện lịch sử.
