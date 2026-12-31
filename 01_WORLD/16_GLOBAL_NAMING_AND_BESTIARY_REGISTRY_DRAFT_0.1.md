@@ -370,6 +370,31 @@ Không tạo một bảng cấp bậc sức mạnh duy nhất cho mọi linh th�
 - Linh thú có trí tuệ cao không mặc định là có thể nói tiếng người; giao tiếp cần được thiết kế riêng.
 - Không mặc định linh thú đều có thể thuần dưỡng hoặc trở thành thú cưỡi.
 
+
+### 8.5. Danh sách tên linh thú ứng viên v0.1
+
+**Tất cả tên dưới đây là PROVISIONAL, chỉ là pool tên để tác giả lựa chọn/chỉnh sửa.** Chúng không xác lập loài chính thức, không khẳng định phân bố cuối cùng và không gắn với địa điểm cụ thể. Mỗi đề xuất có một nét sinh thái/năng lực đủ phân biệt để tránh chỉ đổi tên nhưng cùng một thiết kế.
+
+| ID tạm | Tên linh thú ứng viên | Hình thái gợi ý | Sinh cảnh dự kiến | Đặc trưng fantasy đề xuất | Giới hạn cần giữ |
+|---|---|---|---|---|---|
+| BST-SP-CAND-001 | Thạch Giáp Lộc | Hươu có lớp sừng/giáp khoáng hóa | Rừng ôn đới, rìa núi A | Sừng tích khoáng và cảm nhận rung động mặt đất | Cần khoáng chất; không điều khiển đá, giáp nặng làm giảm tốc |
+| BST-SP-CAND-002 | Thanh Lưu Ly | Thú bán thủy sinh dạng rái cá | Sông, hồ và suối A | Cảm nhận dòng chảy, lặn lâu và tạo nhiễu động nước nhỏ | Không tạo nước; năng lực giảm mạnh ở nơi khô |
+| BST-SP-CAND-003 | Nham Vĩ Dương | Dê núi có đuôi/lông cứng như đá | Vách núi, cao nguyên B | Bám địa hình đá, phát hiện khe nứt và rung chấn nhỏ | Không miễn nhiễm sạt lở; cần bề mặt bám và thức ăn vùng núi |
+| BST-SP-CAND-004 | Tuyết Văn Ưng | Chim săn mồi núi cao | Sơn mạch lạnh, cao nguyên B | Thị lực tốt trong tuyết/sương, lông giữ nhiệt và lướt gió núi | Không bay vô hạn; phụ thuộc luồng khí và con mồi |
+| BST-SP-CAND-005 | Vụ Lân Miêu | Thú săn mồi nhỏ dạng mèo rừng | Rừng ẩm, rừng núi thấp C | Điều chỉnh màu/lớp lông để hòa vào sương và bóng rừng | Không tàng hình hoàn toàn; cần độ ẩm và nơi che phủ |
+| BST-SP-CAND-006 | Bích Giáp Ngư | Cá nước ngọt có vảy ánh xanh | Sông sâu, hồ và vùng nước chậm C | Nhận biết biến đổi chất lượng nước qua cơ quan cảm giác đặc biệt | Không tự lọc sạch cả dòng sông; nhạy với ô nhiễm và thiếu oxy |
+| BST-SP-CAND-007 | Trạch Văn Quy | Rùa đầm lầy có hoa văn trên mai | Đầm lầy, bãi ngập và cửa sông C | Mai lưu giữ nhiệt/độ ẩm, giúp sống qua biến động mực nước | Tích trữ có giới hạn; di chuyển chậm, cần vùng nước và bãi phơi |
+| BST-SP-CAND-008 | Triều Vũ Hải Điêu | Chim biển săn cá | Vách đảo, bờ biển và quần đảo D | Đọc luồng gió và biến động mặt biển để tìm đàn cá | Không điều khiển bão; cần gió biển và nguồn cá |
+| BST-SP-CAND-009 | Ngọc Bối Hải Quy | Rùa biển lớn | Vùng biển ấm/ôn hòa, bãi cát đảo D | Mai có cấu trúc khoáng sinh học phát sáng nhẹ theo chu kỳ | Không phải kho báu di động; sinh trưởng chậm, phụ thuộc bãi đẻ |
+| BST-SP-CAND-010 | Sương Nhung Hồ | Cáo vùng lạnh có lớp lông đổi sắc theo mùa | Rừng lạnh, đồng cỏ và hồ E | Cảm nhận thay đổi nhiệt/áp suất, ngụy trang theo nền tuyết hoặc cỏ | Không tạo sương mù; khả năng ngụy trang phụ thuộc mùa và nền cảnh quan |
+
+**Quy tắc xử lý pool ứng viên:**
+- Tên chỉ được chuyển sang danh mục loài chính thức khi tác giả duyệt và hồ sơ sinh thái/năng lực được hoàn thiện.
+- Có thể đổi tên nhưng phải giữ ID ứng viên và ghi tên cũ thành alias nếu đã được dùng trong tài liệu khác.
+- Không bắt buộc giữ đủ hai loài cho mỗi khu vực; phân bố thực tế có thể không cân bằng.
+- Không mặc định các loài này cùng xuất hiện ở thời đại Hiện Tại. Cần ghi riêng thời đại hình thành, thời đại được ghi nhận và tình trạng hiện tại.
+- Không mặc định linh thú đều hiếm, mạnh hoặc có thể thuần dưỡng. Một số có thể đóng vai trò sinh thái bình thường, tránh tiếp xúc với người.
+
 ### 8.4. Phân biệt loài và cá thể
 
 Một loài linh thú có thể có nhiều cá thể với tên riêng. Không đưa tên cá thể vào danh mục loài.
