@@ -563,3 +563,13 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Phân tích nguồn quyền lực, giới hạn và xung đột giữa tông môn, thương hội, đền thờ và liên minh bộ tộc.
 - Đề xuất khung liên kết di tích/sự kiện/tín ngưỡng với tiểu thuyết gốc mà không tự ý chốt các bí mật còn OPEN; xây dựng mạng lưới điểm dừng chân và địa bàn khám phá cho nữ chính trên nhiều khu vực.
 - C được giữ như một trường hợp khu vực đã có dữ liệu; A, B, D, E cần được phát triển song song. Không khu vực nào mặc định đại diện độc quyền cho một chủng tộc.
+
+
+## 19. Hồ sơ khu vực A–B–D–E
+
+- Tài liệu: [01_WORLD/14_GLOBAL_REGIONAL_PROFILES_A_B_D_E_DRAFT_0.1.md](01_WORLD/14_GLOBAL_REGIONAL_PROFILES_A_B_D_E_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, phát triển A, B, D, E ở cùng cấp độ khái niệm để cân bằng với hồ sơ lưu vực C.
+- A: lưu vực/đồng bằng/hành lang đất liền; B: cao nguyên/sơn mạch/địa hình phân cắt; D: ngoại hải/quần đảo/mạng lưới hàng hải; E: vùng đất phía bắc/hành lang khí hậu lạnh.
+- Mỗi vùng có khung sinh thái, cộng đồng và di cư, dấu ấn sáu thời đại, mô hình quản trị, tín ngưỡng, địa điểm làm việc, chất liệu cho tuyến nguyên tác và tuyến thực tế.
+- Bổ sung mạng lưới trao đổi liên vùng, so sánh khác biệt A/B/D/E và tiêu chí lựa chọn địa bàn cho nữ chính.
+- Không vùng nào đại diện độc quyền cho một chủng tộc; tên riêng, chính thể, ranh giới, sự kiện nguyên tác và vị trí nông trang vẫn OPEN/PROVISIONAL.
