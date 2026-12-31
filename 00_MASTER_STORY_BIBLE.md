@@ -614,3 +614,12 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Thiết lập liên kết truy ngược thành phẩm đan dược/món ăn/vật liệu tới nguyên liệu, loài nguồn, bộ phận thu hoạch, khu vực, mùa vụ, nguồn cung và công dụng khác.
 - Bổ sung checklist continuity để tránh mâu thuẫn khi viết cảnh cưỡi linh thú, luyện đan, chế biến linh thiện và khai thác tài nguyên.
 - Không chốt loài, công thức, năng lực hoặc phân bố cụ thể thành CANON; mọi hồ sơ ứng viên vẫn PROVISIONAL/OPEN.
+
+
+## 22. Danh mục loài theo khu vực A–E
+
+- Tài liệu: [01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md](01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, danh mục khởi tạo thực vật, cây trồng, động vật, vật nuôi và biến thể fantasy theo khu vực A–E; không phải danh sách đầy đủ đa dạng sinh học.
+- Mỗi loài có ID ổn định, sinh cảnh, công dụng, giới hạn và liên kết đến Module 16 (danh pháp) cùng Module 17 (công dụng/thành phẩm).
+- Bổ sung bảng nhu cầu vật cưỡi và khoảng trống thiết kế; chưa chốt loài vật cưỡi bay chuyên chở người hoặc thú cưỡi thủy sinh cỡ lớn.
+- Toàn bộ danh mục mới giữ PROVISIONAL/OPEN; không nâng thành CANON khi chưa được tác giả duyệt.
