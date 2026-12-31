@@ -17,3 +17,11 @@
 - Bổ sung tiêu chuẩn hồ sơ nhân vật theo mức độ quan trọng; vai ngắn/quần chúng có thể liệt kê, không bắt buộc tạo hồ sơ dài cho mọi chức danh.
 - Bổ sung yêu cầu xây dựng lịch sử thế giới và các học thuyết/giả thuyết về linh khí, ma khí, linh căn, thiên đạo, chủng tộc, bí cảnh; phân biệt sự thật, học thuyết, truyền thuyết, tuyên truyền và giả thuyết chưa kiểm chứng.
 - Bổ sung quy trình đối soát Gemini: sau khi tác giả duyệt cụm nội dung, xuất Word để gửi thủ công; Gemini chỉ phản biện, tác giả quyết định canon.
+
+
+## v0.3 — 31/12/2026
+- Ghi nhận tác giả duyệt World Bible 0.1; chuyển khung nền tảng năm địa vực, sáu thời đại, học thuyết năng lượng, khung tu luyện và vai trò nông nghiệp sang CANON.
+- Tạo `01_WORLD/00_WORLD_BIBLE_v0.1.md` với nội dung thế giới nền tảng, nguyên tắc thiết kế nền văn minh, cách phân biệt sự thật/sử liệu/học thuyết/truyền thuyết/tuyên truyền và lộ trình phát triển.
+- Ghi rõ các điểm OPEN: tên thế giới, bản đồ, nguồn gốc năng lượng, Đại Kiếp Phân Thiên, thần tiên, hệ thống sức mạnh chi tiết và lịch sử từng chủng tộc.
+- Bổ sung danh mục ba tác phẩm tham khảo và nguyên tắc chỉ tiếp thu cảm hứng/kỹ thuật khái quát, không sao chép nội dung đặc thù.
+- Xác nhận hướng triển khai tiếp theo: nền văn minh nhân tộc, sau đó ma tộc, yêu tộc, tinh linh, long tộc và quan hệ liên chủng tộc.
