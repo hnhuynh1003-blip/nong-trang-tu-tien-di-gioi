@@ -226,3 +226,8 @@ Chỉ nên mở từng câu hỏi khi nó cần cho một tuyến truyện, nhâ
 Đã chủ động lược bỏ mô tả kiến tạo mảng, phân loại đá và cơ chế địa chất chi tiết. Những thông tin đó không cần thiết cho giai đoạn hiện tại; nếu sau này một địa điểm hoặc tình tiết cần đến, chỉ bổ sung đúng phần liên quan.
 
 Toàn bộ nội dung trong tài liệu vẫn là **PROVISIONAL**. Việc chọn C làm lưu vực đại diện là quyết định làm việc, không phải xác nhận CANON. Không xác lập địa danh, tọa độ, quốc gia, chủng tộc hoặc vị trí nông trang.
+
+
+## Tài liệu mở rộng: cộng đồng, tín ngưỡng và địa điểm
+
+Hồ sơ địa lý–sinh thái này được mở rộng bởi [Lưu vực C — Cộng đồng, Tín ngưỡng và Địa điểm Cốt truyện v0.1](12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md). Tài liệu mới phát triển các cộng đồng văn hóa, tín ngưỡng dân gian, hình tượng thần linh, thiết chế tôn giáo, đô thị, bến sông, di tích, vùng sinh thái và các địa điểm phục vụ hai tuyến cốt truyện. Toàn bộ phần mở rộng vẫn PROVISIONAL.
