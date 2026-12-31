@@ -75,6 +75,8 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [Lưu vực đại diện C — hồ sơ phục vụ truyện v0.2](01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, bản tinh gọn tập trung vào cảnh quan, sông ngòi, nhịp mùa, đất canh tác, sinh thái, nông nghiệp, cộng đồng và chất liệu cốt truyện; đã lược bỏ phần kiến tạo chuyên sâu.
 
 
+- [Hồ sơ khu vực A–B–D–E v0.1](01_WORLD/14_GLOBAL_REGIONAL_PROFILES_A_B_D_E_DRAFT_0.1.md) — **PROVISIONAL**, phát triển bốn vùng còn lại ở cùng cấp độ với C: địa lý/sinh thái, cộng đồng và di cư, lịch sử sáu thời đại, quản trị và thế lực, tín ngưỡng, địa điểm cốt truyện, trao đổi liên vùng và hành trình nữ chính.
+
 - [Lịch sử toàn cầu, di cư và cấu trúc quyền lực 0.1](01_WORLD/13_GLOBAL_HISTORY_MIGRATION_AND_POWER_DRAFT_0.1.md) — **PROVISIONAL**, khung sáu thời đại ở quy mô toàn thế giới; hình thành/di cư/giao thoa cộng đồng; quản trị đô thị, cảng, đất và tuyến giao thương; quan hệ quyền lực giữa tông môn, thương hội, đền thờ, liên minh bộ tộc; liên kết di tích/sự kiện với tiểu thuyết gốc và mạng lưới điểm dừng chân cho nữ chính.
 
 - [Lưu vực C — cộng đồng, tín ngưỡng và địa điểm cốt truyện v0.1](01_WORLD/12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md) — **PROVISIONAL**, thiết kế sáu cộng đồng/bộ tộc tiêu biểu, hệ thống tín ngưỡng và thần linh được thờ phụng, thiết chế tôn giáo, các nút địa lý–xã hội và địa điểm có thể phục vụ cả tuyến tiểu thuyết gốc lẫn tuyến thực tế sau xuyên việt.
