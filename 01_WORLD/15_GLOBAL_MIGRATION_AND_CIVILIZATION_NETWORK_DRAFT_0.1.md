@@ -1,7 +1,7 @@
 # GLOBAL MIGRATION & CIVILIZATION NETWORK v0.1 — MẠNG LƯỚI DI CƯ VÀ GIAO THOA VĂN MINH TOÀN CẦU
 
 **Mã dự án:** NTTDD  
-**Trạng thái:** PROVISIONAL — mô hình lịch sử liên vùng để phát triển; chưa được tác giả duyệt thành CANON.  
+**Trạng thái:** CANON ở cấp khung phương pháp và cấu trúc phân tích (tác giả duyệt ngày 31/12/2026); các ví dụ, hành lang, giả thuyết, tên gọi và chi tiết lịch sử cụ thể bên trong vẫn PROVISIONAL/OPEN.  
 **Nền CANON:** World Bible 0.1; sáu thời đại lịch sử; cấu trúc vật chất đa lục địa–đại dương–quần đảo; năm địa vực năng lượng không trùng ranh giới địa lý vật chất.  
 **Tài liệu liên quan:** Global World Map v0.1; Global Climate & Ecology v0.1; Atmospheric Circulation & Ocean Currents v0.1; Global History, Migration & Power v0.1; Regional Profiles A–B–D–E v0.1; Representative Watershed C v0.2; C Basin Cultures, Faiths & Story Locations v0.1.  
 **Phạm vi:** Các dòng di cư, mạng lưới giao lưu, hình thành và tan rã văn minh, cộng đồng xuyên vùng, di sản lịch sử và hệ quả trong thời đại Hiện Tại.  
@@ -686,4 +686,4 @@ Các kết nối trên là hướng nghiên cứu. Không bắt buộc mọi c�
 - Các câu hỏi OPEN phải được giải quyết dần khi bản đồ, lịch sử chủng tộc, chính thể và tuyến truyện gốc được phát triển.
 - Chưa có nội dung nào trong module này tự động chuyển thành CANON.
 
-**Trạng thái cuối:** PROVISIONAL — chờ tác giả đọc, phản biện và quyết định.
+**Trạng thái cuối:** CANON ở cấp khung phương pháp và cấu trúc phân tích. Các tuyến giao lưu, dòng di cư, nền văn minh giả định, hiệp ước và sự kiện cụ thể vẫn PROVISIONAL/OPEN cho đến khi được phát triển và duyệt riêng.
