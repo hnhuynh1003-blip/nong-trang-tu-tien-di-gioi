@@ -573,3 +573,20 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Mỗi vùng có khung sinh thái, cộng đồng và di cư, dấu ấn sáu thời đại, mô hình quản trị, tín ngưỡng, địa điểm làm việc, chất liệu cho tuyến nguyên tác và tuyến thực tế.
 - Bổ sung mạng lưới trao đổi liên vùng, so sánh khác biệt A/B/D/E và tiêu chí lựa chọn địa bàn cho nữ chính.
 - Không vùng nào đại diện độc quyền cho một chủng tộc; tên riêng, chính thể, ranh giới, sự kiện nguyên tác và vị trí nông trang vẫn OPEN/PROVISIONAL.
+
+
+---
+
+## 18. Mạng lưới di cư và giao thoa văn minh toàn cầu
+
+- Tài liệu: [01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md](01_WORLD/15_GLOBAL_MIGRATION_AND_CIVILIZATION_NETWORK_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, chưa được tác giả duyệt thành CANON.
+- Xây dựng mô hình di chuyển dân cư gồm di cư theo mùa, định cư, tị nạn/cưỡng bức, di cư nghề nghiệp–học tập, khai phá có tổ chức và di chuyển xuyên địa vực năng lượng.
+- Phân tích động lực di cư và điều kiện khả thi: địa hình, mùa, hậu cần, sức khỏe, quyền đi lại, năng lực tiếp nhận và tác động sinh thái.
+- Đề xuất các hành lang giao lưu chức năng A–E: A–E, A–C, B–A, hàng hải qua đại dương trung tâm, quần đảo D và mạng lưới học thuật–tu luyện; mọi tuyến cụ thể vẫn PROVISIONAL.
+- Triển khai dòng di cư qua sáu thời đại, không quy mọi biến động về một cuộc đại di cư hoặc riêng Đại Kiếp Phân Thiên.
+- Xây dựng mô hình nền văn minh theo sinh kế, hạ tầng, thiết chế, tri thức, bản sắc, mạng lưới và năng lực thích ứng; phân biệt tan rã chính trị với biến mất văn hóa.
+- Bổ sung các lớp cộng đồng xuyên vùng, luồng hàng hóa/giống cây/tri thức, hiệp ước, xung đột, ký ức lịch sử và cách diễn giải cạnh tranh.
+- Liên kết mạng lưới lịch sử với tuyến nông trang qua giống cây, kỹ thuật canh tác, cộng đồng di cư, di tích và giới hạn sinh thái; không biến nữ chính thành trung tâm của mọi biến cố.
+- Bổ sung quy trình hồ sơ dòng di cư/nền văn minh/hiệp ước, ma trận liên kết khu vực, checklist continuity và danh sách câu hỏi OPEN.
+- Không xác nhận tên nền văn minh, niên đại, quê hương chủng tộc, hiệp ước, sự kiện cụ thể hoặc tuyến giao thông chính thức; tất cả chi tiết triển khai trong module giữ trạng thái PROVISIONAL.
