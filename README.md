@@ -87,3 +87,5 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [Sổ đăng ký danh pháp, linh thú, động vật và địa danh 0.1](01_WORLD/16_GLOBAL_NAMING_AND_BESTIARY_REGISTRY_DRAFT_0.1.md) — **PROVISIONAL**, quy chuẩn mã định danh và quản lý tên thời đại, động vật thường, linh thú, địa danh, alias và phân bố theo khu vực/sinh cảnh/thời đại; gồm danh sách động vật ứng viên A–E, 10 tên linh thú ứng viên và các địa danh làm việc đã có.
 
 - [Sổ đăng ký thực vật, động vật và công dụng ứng dụng 0.1](01_WORLD/17_GLOBAL_FLORA_FAUNA_AND_PRACTICAL_USE_REGISTRY_DRAFT_0.1.md) — **PROVISIONAL**, liên kết loài với công dụng di chuyển/vật cưỡi/vận tải, luyện đan, ẩm thực/linh thiện, chế tạo, nông nghiệp, sinh hoạt và sinh thái; có bảng nhu cầu vật cưỡi và hệ mã truy ngược nguyên liệu–thành phẩm.
+
+- [Danh mục thực vật, động vật và loài ứng dụng theo khu vực A–E 0.1](01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md) — **PROVISIONAL**, danh mục khởi tạo cây trồng/thực vật, động vật thường, vật nuôi, loài hoang dã và biến thể fantasy theo A–E; có công dụng, giới hạn, phân bố bốn miền C và bảng nhu cầu vật cưỡi.
