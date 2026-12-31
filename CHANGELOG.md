@@ -141,3 +141,12 @@
 - Bổ sung các quy tắc nhất quán khi viết về sông ngòi, lũ, đất, mùa vụ, sinh thái và sinh kế; tránh biến mọi biến cố môi trường thành đại nạn.
 - Làm rõ các câu hỏi chi tiết chưa cần giải quyết ngay và giữ toàn bộ hồ sơ ở trạng thái PROVISIONAL; không chốt địa danh, tọa độ, quốc gia, chủng tộc hoặc vị trí nông trang.
 - Cập nhật mô tả tài liệu trong README.
+
+
+## v1.9 — 31/12/2026
+- Tạo `01_WORLD/12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md` để phát triển lưu vực C ở cấp cộng đồng, tín ngưỡng và địa điểm cốt truyện, thay vì tiếp tục đào sâu địa chất.
+- Đề xuất sáu cộng đồng/bộ tộc tiêu biểu theo sinh cảnh và sinh kế: Sơn Khê, Lâm Uyển, Bình Điền, Hà Tân, Hải Triều và Du cư Bãi Cỏ; làm rõ bản sắc, tổ chức xã hội, sinh kế, tín ngưỡng, lợi thế, giới hạn và vai trò truyện.
+- Đề xuất sáu hình tượng thần linh được thờ phụng cùng các dị bản truyền thuyết, nghi lễ, phạm vi ảnh hưởng và câu hỏi về bản chất/thực tại; không chốt các vị thần là thực thể có thật.
+- Xây dựng các thiết chế tôn giáo và mạng lưới địa điểm gồm đô thị, trấn nông nghiệp, bến cửa sông, đền miếu, rừng giới hạn, đầm cổ, di tích thủy lợi, cổ đạo, phân viện tu luyện và trạm khảo sát linh thực.
+- Phân định cách địa điểm/thế lực có thể phục vụ cả tuyến tiểu thuyết gốc và tuyến thực tế sau xuyên việt; giữ cho cộng đồng và thiết chế vận hành độc lập với nữ chính.
+- Cập nhật README, Master Story Bible và liên kết từ hồ sơ lưu vực C. Toàn bộ nội dung mới vẫn PROVISIONAL; tên gọi là tên làm việc, không xác lập chủng tộc, quốc gia, bản đồ hoặc sự thật siêu hình.
