@@ -522,4 +522,6 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Chuyển cấu trúc CANON nhiều lục địa–đại dương–quần đảo thành sơ đồ bố cục làm việc.
 - Dùng bốn khối lục địa lớn A–D và một vùng đất phía bắc E làm đơn vị thử nghiệm; số lượng và việc tách/nhập vẫn OPEN.
 - Bổ sung lớp địa mạo/khí hậu, lớp năm địa vực năng lượng, lớp địa hình fantasy và các hành lang giao thông.
+- Bố cục được tác giả duyệt ở cấp quan hệ không gian: các lục địa bao quanh một đại dương trung tâm; vùng đất E nối với một lục địa khác; quần đảo kết hợp cả vai trò cầu nối và vùng cách ly.
+- Hình dạng, vị trí, tỷ lệ, số lượng lục địa/đại dương, bên nối của E, từng cụm quần đảo, địa mạo và ranh giới địa vực vẫn PROVISIONAL/OPEN.
 - Không xác lập vị trí nông trang, quốc gia, chủng tộc, tên địa danh hoặc ranh giới địa vực.
