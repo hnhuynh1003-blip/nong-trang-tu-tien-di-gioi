@@ -384,3 +384,40 @@ Chỉ tạo thư mục khi có tài liệu thực tế để lưu; tránh tạo 
 - Khi rà soát một arc, kiểm tra xem arc có thay đổi ít nhất một trong các yếu tố: tình trạng/mục tiêu, quan hệ, hiểu biết, tài nguyên, địa điểm, thế lực hoặc rủi ro. Nếu không có thay đổi đáng kể, cân nhắc rút gọn hoặc kết hợp.
 - Không áp dụng công thức này máy móc cho mọi chương; đây là công cụ giữ nhịp và continuity, không phải khuôn cứng.
 
+
+
+---
+
+## 13. World Bible 0.1 và nguồn tham khảo
+
+### 13.1. Trạng thái duyệt
+
+**CANON:** Tác giả đã duyệt World Bible 0.1 ngày 31/12/2026. Tài liệu chi tiết được lưu tại [01_WORLD/00_WORLD_BIBLE_v0.1.md](01_WORLD/00_WORLD_BIBLE_v0.1.md).
+
+Khung đã duyệt gồm:
+- Năm địa vực: Phàm vực, Linh vực, Hoang vực, Ma vực, Thiên khuyết.
+- Sáu thời đại: Sơ Khai, Vạn Tộc Khai Minh, Thịnh Thế Vạn Pháp, Đại Kiếp Phân Thiên, Chư Tộc Phân Trị, Hiện Tại.
+- Phân biệt linh khí và ma khí; không đồng nhất linh khí với thiện, ma khí với ác.
+- Ba học thuyết cạnh tranh về năng lượng: Nhất Nguyên Luận, Nhị Nguyên Luận, Chuyển Hóa Luận; chưa có học thuyết nào được chốt là chân lý.
+- Khung tu luyện nhân tộc và các trục nghiên cứu sức mạnh riêng cho yêu tộc, tinh linh, long tộc, ma tộc.
+- Vai trò của nông nghiệp ở tầng sinh tồn, kinh tế, tu luyện và sinh thái.
+- Khung phân tích nền văn minh, học thuyết, truyền thuyết, sử liệu, tuyên truyền và sự thật khách quan.
+
+**Lưu ý:** Các mục OPEN trong World Bible vẫn chưa được quyết định. “Thương Ngô Giới” và “Nguyên tức” chỉ là tên thử nghiệm/khái niệm provisional, không phải canon.
+
+### 13.2. Ba tác phẩm tham khảo đã thống nhất
+
+**CANON — sử dụng làm nguồn cảm hứng về phương pháp và mô-típ khái quát, không sao chép nội dung đặc thù:**
+
+1. **《Xuyên Việt: Cá Mặn Tu Tiên Siêu Vui Sướng》** — tham khảo mô-típ xuyên thư/tu tiên, hình tượng nữ chính cá mặn và nhịp sống nhẹ nhàng.
+2. **《Trùng Sinh Tả Duy》** — tham khảo cách phát triển thế giới trường thiên, lịch sử và các thời đại, nền văn minh, thế lực, nhân vật nữ đa dạng và liên kết cốt truyện dài hạn.
+3. **Anime 《Isekai Nonbiri Nouka》 / “Tôi làm nông ở dị giới”** — tham khảo khai hoang, nông nghiệp, xây dựng nơi cư trú, chăn nuôi, chế tạo, sinh hoạt và cộng đồng đa chủng tộc.
+
+**Nguyên tắc chuyển hóa:** Chỉ tiếp thu cảm hứng và kỹ thuật ở mức khái quát. Không sao chép nhân vật, tình tiết, tên riêng, địa danh, hệ thống, lời thoại hoặc cấu trúc đặc thù. Tác phẩm mới phải có logic, bản sắc, nhân vật và thế giới độc lập.
+
+### 13.3. Nguyên tắc kết hợp
+
+- Nữ chính cá mặn và nhịp sinh hoạt nhẹ nhàng không đồng nghĩa với cốt truyện thiếu tiến triển.
+- Chiều sâu lịch sử và chính trị không được biến nữ chính thành người buộc phải tranh quyền hoặc cứu thế giới.
+- Nông trang và cộng đồng là trục đời sống; lịch sử, nền văn minh, du hành và bí ẩn mở rộng thế giới xung quanh trục đó.
+- Mỗi nền văn minh cần có lịch sử, kinh tế, xã hội, văn hóa, quyền lực, sinh thái và đời sống thường ngày; không áp một khuôn xã hội cho mọi chủng tộc.
