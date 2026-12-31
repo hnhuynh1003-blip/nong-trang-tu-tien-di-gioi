@@ -103,3 +103,11 @@
 - Xác nhận quần đảo có chức năng kết hợp: một số cụm là cầu nối giao thương/giao lưu, một số cụm là vùng cách ly/khó tiếp cận.
 - Cập nhật sơ đồ bố cục, phân loại chức năng quần đảo, khung địa mạo/khí hậu và các quyết định trạng thái trong `01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md`.
 - Cập nhật Master Story Bible và README; chỉ ghi nhận các lựa chọn ở cấp bố cục, không tự chốt hình dạng, vị trí, tỷ lệ, số lượng địa hình hoặc địa danh cụ thể.
+
+## v1.4 — 31/12/2026
+- Bổ sung khung kiến tạo làm việc PROVISIONAL cho bản đồ toàn thế giới.
+- Đề xuất giả thuyết hình thành đại dương trung tâm từ một vùng vỏ đại dương cổ, với các rìa lục địa có thể mang đặc điểm thụ động, hội tụ/hút chìm hoặc biến dạng khác nhau.
+- Phân loại miền kiến tạo chức năng mà không chốt số lượng/rìa mảng; giải thích ba kiểu ranh giới hội tụ, phân kỳ và trượt ngang.
+- Bổ sung ba cơ chế khả dĩ hình thành kết nối đất liền của E; giữ OPEN việc E nối với A hay B.
+- Bổ sung nguyên tắc nhân quả để đặt sơn mạch, lưu vực, sông, hồ, đồng bằng và vùng khô hạn; quy định giới hạn tác động của yếu tố fantasy.
+- Cập nhật Master Story Bible và README; mọi giả thuyết kiến tạo/địa mạo mới vẫn PROVISIONAL, không tự chuyển thành CANON.
