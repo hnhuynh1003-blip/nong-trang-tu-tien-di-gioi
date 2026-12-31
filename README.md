@@ -73,3 +73,5 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 - [Mô hình hoàn lưu khí quyển và hải lưu toàn cầu 0.1](01_WORLD/10_GLOBAL_ATMOSPHERIC_CIRCULATION_AND_OCEAN_CURRENTS_DRAFT_0.1.md) — **PROVISIONAL**, gió hành tinh, gió mùa, hải lưu và rủi ro hàng hải.
 - [Lưu vực đại diện C — hồ sơ phục vụ truyện v0.2](01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md) — **PROVISIONAL**, bản tinh gọn tập trung vào cảnh quan, sông ngòi, nhịp mùa, đất canh tác, sinh thái, nông nghiệp, cộng đồng và chất liệu cốt truyện; đã lược bỏ phần kiến tạo chuyên sâu.
+
+- [Lưu vực C — cộng đồng, tín ngưỡng và địa điểm cốt truyện v0.1](01_WORLD/12_C_BASIN_CULTURES_FAITHS_AND_STORY_LOCATIONS_DRAFT_0.1.md) — **PROVISIONAL**, thiết kế sáu cộng đồng/bộ tộc tiêu biểu, hệ thống tín ngưỡng và thần linh được thờ phụng, thiết chế tôn giáo, các nút địa lý–xã hội và địa điểm có thể phục vụ cả tuyến tiểu thuyết gốc lẫn tuyến thực tế sau xuyên việt.
