@@ -64,3 +64,5 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 
 - [Địa lý tổng thể thế giới tiên hiệp–fantasy 0.1](01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md) — **PROVISIONAL**, khung tái thiết kế toàn thế giới: địa lý vật chất, năm địa vực năng lượng, địa hình fantasy, giao thông tu luyện, nền văn minh và thế lực đa chủng tộc.
+
+- [Cấu trúc toàn thế giới tiên hiệp–fantasy 0.1](01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md) — **PROVISIONAL**, đề xuất mô hình nhiều lục địa, đại dương, quần đảo và vùng không gian đặc biệt; chưa chốt số lượng, tên gọi hay bản đồ.
