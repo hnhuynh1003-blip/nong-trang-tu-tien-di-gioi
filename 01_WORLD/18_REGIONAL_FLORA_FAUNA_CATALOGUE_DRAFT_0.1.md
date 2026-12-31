@@ -25,7 +25,7 @@ Module 18 chuyển các nhóm sinh cảnh A–E thành danh mục loài có th�
 - `FAU-REG-xxxx`: động vật thông thường thuộc danh mục khu vực.
 - `BST-REG-xxxx`: biến thể linh thú/yêu thú được đề xuất trong danh mục khu vực.
 - ID là mã làm việc ổn định; nếu tên đổi, giữ ID và cập nhật alias trong Module 16.
-- Các mã trong Module 18 được cấp nối tiếp theo danh mục này; trước khi mở rộng phải đối chiếu registry trung tâm.
+- Các mã FLO-REG/FAU-REG là ID loài trong danh mục khu vực. Các biến thể linh thú dùng trực tiếp BST-SP-CAND-ID của Module 16; không tạo ID thứ hai cho cùng một loài. Các biến thể mới nối tiếp BST-SP-CAND-011 trở đi.
 
 Tất cả mục loài mới trong Module 18 hiện là **PROVISIONAL**. Tên loài thông thường có thể là tên nhóm phổ thông; chưa khẳng định mọi giống/loài sinh học tương ứng đều tồn tại nguyên dạng.
 
@@ -89,9 +89,9 @@ A có thể gồm thượng nguồn/sơn địa, trung lưu, đồng bằng, r�
 
 | ID | Tên làm việc | Nền tảng | Công dụng dự kiến | Giới hạn |
 |---|---|---|---|---|
-| BST-REG-0001 | Linh Mã Lưu Vân | Ngựa đồng bằng | MOUNT-GROUND; bền bỉ đường dài, cảm nhận biến đổi địa hình | Không bay; tải và tầm hoạt động hữu hạn; cần cỏ/khoáng |
-| BST-REG-0002 | Thanh Mộc Tằm | Tằm/dâu tằm | Tạo tơ bền dùng dệt vải/vật liệu nhẹ | Cần lá đúng loài; tơ thu theo chu kỳ, không tự thành vải |
-| BST-REG-0003 | Thủy Văn Ngưu | Trâu nước | DRAUGHT trong ruộng lầy; cảm nhận biến động nước nông | Không miễn nhiễm lũ, không kéo tải vô hạn |
+| BST-SP-CAND-011 | Linh Mã Lưu Vân | Ngựa đồng bằng | MOUNT-GROUND; bền bỉ đường dài, cảm nhận biến đổi địa hình | Không bay; tải và tầm hoạt động hữu hạn; cần cỏ/khoáng |
+| BST-SP-CAND-012 | Thanh Mộc Tằm | Tằm/dâu tằm | Tạo tơ bền dùng dệt vải/vật liệu nhẹ | Cần lá đúng loài; tơ thu theo chu kỳ, không tự thành vải |
+| BST-SP-CAND-013 | Thủy Văn Ngưu | Trâu nước | DRAUGHT trong ruộng lầy; cảm nhận biến động nước nông | Không miễn nhiễm lũ, không kéo tải vô hạn |
 
 ---
 
@@ -130,9 +130,9 @@ B có đai sinh thái thay đổi theo độ cao: chân núi có thể là rừn
 
 | ID | Tên làm việc | Nền tảng | Công dụng dự kiến | Giới hạn |
 |---|---|---|---|---|
-| BST-REG-0004 | Nham Vĩ Dương | Dê núi; liên kết Module 16 | PACK tải nhẹ, dẫn đường trên địa hình đá | Không miễn nhiễm sạt lở; không mặc định chở người |
-| BST-REG-0005 | Tuyết Văn Ưng | Đại bàng/chim săn mồi; liên kết Module 16 | Trinh sát, đưa tin, định vị trong sương/tuyết | Không mặc định chở người; sức nâng và thời tiết giới hạn |
-| BST-REG-0006 | Thiết Bối Yak | Yak vùng cao | PACK/MOUNT-GROUND sau huấn luyện | Tải và quãng đường hữu hạn; cần thức ăn thô và nghỉ |
+| BST-SP-CAND-003 | Nham Vĩ Dương | Dê núi; liên kết Module 16 | PACK tải nhẹ, dẫn đường trên địa hình đá | Không miễn nhiễm sạt lở; không mặc định chở người |
+| BST-SP-CAND-004 | Tuyết Văn Ưng | Đại bàng/chim săn mồi; liên kết Module 16 | Trinh sát, đưa tin, định vị trong sương/tuyết | Không mặc định chở người; sức nâng và thời tiết giới hạn |
+| BST-SP-CAND-014 | Thiết Bối Yak | Yak vùng cao | PACK/MOUNT-GROUND sau huấn luyện | Tải và quãng đường hữu hạn; cần thức ăn thô và nghỉ |
 
 ---
 
@@ -174,10 +174,10 @@ C được chia thành thượng nguồn, trung lưu, hạ lưu và cửa sông.
 
 | ID | Tên làm việc | Nền tảng | Công dụng dự kiến | Giới hạn |
 |---|---|---|---|---|
-| BST-REG-0007 | Vụ Lân Miêu | Mèo rừng; liên kết Module 16 | Trinh sát rừng, cảm nhận vùng sương dày, kiểm soát gặm nhấm ở mức tự nhiên | Không tàng hình; không tự động thuần dưỡng |
-| BST-REG-0008 | Bích Giáp Ngư | Cá nước ngọt; liên kết Module 16 | Chỉ thị biến đổi chất lượng nước; nghiên cứu nuôi thủy sản | Không lọc sạch cả sông; nhạy ô nhiễm/thiếu oxy |
-| BST-REG-0009 | Trạch Văn Quy | Rùa đầm lầy; liên kết Module 16 | Chỉ thị vi khí hậu/độ ẩm | Chậm; tích trữ nhiệt/ẩm có giới hạn |
-| BST-REG-0010 | Hỏa Vĩ Trĩ | Chim trĩ vùng rừng ấm | Trứng/thịt nếu nuôi; lông trang sức/nghi lễ | Không phun lửa; tên không đồng nghĩa năng lực hỏa công |
+| BST-SP-CAND-005 | Vụ Lân Miêu | Mèo rừng; liên kết Module 16 | Trinh sát rừng, cảm nhận vùng sương dày, kiểm soát gặm nhấm ở mức tự nhiên | Không tàng hình; không tự động thuần dưỡng |
+| BST-SP-CAND-006 | Bích Giáp Ngư | Cá nước ngọt; liên kết Module 16 | Chỉ thị biến đổi chất lượng nước; nghiên cứu nuôi thủy sản | Không lọc sạch cả sông; nhạy ô nhiễm/thiếu oxy |
+| BST-SP-CAND-007 | Trạch Văn Quy | Rùa đầm lầy; liên kết Module 16 | Chỉ thị vi khí hậu/độ ẩm | Chậm; tích trữ nhiệt/ẩm có giới hạn |
+| BST-SP-CAND-015 | Hỏa Vĩ Trĩ | Chim trĩ vùng rừng ấm | Trứng/thịt nếu nuôi; lông trang sức/nghi lễ | Không phun lửa; tên không đồng nghĩa năng lực hỏa công |
 
 ### 6.4. Phân bố theo bốn miền C
 
@@ -225,10 +225,10 @@ D không phải một quần xã biển đồng nhất. Cần phân biệt đả
 
 | ID | Tên làm việc | Nền tảng | Công dụng dự kiến | Giới hạn |
 |---|---|---|---|---|
-| BST-REG-0011 | Triều Vũ Hải Điêu | Chim biển; liên kết Module 16 | Trinh sát biển, nhận biết thay đổi gió/sóng | Không điều khiển bão; không bay xuyên mọi thời tiết |
-| BST-REG-0012 | Ngọc Bối Hải Quy | Rùa biển; liên kết Module 16 | Chỉ thị sinh thái biển; mai có thể phát quang tự nhiên | Sinh trưởng chậm; không săn bắt lấy mai |
-| BST-REG-0013 | Lưu Sa Hải Mã | Cá ngựa/loài cá biển nhỏ | Cảm nhận dòng chảy cục bộ, hỗ trợ khảo sát sinh thái | Không phải vật cưỡi; kích thước nhỏ, dễ tổn thương |
-| BST-REG-0014 | Lam Giáp Hải Ngưu | Thú biển ăn cỏ giả tưởng | Có thể hỗ trợ kéo bè/vận tải ven bờ theo quan hệ cộng sinh | Không mặc định thuần dưỡng; cần thảm cỏ biển lớn |
+| BST-SP-CAND-008 | Triều Vũ Hải Điêu | Chim biển; liên kết Module 16 | Trinh sát biển, nhận biết thay đổi gió/sóng | Không điều khiển bão; không bay xuyên mọi thời tiết |
+| BST-SP-CAND-009 | Ngọc Bối Hải Quy | Rùa biển; liên kết Module 16 | Chỉ thị sinh thái biển; mai có thể phát quang tự nhiên | Sinh trưởng chậm; không săn bắt lấy mai |
+| BST-SP-CAND-016 | Lưu Sa Hải Mã | Cá ngựa/loài cá biển nhỏ | Cảm nhận dòng chảy cục bộ, hỗ trợ khảo sát sinh thái | Không phải vật cưỡi; kích thước nhỏ, dễ tổn thương |
+| BST-SP-CAND-017 | Lam Giáp Hải Ngưu | Thú biển ăn cỏ giả tưởng | Có thể hỗ trợ kéo bè/vận tải ven bờ theo quan hệ cộng sinh | Không mặc định thuần dưỡng; cần thảm cỏ biển lớn |
 
 ---
 
@@ -266,9 +266,9 @@ E có mùa lạnh dài hơn, mùa sinh trưởng ngắn, rừng lá kim/hỗn gi
 
 | ID | Tên làm việc | Nền tảng | Công dụng dự kiến | Giới hạn |
 |---|---|---|---|---|
-| BST-REG-0015 | Sương Nhung Hồ | Cáo vùng lạnh; liên kết Module 16 | Trinh sát vùng lạnh, cảm nhận thay đổi nhiệt/áp suất | Không tạo sương; năng lực phụ thuộc nền cảnh |
-| BST-REG-0016 | Băng Nguyên Lộc | Tuần lộc/nai vùng lạnh | MOUNT-GROUND, PACK; đi tuyết và kéo xe trượt | Cần thức ăn mùa đông; không chịu nóng kéo dài |
-| BST-REG-0017 | Phong Tuyết Khuyển | Chó kéo xe vùng lạnh | DRAUGHT, dẫn đường theo nhóm, cứu hộ trong bão tuyết | Cần huấn luyện theo đàn; tải và thời gian hoạt động hữu hạn |
+| BST-SP-CAND-010 | Sương Nhung Hồ | Cáo vùng lạnh; liên kết Module 16 | Trinh sát vùng lạnh, cảm nhận thay đổi nhiệt/áp suất | Không tạo sương; năng lực phụ thuộc nền cảnh |
+| BST-SP-CAND-018 | Băng Nguyên Lộc | Tuần lộc/nai vùng lạnh | MOUNT-GROUND, PACK; đi tuyết và kéo xe trượt | Cần thức ăn mùa đông; không chịu nóng kéo dài |
+| BST-SP-CAND-019 | Phong Tuyết Khuyển | Chó kéo xe vùng lạnh | DRAUGHT, dẫn đường theo nhóm, cứu hộ trong bão tuyết | Cần huấn luyện theo đàn; tải và thời gian hoạt động hữu hạn |
 
 ---
 
@@ -326,7 +326,7 @@ E có mùa lạnh dài hơn, mùa sinh trưởng ngắn, rừng lá kim/hỗn gi
 ## 13. Kết luận trạng thái
 
 - Đã tạo danh mục khởi tạo cho A–E, có phân biệt cây trồng/thực vật, động vật thường, vật nuôi, loài hoang dã và biến thể fantasy.
-- Danh mục có **44 mã thực vật, 46 mã động vật và 17 mã biến thể fantasy ứng viên**; một số biến thể liên kết tên đã có trong Module 16.
+- Danh mục có **44 mã thực vật, 46 mã động vật và 17 mã biến thể fantasy ứng viên**; các biến thể đã có trong Module 16 dùng lại BST-SP-CAND-ID; biến thể mới nối tiếp từ BST-SP-CAND-011.
 - Đã gắn công dụng chính và giới hạn cho từng mục; bổ sung phân bố theo bốn miền của lưu vực C.
 - Đã kiểm tra sơ bộ nhu cầu vật cưỡi mặt đất, vùng núi, bay, thủy sinh, thú thồ và thú kéo; ghi rõ khoảng trống vật cưỡi bay chở người và thủy sinh chở người.
 - Chưa tạo công thức đan dược/món ăn cụ thể; chỉ xác định nhóm nguồn nguyên liệu.
