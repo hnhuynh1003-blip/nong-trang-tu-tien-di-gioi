@@ -205,3 +205,13 @@
 - Bổ sung phân bố theo thượng nguồn, trung lưu, hạ lưu và cửa sông của lưu vực C; không gán toàn bộ loài cho cả lưu vực nếu sinh cảnh không phù hợp.
 - Liên kết danh mục với Module 16 và Module 17; rà soát nhu cầu vật cưỡi và ghi nhận khoảng trống về phi thú chở người/thủy thú chở người.
 - Chưa tạo công thức đan dược/món ăn cụ thể; chỉ xác định nhóm nguồn nguyên liệu. Toàn bộ danh mục loài, công dụng và phân bố mới vẫn PROVISIONAL/OPEN.
+
+
+## v2.6 — 31/12/2026
+- Tạo `01_WORLD/19_MEDICINE_PILLS_AND_SPIRIT_CUISINE_DRAFT_0.1.md` làm khung hệ thống linh dược, đan phương, dược phẩm, thực phẩm, linh thiện và thức ăn chuyên biệt.
+- Phân biệt thực phẩm thường, dược liệu, nguyên liệu luyện đan, dược phẩm không phải đan, đan trị liệu, đan hỗ trợ tu luyện, linh thiện và thức ăn cho vật nuôi/linh thú.
+- Thiết lập hệ mã làm việc HERB/MAT/MED/PILL/DISH/FEED/FORM/PROC/TOX/SUP và cấu trúc hồ sơ công thức có thể truy xuất đến loài nguồn, bộ phận thu hoạch, sinh cảnh, mùa vụ, sơ chế, bảo quản và chuỗi cung ứng.
+- Bổ sung quy trình sơ chế, chế biến thường, luyện đan, nguyên tắc độc tính/an toàn, mức tác dụng và giới hạn chữa trị; nhấn mạnh hồi khí không đồng nghĩa trị thương, hỗ trợ tu luyện không đồng nghĩa tăng cảnh giới.
+- Xây dựng 4 công thức thực phẩm thường, 3 linh thiện, 3 dược phẩm không phải đan, 4 đan dược mẫu và 5 khẩu phần thức ăn chuyên biệt; các công thức giữ PROVISIONAL, nguyên liệu chưa xác định ID chính xác được ghi OPEN thay vì tự tạo mã.
+- Bổ sung ma trận nguồn cung, kinh tế thương mại, khác biệt vùng miền, liên hệ nông trang, tác động sinh thái, lỗi thường gặp và checklist continuity.
+- Cập nhật Master Story Bible và README; toàn bộ nội dung Module 19 vẫn PROVISIONAL, chờ tác giả phản biện/duyệt.
