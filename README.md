@@ -60,3 +60,7 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 
 
 - [Địa lý và mạng lưới giao thương nhân tộc 0.1](01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md) — **PROVISIONAL**, đề xuất bố trí tương đối bốn chính thể A–D, thủy hệ, địa hình, tuyến vận tải, luồng hàng, vùng ảnh hưởng và cửa tiếp xúc liên địa vực.
+  - **SUPERSEDED:** không còn dùng làm nền tảng bản đồ; chỉ giữ các ý tưởng kinh tế/giao thương có thể tái sử dụng sau này.
+
+
+- [Địa lý tổng thể thế giới tiên hiệp–fantasy 0.1](01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md) — **PROVISIONAL**, khung tái thiết kế toàn thế giới: địa lý vật chất, năm địa vực năng lượng, địa hình fantasy, giao thông tu luyện, nền văn minh và thế lực đa chủng tộc.
