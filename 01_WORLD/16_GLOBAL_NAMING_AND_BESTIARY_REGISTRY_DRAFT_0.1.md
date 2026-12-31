@@ -371,7 +371,7 @@ Không tạo một bảng cấp bậc sức mạnh duy nhất cho mọi linh th�
 - Không mặc định linh thú đều có thể thuần dưỡng hoặc trở thành thú cưỡi.
 
 
-### 8.5. Danh sách tên linh thú ứng viên v0.1
+### 8.4. Danh sách tên linh thú ứng viên v0.1
 
 **Tất cả tên dưới đây là PROVISIONAL, chỉ là pool tên để tác giả lựa chọn/chỉnh sửa.** Chúng không xác lập loài chính thức, không khẳng định phân bố cuối cùng và không gắn với địa điểm cụ thể. Mỗi đề xuất có một nét sinh thái/năng lực đủ phân biệt để tránh chỉ đổi tên nhưng cùng một thiết kế.
 
@@ -395,7 +395,7 @@ Không tạo một bảng cấp bậc sức mạnh duy nhất cho mọi linh th�
 - Không mặc định các loài này cùng xuất hiện ở thời đại Hiện Tại. Cần ghi riêng thời đại hình thành, thời đại được ghi nhận và tình trạng hiện tại.
 - Không mặc định linh thú đều hiếm, mạnh hoặc có thể thuần dưỡng. Một số có thể đóng vai trò sinh thái bình thường, tránh tiếp xúc với người.
 
-### 8.4. Phân biệt loài và cá thể
+### 8.5. Phân biệt loài và cá thể
 
 Một loài linh thú có thể có nhiều cá thể với tên riêng. Không đưa tên cá thể vào danh mục loài.
 
