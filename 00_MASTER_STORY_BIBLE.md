@@ -623,3 +623,18 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Mỗi loài có ID ổn định, sinh cảnh, công dụng, giới hạn và liên kết đến Module 16 (danh pháp) cùng Module 17 (công dụng/thành phẩm).
 - Bổ sung bảng nhu cầu vật cưỡi và khoảng trống thiết kế; chưa chốt loài vật cưỡi bay chuyên chở người hoặc thú cưỡi thủy sinh cỡ lớn.
 - Toàn bộ danh mục mới giữ PROVISIONAL/OPEN; không nâng thành CANON khi chưa được tác giả duyệt.
+
+
+---
+
+## 23. Hệ thống linh dược, đan phương và linh thiện
+
+- Tài liệu: [01_WORLD/19_MEDICINE_PILLS_AND_SPIRIT_CUISINE_DRAFT_0.1.md](01_WORLD/19_MEDICINE_PILLS_AND_SPIRIT_CUISINE_DRAFT_0.1.md).
+- **Trạng thái: PROVISIONAL**, toàn bộ phân loại, hệ mã, quy trình và công thức mẫu đều là đề xuất; chưa có công thức/tác dụng/loài nguyên liệu nào được tác giả duyệt thành CANON.
+- Phân biệt thực phẩm thường, dược liệu, nguyên liệu luyện đan, dược phẩm không phải đan, đan trị liệu, đan hỗ trợ tu luyện, linh thiện và thức ăn chuyên biệt cho vật nuôi/linh thú.
+- Thiết lập hồ sơ công thức gồm nguyên liệu/bộ phận thu hoạch, nguồn loài, sinh cảnh, mùa vụ, sơ chế, quy trình, tác dụng, giới hạn, độc tính, chi phí, nguồn cung và tác động sinh thái.
+- Bổ sung công thức mẫu về thực phẩm thường, linh thiện, dược phẩm, đan dược và khẩu phần cho Linh Mã Lưu Vân, Thanh Mộc Tằm, Thiết Bối Yak, Phong Tuyết Khuyển; không tự gán ID nguyên liệu chưa được xác minh.
+- Phân biệt hồi khí với trị thương, hỗ trợ phục hồi với tăng cảnh giới; không để đan dược chữa mọi tổn thương hoặc linh thiện thay thế tu luyện.
+- Thiết lập truy xuất nguồn gốc thành phẩm → công thức → nguyên liệu → loài → bộ phận → sinh cảnh/mùa → thu hoạch/sơ chế/bảo quản; bổ sung kinh tế, thương mại, khác biệt vùng miền, lỗi thường gặp và checklist continuity.
+- Liên kết nông trang với canh tác, chăn nuôi, sơ chế, bảo quản, thử nghiệm và hợp tác chuyên môn; không biến hệ thống thành nguồn tài nguyên vô hạn hay thay thế y sư/đan sư.
+- Các câu hỏi về hệ y học, phân cấp đan dược, khác biệt sinh lý chủng tộc, dược học ma khí và chữa trị Kim Đan/kinh mạch/căn cơ tiếp tục OPEN.
