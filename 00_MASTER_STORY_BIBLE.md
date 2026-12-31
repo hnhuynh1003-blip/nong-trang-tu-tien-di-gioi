@@ -511,3 +511,15 @@ Tài liệu triển khai: [01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md](01_W
 - Làm rõ quan hệ giữa địa lý vật chất và năm địa vực năng lượng CANON; không coi năm địa vực là năm tầng hoặc năm lục địa riêng biệt.
 - Bổ sung logic địa hình fantasy, vùng trên không, địa vực ngầm, bí cảnh, động thiên, vùng không gian dị thường, giao thông liên lục địa và hệ quả đối với nền văn minh.
 - Chưa phát triển bản đồ nhân tộc, quốc gia, chủng tộc hoặc địa danh cụ thể; các nội dung này sẽ được triển khai trên cấu trúc tổng thể đã duyệt.
+
+
+## 16. Bản đồ khung toàn thế giới — Global World Map v0.1
+
+**Trạng thái: PROVISIONAL — sơ đồ bố cục để tác giả đánh giá, chưa phải bản đồ CANON.**
+
+Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md).
+
+- Chuyển cấu trúc CANON nhiều lục địa–đại dương–quần đảo thành sơ đồ bố cục làm việc.
+- Dùng bốn khối lục địa lớn A–D và một vùng đất phía bắc E làm đơn vị thử nghiệm; số lượng và việc tách/nhập vẫn OPEN.
+- Bổ sung lớp địa mạo/khí hậu, lớp năm địa vực năng lượng, lớp địa hình fantasy và các hành lang giao thông.
+- Không xác lập vị trí nông trang, quốc gia, chủng tộc, tên địa danh hoặc ranh giới địa vực.
