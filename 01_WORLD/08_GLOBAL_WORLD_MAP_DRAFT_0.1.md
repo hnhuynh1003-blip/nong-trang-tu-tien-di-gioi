@@ -19,41 +19,61 @@
 
 ## 2. Bố cục vật chất làm việc
 
-### 2.1. Đề xuất sơ đồ đại thể
+### 2.1. Bố cục tổng thể đã được tác giả lựa chọn
 
-Để có một bản đồ đủ cụ thể để thảo luận, bản nháp tạm chia không gian thành **bốn khối lục địa lớn có thể nhận diện**, một vùng đất phía bắc có thể là lục địa phụ hoặc bán lục địa, cùng các vành quần đảo và chuỗi đảo rải rác. Đây là đơn vị vẽ bản đồ làm việc, không chốt số lục địa canon; các khối có thể được tách, nhập hoặc điều chỉnh sau khi kiểm tra khí hậu và kiến tạo.
+**Định hướng bố cục đã duyệt ở cấp quan hệ không gian:**
+- Các khối lục địa lớn phân bố bao quanh **một đại dương trung tâm**. Đại dương này là khoảng nước lớn tạo trục liên hệ giữa các lục địa, không nhất thiết là vùng biển duy nhất hoặc lớn nhất thế giới.
+- Ngoài đại dương trung tâm vẫn có thể tồn tại các đại dương/hải vực ngoại vi, biển kín, biển nửa kín và những vùng biển bị ngăn cách bởi địa hình.
+- Vùng đất phía bắc **E nối với một lục địa khác** bằng eo đất, dải đất hẹp hoặc cầu đất tự nhiên. Hình thức nối, lục địa tiếp giáp và khả năng thông hành theo mùa vẫn PROVISIONAL.
+- Quần đảo có **hai chức năng cùng tồn tại**: một số cụm đảo tạo cầu nối hàng hải, trung chuyển thương mại và giao lưu; những cụm khác là vùng cách ly, khó tiếp cận, ít được khảo sát hoặc bị ngăn cách bởi điều kiện tự nhiên/dị thường.
+- Các khối A–E tiếp tục là nhãn làm việc. Không mặc định A–E tương ứng chính xác với năm lục địa cuối cùng; có thể tách, nhập, đổi vị trí hoặc thay đổi hình dạng khi dựng địa mạo.
 
-- **Khối A — miền lục địa phía tây:** một khối đất lớn có thể chứa nhiều lưu vực, đồng bằng, sơn mạch và bờ biển dài. Có tiềm năng hình thành nhiều nền văn minh lâu đời, nhưng không mặc định là trung tâm thế giới.
-- **Khối B — miền lục địa phía đông:** có thể mang địa hình phân cắt mạnh bởi sơn mạch, cao nguyên, vực sâu và biển nội địa; thuận lợi cho các vùng sinh thái tương phản, cộng đồng biệt lập và tuyến vượt núi.
-- **Khối C — miền lục địa phía nam:** có thể gồm các vùng khí hậu ấm đến nóng, cổ lâm, đồng bằng ngập nước, cao nguyên, hoang nguyên và hệ thống sông lớn; không đồng nhất toàn bộ với Hoang vực.
-- **Khối D — miền lục địa xa/ngoại hải:** có thể là khối đất nằm cách xa các tuyến giao thương chính, với bờ biển phức tạp, vùng núi lửa, cao nguyên hoặc sinh thái đặc hữu; mức độ tiếp xúc với các lục địa khác cần được xác định bằng lịch sử hàng hải.
-- **Vùng E — miền đất phía bắc:** tạm thể hiện như một vùng đất lớn ở vĩ độ cao, có thể nối với A/B hoặc tách thành bán lục địa; tiềm năng có băng nguyên, biển lạnh, sơn mạch băng và các vùng cư trú theo mùa.
-- **Vành quần đảo và chuỗi đảo:** phân bố giữa các khối lục địa, quanh vùng biển nội địa và tại các rìa đại dương; một số là cầu nối hàng hải, một số là vùng cách ly hoặc khu vực chưa khảo sát.
+**Cách triển khai bố cục làm việc (chưa phải bản đồ tỷ lệ):**
+- **A — khối lục địa phía tây:** đặt ở một phía của đại dương trung tâm; có thể gồm nhiều lưu vực, đồng bằng, sơn mạch và bờ biển.
+- **B — khối lục địa phía đông:** nằm phía đối diện hoặc chếch về phía đông của đại dương trung tâm; địa hình có thể phân cắt bởi cao nguyên, sơn mạch, vực sâu và biển nội địa.
+- **C — khối lục địa phía nam:** nằm về phía nam của hệ thống trung tâm; có thể trải dài qua nhiều đới khí hậu, từ vùng ấm ẩm đến cao nguyên/hoang nguyên.
+- **D — khối lục địa ngoại hải:** không cần nằm sát đại dương trung tâm; có thể ở rìa hệ thống, tiếp cận qua một hoặc nhiều hải vực ngoại vi và chuỗi đảo.
+- **E — vùng đất phía bắc:** nối với A hoặc B (chưa chọn bên nào). E có thể là phần kéo dài địa chất của lục địa tiếp giáp, hoặc một khối đất có lịch sử kiến tạo riêng nhưng nối bằng eo đất/cầu đất. Không mặc định E là lục địa độc lập.
+- **Các vành quần đảo/chuỗi đảo:** bố trí ở cửa ngõ đại dương trung tâm, các eo biển, rìa lục địa, tuyến giữa các hải vực và những vùng biển xa. Chức năng từng cụm đảo sẽ được xác định theo địa hình, nguồn nước, hải lưu, sinh thái và lịch sử tiếp xúc.
 
-Không cần mỗi khối đất có một chủng tộc hay một địa vực riêng. Đây là bố cục địa hình, không phải bản đồ chính trị hoặc bản đồ chủng tộc.
+Không cần mỗi lục địa tương ứng với một chủng tộc, một quốc gia hoặc một địa vực năng lượng. Đây là bố cục địa lý vật chất, không phải bản đồ chính trị hay bản đồ phân bố chủng tộc.
 
 ### 2.2. Sơ đồ khái niệm nhìn từ trên xuống
 
-    VÙNG BIỂN LẠNH / CỰC BẮC
-    [E? — BÁN LỤC ĐỊA / VÙNG ĐẤT BẮC]
-                 ~~~~~~~~
+```
+                         VÙNG BIỂN LẠNH / CỰC BẮC
 
-    [A — KHỐI TÂY]       ĐẠI DƯƠNG TRUNG TÂM       [B — KHỐI ĐÔNG]
-    sơn mạch + lưu vực    quần đảo trung gian        cao nguyên + vực sâu
-    đồng bằng + bờ biển   hải lưu / tuyến biển       biển nội địa?
+                   [ E — VÙNG ĐẤT PHÍA BẮC ]
+                         || EO ĐẤT / CẦU ĐẤT
+                         || (nối với A hoặc B)
+             [ A — LỤC ĐỊA TÂY ]     [ B — LỤC ĐỊA ĐÔNG ]
+                    \                   /
+                     \                 /
+                 ~~~~~ ĐẠI DƯƠNG TRUNG TÂM ~~~~~
+                 ~ quần đảo / hải lưu / tuyến biển ~
+                    /                 \
+                   /                   \
+          [ C — LỤC ĐỊA NAM ]     [ D — LỤC ĐỊA NGOẠI HẢI ]
+                 ~~~ hải vực ngoại vi / chuỗi đảo ~~~
 
-            ~~~~~~~ VÀNH QUẦN ĐẢO / HẢI VỰC ~~~~~~~
+       * Các đại dương/hải vực khác có thể nằm ngoài khung nhìn.
+       * Một số quần đảo là cầu nối; một số là vùng cách ly.
+       * Đảo bay, địa vực ngầm và vùng dị thường là lớp ký hiệu riêng.
+```
 
-                 [C — KHỐI NAM / VÙNG ĐẤT ẤM]
-              cổ lâm + sông lớn + cao nguyên + hoang nguyên
+Sơ đồ chỉ thể hiện quan hệ khái niệm: các lục địa bao quanh đại dương trung tâm; E có kết nối đất liền với một lục địa khác; quần đảo có vai trò đa dạng. Vị trí tương đối A–D, hướng nối của E, số lượng khối đất, hình dạng bờ biển, tỷ lệ và khoảng cách vẫn PROVISIONAL/OPEN.
 
-    [D — KHỐI NGOẠI HẢI / ĐẤT XA]       CHUỖI ĐẢO RẢI RÁC
-       vùng sinh thái đặc hữu             vùng biển xa
+### 2.3. Phân loại chức năng quần đảo
 
-    * Đảo bay, vùng không gian dị thường và địa vực ngầm
-      được biểu diễn bằng ký hiệu/lớp riêng, không phải lục địa.
+Để tránh biến mọi quần đảo thành cùng một loại địa hình, tạm chia theo chức năng địa lý — không phải phân loại chủng tộc hay chính trị:
 
-Sơ đồ chỉ mô tả quan hệ tương đối và nhịp bố cục. Chưa xác định A–E ở hướng chính xác, tỷ lệ, đường bờ, khoảng cách hoặc việc E có thật sự là một khối đất độc lập.
+1. **Quần đảo hành lang:** nằm trên tuyến hàng hải có thể đi qua, có đảo đủ điều kiện làm điểm tránh bão, lấy nước, sửa chữa hoặc trung chuyển. Không phải đảo nào cũng có cảng hay cư dân thường trú.
+2. **Quần đảo cửa ngõ:** nằm gần eo biển, cửa vịnh hoặc lối vào đại dương trung tâm; có thể tạo lợi thế kiểm soát luồng tàu, thuế phí và an ninh hàng hải.
+3. **Quần đảo cách ly:** bị tách khỏi tuyến phổ biến bởi hải lưu, bão, sương mù, địa hình ngầm, sinh vật nguy hiểm hoặc điều kiện năng lượng bất thường. Khó tiếp cận không đồng nghĩa chắc chắn có bí cảnh hay kho báu.
+4. **Quần đảo sinh thái đặc hữu:** có hệ sinh thái, giống cây, linh thú hoặc chuỗi thức ăn phát triển riêng do cách ly lâu dài; có thể là điểm đến nghiên cứu/thu thập giống nhưng không mặc định dễ khai thác.
+5. **Quần đảo chuyển tiếp:** nằm giữa các vùng biển hoặc vùng ảnh hưởng năng lượng khác nhau; điều kiện khí hậu, sinh thái và hàng hải có thể biến đổi mạnh theo mùa/chu kỳ.
+
+Một quần đảo có thể mang nhiều chức năng, và chức năng có thể thay đổi theo thời đại. Tuyến giao thương hôm nay có thể từng là vùng cách ly trong quá khứ; một đảo từng có cư dân có thể bị bỏ hoang sau biến động khí hậu, chiến tranh hoặc dị thường không gian. Những trường hợp cụ thể chưa được xác lập.
 
 ## 3. Khung địa mạo và khí hậu cần kiểm tra
 
@@ -61,12 +81,12 @@ Không phân phối khí hậu chỉ theo tên địa vực. Khí hậu phải c
 
 | Vùng làm việc | Địa mạo có thể dùng | Điều kiện cần giải thích |
 |---|---|---|
-| A — khối tây | Đồng bằng, lưu vực, sơn mạch, bờ biển, cao nguyên | Hướng gió, nguồn nước, bóng mưa, đường vượt núi |
-| B — khối đông | Sơn mạch phân nhánh, cao nguyên, vực sâu, biển nội địa | Độ cao, dòng sông, hồ kín, đường thông thương |
+| A — khối tây | Đồng bằng, lưu vực, sơn mạch, bờ biển, cao nguyên | Quan hệ với bờ đại dương trung tâm, hướng gió, nguồn nước, bóng mưa, đường vượt núi |
+| B — khối đông | Sơn mạch phân nhánh, cao nguyên, vực sâu, biển nội địa | Quan hệ với bờ đại dương trung tâm, độ cao, dòng sông, hồ kín, đường thông thương |
 | C — khối nam | Cổ lâm, sông lớn, đầm lầy, hoang nguyên, cao nguyên | Mùa mưa/khô, lũ, đất ngập, bệnh sinh thái, cháy rừng |
 | D — khối ngoại hải | Núi lửa, bờ biển gãy khúc, cao nguyên, đảo phụ cận | Hoạt động địa nhiệt, hải lưu, tiếp tế và cách ly |
-| E — vùng đất bắc | Băng nguyên, rừng lạnh, sơn mạch băng, biển lạnh | Băng tan, mùa tối/sáng, nguồn thức ăn, tuyến mùa vụ |
-| Vành quần đảo | Đảo núi lửa, đảo san hô, đảo đá, đảo rừng, đảo bay (nếu có) | Nguồn nước ngọt, đất, bão, dòng biển và khả năng cư trú |
+| E — vùng đất bắc | Băng nguyên, rừng lạnh, sơn mạch băng, biển lạnh; nối đất liền với A hoặc B | Cơ chế hình thành eo đất/cầu đất, băng tan, mùa tối/sáng, nguồn thức ăn, tuyến mùa vụ |
+| Quần đảo/chuỗi đảo | Đảo núi lửa, đảo san hô, đảo đá, đảo rừng; gồm cụm hành lang, cửa ngõ, cách ly và sinh thái đặc hữu | Nguồn nước ngọt, đất, bão, dòng biển, khả năng cư trú và vai trò trên tuyến hàng hải |
 
 **Kiểm tra địa lý bắt buộc ở bước sau:**
 - Các dãy núi phải có vai trò trong phân chia lưu vực và khí hậu.
@@ -175,6 +195,9 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 | Mô hình nhiều lục địa, đại dương, quần đảo | CANON |
 | Có vùng không gian dị thường có chọn lọc | CANON ở cấp nguyên tắc |
 | Số lượng khối lục địa cụ thể | OPEN |
+| Bố cục lục địa bao quanh đại dương trung tâm | CANON ở cấp lựa chọn bố cục |
+| E nối với một lục địa khác | CANON ở cấp lựa chọn bố cục; bên nối và hình thức kết nối PROVISIONAL |
+| Quần đảo vừa làm cầu nối vừa có vùng cách ly | CANON ở cấp nguyên tắc chức năng; từng cụm đảo PROVISIONAL |
 | A–D và E có tương ứng với lục địa thật không | PROVISIONAL |
 | Vị trí tương đối chính xác và tỷ lệ | OPEN |
 | Số lượng/ranh giới đại dương và biển nội địa | OPEN |
@@ -187,7 +210,7 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 
 ## 10. Lộ trình hoàn thiện bản đồ
 
-1. **Duyệt bố cục khái niệm:** xác nhận nhịp bố trí lục địa, đại dương và quần đảo; cho phép tách/nhập các khối A–E.
+1. **Bố cục khái niệm:** tác giả đã chọn các lục địa bao quanh một đại dương trung tâm; E nối với một lục địa khác; quần đảo kết hợp chức năng cầu nối và cách ly. Các chi tiết hình học vẫn PROVISIONAL.
 2. **Dựng địa mạo:** đặt sơn mạch, cao nguyên, lưu vực, sông lớn, hồ và vùng cực.
 3. **Dựng khí hậu – sinh thái:** kiểm tra gió, mưa, dòng biển, rừng, sa mạc, băng nguyên và vùng chuyển tiếp.
 4. **Chồng lớp năm địa vực:** chỉ xác định vùng lõi, vùng chuyển tiếp và vùng giao thoa khi có cơ sở.
@@ -197,6 +220,8 @@ Không đặt nông trang vào bản đồ toàn cầu ở giai đoạn này. Kh
 
 ## 11. Kết luận tạm thời
 
-Bản nháp sử dụng bốn khối lục địa lớn và một vùng đất phía bắc làm đơn vị bố cục thử nghiệm, cộng với các vành quần đảo/chuỗi đảo. Đây chỉ là một cách chia để bắt đầu kiểm tra bản đồ, không phải quyết định cuối cùng về số lượng lục địa.
+Bản nháp hiện lấy bố cục các lục địa bao quanh một đại dương trung tâm làm trục làm việc; E nối với một lục địa khác; quần đảo vừa có cụm làm cầu nối giao thương vừa có cụm cách ly. Đây là các lựa chọn đã được tác giả duyệt ở cấp bố cục, không phải bản đồ địa lý hoàn chỉnh.
 
-Bước tiếp theo có giá trị nhất là tác giả duyệt **nhịp bố cục tổng thể**: các khối đất lớn có nên phân bố quanh một đại dương trung tâm hay theo một hệ thống biển mở nhiều hướng; vùng đất phía bắc có độc lập hay nối với lục địa khác; và quần đảo nên đóng vai trò cầu nối hay vùng cách ly ở những nơi nào. Những chi tiết này sẽ quyết định cấu trúc giao thông và lịch sử tiếp xúc giữa các nền văn minh.
+Các chi tiết còn PROVISIONAL/OPEN gồm: A–D có tương ứng với các lục địa cuối cùng hay không; E nối với A hay B; hình dạng và độ rộng eo đất/cầu đất; vị trí và quy mô các đại dương ngoại vi; số lượng, hình dạng, vị trí và chức năng cụ thể của từng quần đảo; địa mạo, khí hậu, hải lưu, thủy hệ và tỷ lệ bản đồ.
+
+Bước tiếp theo là dựng **khung kiến tạo – sơn mạch – lưu vực** dựa trên đại dương trung tâm và kết nối phía bắc. Sau đó mới xác định sông lớn, hồ, khí hậu, hải lưu và các cụm quần đảo; không đặt quốc gia, chủng tộc hoặc địa danh cụ thể trước khi nền địa lý tự nhiên đủ nhất quán.
