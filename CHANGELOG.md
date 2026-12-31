@@ -95,3 +95,11 @@
 - Bổ sung sơ đồ khái niệm, khung địa mạo/khí hậu, lớp năm địa vực năng lượng, lớp địa hình fantasy, hành lang giao thông và tiêu chí kiểm tra khoảng cách.
 - Giữ nguyên CANON về mô hình nhiều lục địa, đại dương, quần đảo và vùng không gian dị thường có chọn lọc; không tự chốt ranh giới địa vực, địa danh hoặc vị trí nông trang.
 - Cập nhật Master Story Bible và README; bản đồ khung vẫn PROVISIONAL, chờ tác giả đánh giá bố cục.
+
+
+## v1.3 — 31/12/2026
+- Tác giả lựa chọn bố cục bản đồ: các lục địa phân bố bao quanh một đại dương trung tâm.
+- Xác nhận vùng đất phía bắc E nối với một lục địa khác; bên tiếp giáp và hình thức kết nối (eo đất/cầu đất) tiếp tục PROVISIONAL.
+- Xác nhận quần đảo có chức năng kết hợp: một số cụm là cầu nối giao thương/giao lưu, một số cụm là vùng cách ly/khó tiếp cận.
+- Cập nhật sơ đồ bố cục, phân loại chức năng quần đảo, khung địa mạo/khí hậu và các quyết định trạng thái trong `01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md`.
+- Cập nhật Master Story Bible và README; chỉ ghi nhận các lựa chọn ở cấp bố cục, không tự chốt hình dạng, vị trí, tỷ lệ, số lượng địa hình hoặc địa danh cụ thể.
