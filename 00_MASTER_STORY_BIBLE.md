@@ -497,3 +497,17 @@ Tài liệu nền tảng mới: [01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAF
 - Bản đồ nhân tộc A–D và mạng lưới giao thương cũ được tạm giữ ở trạng thái tư liệu tham khảo; chưa dùng làm cấu trúc địa lý mặc định.
 
 **Nguyên tắc:** Chỉ phát triển chi tiết bản đồ nhân tộc sau khi khung toàn thế giới được tác giả duyệt.
+
+
+## 15. Cấu trúc toàn thế giới tiên hiệp–fantasy — bản nháp 0.1
+
+**Trạng thái: PROVISIONAL — chưa được tác giả duyệt thành CANON.**
+
+Tài liệu triển khai: [01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md](01_WORLD/07_GLOBAL_WORLD_STRUCTURE_DRAFT_0.1.md).
+
+- Đề xuất mô hình vật chất nhiều lục địa, đại dương, hải vực, quần đảo và vùng đất đặc biệt; kết hợp có chọn lọc các khu vực không gian dị thường.
+- So sánh ba mô hình cấu trúc: một đại lục trung tâm; nhiều lục địa và đại dương; thế giới phân mảnh bởi các vùng không gian đặc biệt.
+- Khuyến nghị lấy mô hình nhiều lục địa làm nền chính, không chốt số lượng, tên gọi, phương hướng, kích thước hay vị trí.
+- Làm rõ quan hệ giữa địa lý vật chất và năm địa vực năng lượng CANON; không coi năm địa vực là năm tầng hoặc năm lục địa riêng biệt.
+- Bổ sung logic địa hình fantasy, vùng trên không, địa vực ngầm, bí cảnh, động thiên, vùng không gian dị thường, giao thông liên lục địa và hệ quả đối với nền văn minh.
+- Chưa phát triển bản đồ nhân tộc, quốc gia, chủng tộc hoặc địa danh cụ thể trước khi cấu trúc tổng thể được tác giả duyệt.
