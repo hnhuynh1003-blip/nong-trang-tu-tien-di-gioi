@@ -59,3 +59,13 @@
 - Bổ sung khung địa hình, thủy hệ, vận tải đường sông/đường bộ, hành lang thương mại, luồng hàng hai chiều, nút giao, thuế phí, tín dụng, vùng ảnh hưởng tông môn và điểm tranh chấp.
 - Làm rõ các cửa tiếp xúc với Phàm vực, Linh vực và Hoang vực chỉ là hướng nghiên cứu; không xác lập ranh giới địa vực hoặc coi năm địa vực là tầng thế giới.
 - Cập nhật Story Bible và README; toàn bộ module địa lý–giao thương vẫn PROVISIONAL, không chuyển thành CANON.
+
+
+## v0.9 — 31/12/2026
+- Theo phản hồi của tác giả, xác định bản đồ địa lý nhân tộc v0.1 trước đó quá thiên về cấu trúc phong kiến–nông nghiệp cổ đại, chưa thể hiện đúng quy mô tiên hiệp–fantasy của toàn thế giới.
+- Tạo `01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md` làm nền tảng tái thiết kế địa lý toàn thế giới.
+- Chuyển cách tiếp cận sang ba lớp: địa lý vật chất, địa vực năng lượng và không gian quyền lực/giao thông.
+- Mở rộng khung địa hình fantasy, linh mạch, tiên sơn, bí cảnh, động thiên phúc địa, cấm địa, đảo bay, không gian ngầm, phi chu, linh chu, truyền tống trận và cổ đạo.
+- Giữ nguyên năm địa vực CANON của World Bible; chưa chốt hình thái vật chất, vị trí hoặc ranh giới.
+- Đánh dấu `01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md` là SUPERSEDED; chỉ giữ làm tư liệu tham khảo, không dùng làm bản đồ mặc định.
+- Cập nhật Master Story Bible và README. Tất cả nội dung tái thiết kế vẫn PROVISIONAL, chờ tác giả duyệt.
