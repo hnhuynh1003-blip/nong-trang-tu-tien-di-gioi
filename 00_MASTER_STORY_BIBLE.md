@@ -457,3 +457,24 @@ Khung đã duyệt gồm:
 - Đề xuất bốn mẫu chính thể A–D: trung tâm đồng bằng nông nghiệp; cụm thành bang thương mại; vương quốc sơn địa có hiệp ước với tông môn; liên địa vùng biên tự trị.
 - Phân tích nền tảng quyền lực, kinh tế, đời sống, điểm mạnh/yếu, quan hệ trao đổi và các điểm nóng có thể phát triển thành cốt truyện.
 - Các ký hiệu A–D chỉ là nhãn làm việc; chưa xác lập tên, vị trí, biên giới, dân số, nhân vật hoặc sự kiện lịch sử.
+
+
+---
+
+## 13. Địa lý và mạng lưới giao thương nhân tộc — bản nháp 0.1
+
+**Trạng thái: PROVISIONAL — chưa được tác giả duyệt thành CANON.**
+
+Tài liệu triển khai: [01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md](01_WORLD/05_HUMAN_GEOGRAPHY_AND_TRADE_DRAFT_0.1.md).
+
+Cấu hình địa lý thử nghiệm:
+- C — vùng sơn địa phía tây/tây bắc, giữ thượng nguồn, cửa ải, mỏ và dược liệu.
+- A — đồng bằng trung lưu, có đất bồi, thủy lợi và nền nông nghiệp quy mô lớn.
+- B — hạ lưu/hồ lớn/cửa sông, hình thành cụm thành bang, cảng, kho vận và tài chính.
+- D — vùng biên rừng–đồi–thung lũng phân mảnh, gồm nhiều cộng đồng tự trị và hành lang tiếp xúc sinh thái.
+
+Trục vận tải đề xuất là sông từ C qua A đến B, kết hợp đường đèo C–A, hành lang B–D và A–D. Luồng hàng có tính hai chiều: lương thực từ A; khoáng sản/dược liệu từ C; sản vật rừng/giống cây/tri thức sinh thái từ D; công cụ, vốn, muối, hàng thủ công và thông tin từ B.
+
+Các điểm chưa chốt gồm: B có giáp biển không; hình dạng và số lượng lưu vực; vị trí chính xác D; cửa tiếp xúc Phàm vực/Linh vực/Hoang vực; khí hậu; tên địa danh; quyền kiểm soát các tuyến và vùng ảnh hưởng tông môn.
+
+**Nguyên tắc:** Không biến sơ đồ khái niệm thành bản đồ canon. Năm địa vực vẫn là khung không gian–sinh thái–năng lượng, không phải năm tầng xếp chồng. Mọi địa điểm mới phải có nguồn nước, sinh kế, tuyến tiếp cận và cơ chế quản lý hợp lý.
