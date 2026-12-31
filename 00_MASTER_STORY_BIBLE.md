@@ -525,4 +525,6 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Bố cục được tác giả duyệt ở cấp quan hệ không gian: các lục địa bao quanh một đại dương trung tâm; vùng đất E nối với một lục địa khác; quần đảo kết hợp cả vai trò cầu nối và vùng cách ly.
 - Hình dạng, vị trí, tỷ lệ, số lượng lục địa/đại dương, bên nối của E, từng cụm quần đảo, địa mạo và ranh giới địa vực vẫn PROVISIONAL/OPEN.
 - Đã bổ sung khung kiến tạo làm việc PROVISIONAL: giả thuyết nguồn gốc đại dương trung tâm, miền kiến tạo chức năng, ba kiểu ranh giới, các cơ chế có thể hình thành kết nối E, cùng nguyên tắc liên kết sơn mạch–lưu vực–sông–hồ. Chưa chốt số lượng hoặc ranh giới mảng kiến tạo.
+- Người biên soạn đề xuất E nối với A (PROVISIONAL), thay vì B, do A có thể tiếp nhận hành lang đất liền rộng và chuyển tiếp sinh thái vĩ độ cao mà không xung đột với địa hình phân cắt dự kiến của B.
+- Bổ sung cấu hình chức năng các hệ thống sơn mạch A, A–E, B, C và cung đảo D; đề xuất hướng thoát nước, các loại hồ, vùng đồng bằng tiềm năng và danh sách kiểm tra mâu thuẫn thủy văn. Tất cả vị trí và cấu hình cụ thể vẫn PROVISIONAL/OPEN.
 - Không xác lập vị trí nông trang, quốc gia, chủng tộc, tên địa danh hoặc ranh giới địa vực.
