@@ -30,3 +30,16 @@ Xuyên thư · tiên hiệp/fantasy · nông nghiệp · sinh hoạt · du hành
 - Nhân vật nguyên tác vẫn là cùng một cá thể trong tuyến thực tế; vai trò/số phận có thể thay đổi. Hồ sơ trọng yếu đầy đủ, vai ngắn có thể chỉ liệt kê.
 - Hồ sơ thế giới phải bao gồm lịch sử, học thuyết/giả thuyết cạnh tranh và phân biệt sự thật với niềm tin trong thế giới.
 - Khi tác giả duyệt một cụm nội dung để đối soát, xuất Word để gửi Gemini thủ công; phản hồi Gemini không tự động thành CANON.
+
+
+## World Bible 0.1
+
+Tác giả đã duyệt khung nền tảng thế giới ngày 31/12/2026. Xem [World Bible 0.1](01_WORLD/00_WORLD_BIBLE_v0.1.md) để biết năm địa vực, sáu thời đại lịch sử, học thuyết năng lượng, khung tu luyện, vai trò nông nghiệp, nguyên tắc thiết kế nền văn minh và các điểm OPEN.
+
+## Ba tác phẩm tham khảo
+
+- **《Xuyên Việt: Cá Mặn Tu Tiên Siêu Vui Sướng》** — hình tượng nữ chính cá mặn, xuyên thư/tu tiên và nhịp sống.
+- **《Trùng Sinh Tả Duy》** — lịch sử, các thời đại, nền văn minh, thế lực và nhân vật nữ.
+- **Anime 《Isekai Nonbiri Nouka》 / “Tôi làm nông ở dị giới”** — nông trang, khai hoang, sinh hoạt và cộng đồng đa chủng tộc.
+
+Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép nội dung đặc thù. Danh sách và cách áp dụng được ghi chi tiết trong Story Bible.
