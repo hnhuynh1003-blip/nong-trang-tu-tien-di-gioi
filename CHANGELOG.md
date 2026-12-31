@@ -125,3 +125,11 @@
 - Bổ sung ma trận điều kiện đất/nước/mùa vụ phục vụ nông nghiệp, cùng checklist kiểm tra nhất quán khí hậu–thủy văn–chuỗi thức ăn–hậu cần.
 - Giữ toàn bộ nội dung khí hậu/sinh thái ở trạng thái PROVISIONAL; không tự chốt phân bố biome hoặc vị trí nông trang.
 - Đồng bộ liên kết tài liệu trong Master Story Bible, README và Global World Map; làm rõ đề xuất E nối A vẫn PROVISIONAL.
+
+
+## v1.7 — 31/12/2026
+- Tạo `01_WORLD/10_GLOBAL_ATMOSPHERIC_CIRCULATION_AND_OCEAN_CURRENTS_DRAFT_0.1.md`: mô hình làm việc về đai gió hành tinh, gió mùa theo vùng, cấu trúc hải lưu, bão và rủi ro hàng hải.
+- Chọn lưu vực đại diện nghiên cứu tại khối C: bắt nguồn từ miền nâng C-1, đi qua thượng–trung–hạ lưu, đồng bằng ngập lũ và thoát ra hải vực phía nam.
+- Tạo `01_WORLD/11_REPRESENTATIVE_WATERSHED_C_PROFILE_DRAFT_0.1.md`: phát triển địa hình, khí hậu, thủy văn, đất, thảm thực vật, cây trồng, linh thực, linh thú, mùa vụ, cộng đồng cư trú, kinh tế và rủi ro sinh thái.
+- Giữ toàn bộ cấu hình khí quyển/hải lưu/lưu vực ở trạng thái PROVISIONAL; việc chọn lưu vực C chỉ là quyết định làm việc, không phải CANON hoặc vị trí nông trang.
+- Đồng bộ liên kết trong Global World Map, Master Story Bible và README.
