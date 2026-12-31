@@ -196,3 +196,12 @@
 - Bổ sung nhóm nguyên liệu cần có cho luyện đan, dược liệu, ẩm thực/linh thiện, chế tạo, nông nghiệp và sinh hoạt; làm rõ độc tính, đối tượng sử dụng, giới hạn và khai thác bền vững.
 - Liên kết 10 linh thú ứng viên của Module 16 với các hướng ứng dụng có thể nghiên cứu, không tự ý xác nhận công dụng hoặc biến chúng thành vật cưỡi.
 - Cập nhật liên kết Module 17 trong Module 16, Master Story Bible và README. Toàn bộ loài, công dụng, công thức và phân bố trong Module 17 vẫn PROVISIONAL/OPEN, chờ tác giả duyệt.
+
+
+## v2.5 — 31/12/2026
+- Tạo `01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md` làm danh mục khởi tạo loài theo khu vực A–E.
+- Bổ sung 44 mã thực vật, 46 mã động vật và 17 mã biến thể fantasy ứng viên; phân biệt cây trồng, thực vật hoang dã, vật nuôi, động vật hoang dã và loài có đặc tính linh tính.
+- Gắn công dụng và giới hạn thực tế cho từng mục: lương thực, thực phẩm, gia vị, dược liệu, vật liệu, thụ phấn, kiểm soát sâu hại, vật cưỡi, thú thồ/kéo, trinh sát và chỉ thị sinh thái.
+- Bổ sung phân bố theo thượng nguồn, trung lưu, hạ lưu và cửa sông của lưu vực C; không gán toàn bộ loài cho cả lưu vực nếu sinh cảnh không phù hợp.
+- Liên kết danh mục với Module 16 và Module 17; rà soát nhu cầu vật cưỡi và ghi nhận khoảng trống về phi thú chở người/thủy thú chở người.
+- Chưa tạo công thức đan dược/món ăn cụ thể; chỉ xác định nhóm nguồn nguyên liệu. Toàn bộ danh mục loài, công dụng và phân bố mới vẫn PROVISIONAL/OPEN.
