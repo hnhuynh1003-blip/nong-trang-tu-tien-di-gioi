@@ -25,3 +25,9 @@
 - Ghi rõ các điểm OPEN: tên thế giới, bản đồ, nguồn gốc năng lượng, Đại Kiếp Phân Thiên, thần tiên, hệ thống sức mạnh chi tiết và lịch sử từng chủng tộc.
 - Bổ sung danh mục ba tác phẩm tham khảo và nguyên tắc chỉ tiếp thu cảm hứng/kỹ thuật khái quát, không sao chép nội dung đặc thù.
 - Xác nhận hướng triển khai tiếp theo: nền văn minh nhân tộc, sau đó ma tộc, yêu tộc, tinh linh, long tộc và quan hệ liên chủng tộc.
+
+
+## v0.4 — 31/12/2026
+- Tạo bản nháp `01_WORLD/01_HUMAN_CIVILIZATION_DRAFT_0.1.md` về nền văn minh nhân tộc: mô hình chính trị, triều đại, tầng lớp xã hội, kinh tế, nông nghiệp, quan hệ tông môn–chính quyền, luật pháp và đời sống thường ngày.
+- Bản nháp được đánh dấu PROVISIONAL, chưa chuyển thành CANON; chưa đặt tên triều đại/quốc gia/nhân vật lịch sử trước khi có bản đồ và niên đại.
+- Ghi nhận liên hệ giữa thiết chế nhân tộc với tuyến nông trang, thương mại và hành trình của nữ chính.
