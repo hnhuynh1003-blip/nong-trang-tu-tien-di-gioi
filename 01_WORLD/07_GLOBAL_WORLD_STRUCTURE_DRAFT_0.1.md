@@ -1,15 +1,15 @@
 # CẤU TRÚC TOÀN THẾ GIỚI TIÊN HIỆP–FANTASY (BẢN NHÁP 0.1)
 
 **Mã dự án:** NTTDD  
-**Trạng thái:** PROVISIONAL — đề xuất cấu trúc, chưa được tác giả duyệt thành CANON.  
+**Trạng thái:** CANON — tác giả đã duyệt cấu trúc tổng thể ở cấp mô hình; các chi tiết địa lý cụ thể vẫn OPEN/PROVISIONAL.  
 **Phụ thuộc:** World Bible 0.1 và tài liệu 06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAFT_0.1.md.  
 **Mục tiêu:** Xác lập mô hình không gian vật chất ở cấp toàn thế giới trước khi dựng bản đồ từng địa vực, nền văn minh và quốc gia.
 
 > Đây là mô hình cấu trúc để kiểm tra tính hợp lý và sức gợi hình, không phải bản đồ có tọa độ, tên riêng hay biên giới đã chốt.
 
-## 1. Kết luận thiết kế đề xuất
+## 1. Cấu trúc tổng thể đã được duyệt
 
-**Đề xuất ưu tiên: thế giới đa lục địa – đa hải vực – nhiều quần đảo, có các vùng không gian dị thường và những hành lang liên vực không liên tục.**
+**Cấu trúc đã duyệt: thế giới đa lục địa – đa hải vực – nhiều quần đảo, có các vùng không gian dị thường và những hành lang liên vực không liên tục.**
 
 Thế giới không nên được hình dung như một đại lục duy nhất chia thành vài quốc gia, cũng không nên là năm tầng không gian xếp chồng. Hình thái vật chất là một hệ thống địa lý rộng lớn gồm các khối lục địa, biển sâu, đại dương, quần đảo, sơn mạch, vùng cực, địa vực ngầm và một số khu vực có cấu trúc không gian khác thường.
 
@@ -31,7 +31,7 @@ Năm địa vực Phàm vực, Linh vực, Hoang vực, Ma vực và Thiên khuy
 | B. Nhiều lục địa và đại dương | Các khối lục địa lớn cách nhau bởi hải vực, xen quần đảo và vùng đặc biệt | Quy mô rộng, đa dạng sinh thái, văn minh và tuyến giao thương | Cần quản lý tốt khoảng cách, hậu cần và lịch sử tiếp xúc |
 | C. Nhiều mảnh địa vực rời rạc | Địa hình bị phân mảnh bởi khe nứt, không gian treo, vùng không ổn định | Rất giàu chất kỳ ảo, có thể tạo các vùng độc đáo | Dễ làm địa lý thiếu trực quan; nếu cổng giới quá phổ biến thì khoảng cách mất ý nghĩa |
 
-**Lựa chọn đề xuất:** lấy B làm khung vật chất chính, tiếp thu có chọn lọc một số yếu tố của C ở các khu vực đặc biệt. Không biến toàn bộ thế giới thành những mảnh không gian rời rạc.
+**Lựa chọn đã duyệt:** lấy B làm khung vật chất chính, tiếp thu có chọn lọc một số yếu tố của C ở các khu vực đặc biệt. Không biến toàn bộ thế giới thành những mảnh không gian rời rạc.
 
 ## 3. Khung cấu trúc vật chất
 
@@ -180,7 +180,7 @@ Mô hình thế giới rộng không có nghĩa nữ chính phải đi qua tất
 - Nông trang có thể phát triển từ nhu cầu địa phương, nhưng các thay đổi của nó có thể dần tạo quan hệ thương mại và giao lưu xa hơn.
 - Nữ chính không cần trở thành người giải quyết xung đột giữa các lục địa; những biến động lớn có thể tồn tại song song với đời sống của nàng.
 
-## 10. Những điểm tuyệt đối chưa chốt
+## 10. Những điểm vẫn OPEN sau khi duyệt cấu trúc
 
 - Số lượng, tên gọi, kích thước và hình dạng lục địa.
 - Số lượng, tên gọi, vị trí và phạm vi các đại dương/hải vực.
@@ -207,6 +207,6 @@ Một cấu trúc chỉ nên được chuyển sang bước bản đồ khi đá
 
 ## 12. Kết luận tạm thời
 
-**Phương án khuyến nghị:** mô hình B làm khung chính — nhiều lục địa, đại dương, quần đảo và các vùng đất lớn nhỏ — kết hợp một số yếu tố của mô hình C tại các khu vực không gian dị thường. Đây là lựa chọn PROVISIONAL có sức chứa tốt nhất cho thế giới tiên hiệp–fantasy trường thiên, đồng thời giữ được logic địa lý và giá trị của hành trình.
+**Kết luận CANON:** mô hình B làm khung chính — nhiều lục địa, đại dương, quần đảo và các vùng đất lớn nhỏ — kết hợp một số yếu tố của mô hình C tại các khu vực không gian dị thường. Phần được duyệt là nguyên tắc cấu trúc; chưa xác định số lượng, tên gọi, hình dạng, phương hướng hoặc vị trí cụ thể.
 
-Bước tiếp theo sau khi tác giả duyệt cấu trúc: xây dựng **bản đồ khung toàn thế giới** ở mức tương quan giữa các khối lục địa, đại dương, quần đảo, vùng dị thường và năm địa vực. Chỉ sau đó mới phân bổ nền văn minh, chủng tộc, thế lực và các tuyến giao thông cụ thể.
+Bước tiếp theo: xây dựng **bản đồ khung toàn thế giới** ở mức tương quan giữa các khối lục địa, đại dương, quần đảo, vùng dị thường và năm địa vực. Chỉ sau đó mới phân bổ nền văn minh, chủng tộc, thế lực và các tuyến giao thông cụ thể.
