@@ -374,3 +374,12 @@
 - Xây dựng khung quan hệ ở cấp cá nhân, cộng đồng, tổ chức và chính thể; hợp tác, phụ thuộc, cạnh tranh, xung đột, ngoại giao, cam kết và giao lưu văn hóa.
 - Phân định Module 33 với Module 13, 15, 17, 28, 29, 30, 31 và 32; không lặp lại hệ thống luật pháp, lịch sử di cư, đặc điểm sinh học hoặc hạ tầng giao thông.
 - Cập nhật README và Master Story Bible; Module 33 giữ PROVISIONAL, chưa xác lập tên riêng, liên minh, hiệp ước hoặc cơ quan ngoại giao cụ thể.
+
+## v3.9 — 01/01/2027
+- Rà soát Module 33 theo phản biện độc lập và hoàn thiện Draft 0.2, giữ nguyên cấu trúc hồ sơ nguồn đại cương và trạng thái PROVISIONAL.
+- Làm rõ ranh giới Module 33 với Module 15: Module 15 giữ mạng lưới di cư, dạng xung đột xuyên vùng và cấu trúc/mẫu hồ sơ hiệp ước; Module 33 tập trung vào động lực quan hệ, tính chính danh của đại diện, thương lượng và độ bền cam kết.
+- Làm rõ ranh giới với Module 28: hoạt động hòa giải/trung gian trong Module 33 chỉ xét ở góc độ ngoại giao ngoài tố tụng; thẩm quyền xét xử, trọng tài pháp lý, điều tra/xử lý vi phạm và cưỡng chế thuộc Module 28.
+- Bổ sung dẫn chiếu Module 23 về điều kiện và giới hạn quy luật/năng lượng nếu lời thề, khế ước hoặc hiệp ước có hiệu lực siêu nhiên; không mặc định hiệu lực như vậy.
+- Chuẩn hóa thuật ngữ chủng tộc, chính thể, quốc gia, chính quyền; làm rõ tổ chức/thế lực; bổ sung tính chính danh và phạm vi ủy quyền của đại diện.
+- Thu gọn §7 theo hướng tập trung hệ quả quan hệ thay vì lặp các kênh di cư; làm rõ phạm vi Module 17; bổ sung kênh trung gian phi chính thức và lưu ý về khác biệt tuổi thọ/ký ức đối với cam kết.
+- Cập nhật README và Master Story Bible. Module 33 vẫn PROVISIONAL; không có nội dung mới nào được nâng thành CANON.
