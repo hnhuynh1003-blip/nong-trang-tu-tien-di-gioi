@@ -256,34 +256,24 @@ Các hình thức hôn nhân, kết đôi, nhận nuôi và thừa kế có th�
 
 Không mặc định mọi cuộc hôn nhân đều do gia tộc sắp đặt, cũng không mặc định mọi cộng đồng có cùng chuẩn mực về hôn nhân. Các tuyến tình cảm của nhân vật cần xuất phát từ cá tính, lựa chọn và bối cảnh cụ thể.
 
-## 7. Giáo dục, đào tạo và tiếp cận tri thức
+## 7. Cơ hội học tập và tiếp cận tri thức
 
-> Phần này trong Module 29 chỉ giữ góc nhìn xã hội: ai có cơ hội học tập, chênh lệch tiếp cận và tác động đến địa vị/dịch chuyển xã hội. Khung giáo dục, thiết chế tri thức, lưu trữ, truyền tin và kiểm chứng được phát triển tại **Module 31 — Education, Knowledge & Information**; không lặp lại chi tiết ở đây.
+Module 29 chỉ xem xét giáo dục từ góc độ xã hội: nhóm cư dân nào có cơ hội học tập, sự chênh lệch đó ảnh hưởng thế nào đến địa vị và khả năng dịch chuyển xã hội. Các con đường đào tạo, loại hình thiết chế, lưu trữ và truyền bá tri thức được triển khai tại Module 31.
 
-### 7.1. Các con đường học tập
+### 7.1. Khác biệt cơ hội
 
-- Gia đình truyền dạy kiến thức sinh hoạt và nghề nghiệp.
-- Thầy đồ, lớp học cộng đồng và trường địa phương.
-- Học viện, học cung và cơ sở đào tạo chuyên môn.
-- Tông môn, sư đồ và truyền thừa gia tộc.
-- Phường hội, xưởng nghề và chương trình học việc.
-- Thư viện, học giả lưu động, thương đoàn và mạng lưới trao đổi tri thức.
+Cơ hội học tập có thể chịu ảnh hưởng bởi:
+- Thu nhập, tài sản, nơi cư trú và khả năng đi lại.
+- Xuất thân, quan hệ gia đình, tư cách thành viên tổ chức và địa vị pháp lý.
+- Ngôn ngữ, tuổi thọ, tập quán và điều kiện sinh học của từng chủng tộc.
+- Nhu cầu nghề nghiệp, truyền thừa gia tộc/tông môn và nguồn lực cộng đồng.
 
-### 7.2. Chênh lệch cơ hội
+### 7.2. Tác động xã hội
 
-Cần xác định ai có thể tiếp cận:
-- Biết chữ và số học.
-- Kiến thức nông nghiệp, thủy lợi và y tế.
-- Kỹ thuật chế tác và thương mại.
-- Tu luyện cơ bản, công pháp và tài nguyên.
-- Ma pháp, trận pháp và tri thức chuyên sâu.
-- Thông tin về địa lý, lịch sử và các vùng nguy hiểm.
+Khả năng tiếp cận chữ viết, kiến thức nghề, tri thức chuyên môn hoặc tu luyện có thể tạo lợi thế, nhưng không tự động quyết định địa vị hay thành công. Kinh nghiệm thực hành, tài sản, quan hệ, cơ hội và lựa chọn cá nhân vẫn có vai trò.
 
-Không phải mọi kiến thức đều bị tông môn độc quyền. Một số kỹ thuật có thể phổ biến trong dân gian; một số bí pháp chỉ truyền trong tổ chức; một số tri thức thất truyền hoặc bị hạn chế vì nguy hiểm.
+Không mặc định mọi tri thức đều bị độc quyền hoặc mọi cộng đồng đều có cùng mức độ phổ cập giáo dục. Chi tiết về hệ thống đào tạo và thông tin được tham chiếu Module 31.
 
-### 7.3. Chứng nhận và uy tín nghề
-
-Chứng nhận có thể do chính quyền, phường hội, học viện, tông môn hoặc tổ chức nghề nghiệp cấp. Không có một cơ quan duy nhất kiểm soát mọi nghề trên toàn thế giới.
 
 ## 8. Đô thị, nông thôn và các kiểu cộng đồng
 
