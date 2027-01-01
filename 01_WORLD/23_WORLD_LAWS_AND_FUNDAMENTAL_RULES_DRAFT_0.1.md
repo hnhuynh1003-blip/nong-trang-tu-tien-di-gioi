@@ -1,7 +1,7 @@
 # MODULE 23 — WORLD LAWS & FUNDAMENTAL RULES
 ## Quy luật nền tảng và cơ chế vận hành thế giới
-**Phiên bản:** Draft 0.1  
-**Trạng thái:** PROVISIONAL — bản nghiên cứu khởi tạo, chưa được tác giả duyệt thành CANON  
+**Phiên bản:** 0.2  
+**Trạng thái:** CANON ở cấp khung quy luật nền tảng; các cơ chế chi tiết được ghi OPEN/PROVISIONAL  
 **Ngày:** 01/01/2027
 
 ---
@@ -46,7 +46,7 @@ Trong bản nháp này, “quy luật” được dùng theo nghĩa mô tả tí
 
 ## 2. Bộ quy luật nền tảng đề xuất
 
-Các quy luật dưới đây là **khung giả thuyết PROVISIONAL**, không phải chân lý đã được tác giả xác nhận.
+Tác giả đã duyệt 12 nhóm quy luật dưới đây làm **khung CANON ở cấp nguyên tắc**. Các cơ chế vi mô, thông số, ngoại lệ và cách giải thích bản thể vẫn có thể ở trạng thái OPEN/PROVISIONAL cho đến khi được xác định trong module chuyên biệt.
 
 ### LAW-01 — Quy luật điều kiện và tương tác
 
@@ -281,4 +281,4 @@ Module 23 đề xuất một bộ quy luật nền theo hướng: **mọi tác �
 - Module tiếp theo: 24 — Heavenly Dao & World Consciousness; 25 — Fate, Causality & Time; 26 — World Energy Circulation.
 
 ---
-**Ghi chú:** Không có nội dung nào trong bản nháp này được tự động nâng thành CANON.
+**Ghi chú trạng thái:** Tác giả đã duyệt bộ khung 12 quy luật và mô hình kiểm tra tác động làm CANON ở cấp nguyên tắc. Các câu hỏi OPEN và ví dụ chưa được xác nhận không tự động trở thành sự thật chi tiết trong thế giới.
