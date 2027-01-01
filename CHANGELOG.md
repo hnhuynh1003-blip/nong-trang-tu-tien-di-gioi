@@ -322,3 +322,10 @@
 - Làm rõ đây không phải chuyển giao tự động và không bảo đảm thành công/chiến thắng; cá nhân và tập thể vẫn có vận thế, ý chí, lựa chọn và con đường phát triển riêng.
 - Không mặc định nhân vật chính là trung tâm toàn bộ khí vận thế giới; giữ mô hình đơn giản, không bổ sung công thức hoặc cơ chế phức tạp khi truyện chưa cần.
 - Đồng bộ nguyên tắc vào Master Story Bible và phụ lục nghiên cứu Module 25; cơ chế chi tiết vẫn OPEN.
+
+
+## v2.13 — 01/01/2027
+- Tác giả xác nhận công đức được đánh giá theo kết quả thực tế của hành động; ý định, danh tiếng hoặc tuyên truyền không tự động tạo công đức.
+- Xác nhận khả năng tiếp nhận/vận dụng công đức khác nhau tùy bản chất và con đường của từng thực thể; một số thần linh hoặc tiên nhân có thể trực tiếp sử dụng theo phương thức riêng, đối tượng khác có thể chỉ chịu ảnh hưởng gián tiếp hoặc không thể chủ động vận dụng.
+- Xác nhận công đức có thể tích lũy lâu dài nhưng một số hình thức sử dụng đặc biệt có thể tiêu hao một phần; không mặc định mọi cách sử dụng đều tiêu hao.
+- Đồng bộ vào Master Story Bible, Module 25 và Module 30. Điều kiện, loại sức mạnh, tỷ lệ tiêu hao và giới hạn cụ thể vẫn OPEN.
