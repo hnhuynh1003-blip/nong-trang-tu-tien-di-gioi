@@ -272,3 +272,14 @@ Không tự trả lời các câu hỏi OPEN bằng cách thêm thân thể, b�
 - Không có nhân vật nào, kể cả nữ chính, mặc định là trung tâm của toàn bộ khí vận thế giới. Nữ chính có thể góp phần vào vận thế của những cộng đồng mình từng giúp, trong khi các cộng đồng ấy vẫn phát triển theo lựa chọn và con đường riêng.
 - Giữ cách hiểu đơn giản, trực quan; không cần công thức, đơn vị đo hoặc hệ thống trao đổi khí vận phức tạp nếu cốt truyện chưa cần.
 
+
+
+## PHỤ LỤC NGHIÊN CỨU C — CÔNG ĐỨC, KHẢ NĂNG VẬN DỤNG VÀ TIÊU HAO
+
+**Trạng thái: CANON ở cấp nguyên tắc theo xác nhận của tác giả; cơ chế cụ thể OPEN.**
+
+- Công đức được xem xét dựa trên kết quả thực tế của hành động. Ý định tốt, danh tiếng hoặc lời tuyên truyền không đủ để tự động xác lập công đức; hành động có ý tốt nhưng gây hậu quả xấu không mặc định tạo công đức.
+- Khả năng tiếp nhận và vận dụng công đức không nhất thiết giống nhau ở mọi chủng loại thực thể. Một số thần linh hoặc tiên nhân có thể trực tiếp sử dụng công đức theo phương thức riêng; đối tượng khác có thể chỉ chịu ảnh hưởng gián tiếp hoặc không có khả năng chủ động vận dụng.
+- Công đức có thể được tích lũy lâu dài, nhưng khi sử dụng vào một số việc đặc biệt có thể tiêu hao một phần. Không mặc định mọi cách sử dụng đều tiêu hao công đức.
+- Chưa chốt công đức có thể được chuyển hóa thành loại sức mạnh nào, điều kiện tiếp nhận/vận dụng, tỷ lệ tiêu hao, giới hạn và khác biệt cụ thể giữa thần linh, tiên nhân hay các chủ thể khác.
+- Công đức không đồng nhất với tín ngưỡng hoặc khí vận. Việc một thực thể được thờ phụng không chứng minh họ có công đức cao; người có công đức cũng không nhất thiết được thờ phụng. Quan hệ giữa ba yếu tố cần được nghiên cứu riêng, không mặc định quy đổi trực tiếp.
