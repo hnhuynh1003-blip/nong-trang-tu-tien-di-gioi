@@ -262,3 +262,31 @@ Khi viết một địa điểm hoặc sinh vật chịu ảnh hưởng năng l�
 - Ma Thần tự đọa có thể phục hồi bản nguyên hoặc trở về thần linh hay không?
 
 **Kết luận trạng thái:** Module 26 là khung nghiên cứu PROVISIONAL. Không có mô hình năng lượng, cơ chế ma khí, phân loại sinh vật hoặc phương pháp thanh lọc nào được chuyển thành CANON chỉ bằng việc tạo tài liệu này.
+
+
+---
+
+## PHỤ LỤC HIỆU CHỈNH A — LINH MẠCH, THẦN LINH CỔ ĐẠI VÀ SỰ THAY ĐỔI MÔI TRƯỜNG NĂNG LƯỢNG
+
+**Trạng thái:** Nguyên tắc lịch sử dưới đây được ghi nhận theo xác nhận của tác giả; các cơ chế vi mô vẫn PROVISIONAL/OPEN.
+
+### A.1. Thời đại thần linh
+- Trong thời đại thần linh cổ đại, linh mạch còn dư thừa năng lượng ở mức vượt xa điều kiện của thời đại hiện tại.
+- Thần linh cổ đại sử dụng năng lượng linh mạch để duy trì thần thể và thi triển thần thông. Khả năng này gắn với cấu trúc tồn tại của thần linh cổ đại, không thể mặc định mọi tu sĩ/tiên nhân đều vận hành giống vậy.
+- Môi trường năng lượng dồi dào góp phần tạo điều kiện cho quy mô phát triển mạnh mẽ của văn minh thần linh. Tuy nhiên, không nên giải thích toàn bộ ưu thế cổ đại chỉ bằng lượng năng lượng; tri thức, cấu trúc thần thể, sinh thái và cơ sở hạ tầng cũng cần được khảo sát.
+
+### A.2. Sau Chư Thần Chiến
+- Phần lớn thần linh cổ đại ngã xuống trong Chư Thần Chiến.
+- Năng lượng còn lại từ thần linh ngã xuống có thể hoàn trả về linh mạch. Việc hoàn trả không đồng nghĩa linh mạch lập tức phục hồi trạng thái dư thừa nguyên thủy.
+- Cần nghiên cứu riêng tỷ lệ hoàn trả, thất thoát, biến đổi, phân tán, tích tụ và khả năng tái sử dụng; chưa tự đặt con số hoặc cơ chế cụ thể.
+- Sự kiện thần linh ngã xuống và sự biến đổi của linh mạch là hai quá trình có liên hệ nhưng không được giản lược thành “toàn bộ năng lượng thần linh trở lại nguyên vẹn”.
+
+### A.3. Thời đại tiên nhân và hiện tại
+- Tiên nhân phát triển trên nền môi trường năng lượng đã khác thời đại thần linh. Tiên giới/Thiên Đình dần hình thành; xung đột kéo dài giữa Tiên giới và Ma giới góp phần làm biến đổi cấu trúc liên kết Lục giới và nguồn lực.
+- Thời đại nguyên tác vẫn có linh khí và điều kiện tu luyện đáng kể, nhưng không đạt mức dư thừa và quy mô phát triển của thời đại thần linh cổ đại.
+- Văn minh tu luyện hiện tại có thể phát triển kỹ thuật thích nghi, khai thác di sản, trận pháp, đan dược và phương thức quản lý tài nguyên mới. Không mặc định mọi lĩnh vực hiện tại đều kém hơn cổ đại.
+
+### A.4. Hệ quả đối với Module 30 và di sản
+- Sức mạnh tín ngưỡng phải được phân biệt với linh khí/linh lực thông thường. Quan hệ giữa tín ngưỡng và linh mạch cần được nghiên cứu, không mặc định tín ngưỡng chỉ là một dạng linh khí.
+- Di tích thần linh có thể lưu giữ vật chất, pháp trận, tri thức, dấu vết năng lượng hoặc vật phẩm tín ngưỡng; tình trạng và khả năng khai thác khác nhau theo từng địa điểm.
+- Việc tiếp cận di sản cổ đại không bảo đảm người hiện tại có thể sử dụng được năng lượng hoặc công pháp cổ đại; cần xét tương thích, điều kiện và chi phí.
