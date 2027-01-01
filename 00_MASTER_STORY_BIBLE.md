@@ -723,3 +723,13 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Liên hệ giả thuyết thực thể ngoài thế giới xâm nhập qua tổn thương linh mạch/kết cấu không gian; chưa chốt bản chất thực thể, số lượng thế giới hoặc cấu trúc vũ trụ.
 - Giữ hệ thống nông nghiệp độc lập; không đồng nhất kho chứa của hệ thống với động thiên hoặc cổng liên giới.
 - Tài liệu: 01_WORLD/27_SPATIAL_STRUCTURE_AND_INTERWORLD_TRAVEL_DRAFT_0.1.md.
+
+
+## Module 28 — Hệ thống quản trị, quyền lực và pháp luật toàn thế giới (PROVISIONAL)
+- Xây dựng khung quản trị nhiều tầng: cộng đồng cơ sở, đô thị/đơn vị lãnh thổ, chính thể, thiết chế xuyên lãnh thổ và cơ chế phối hợp liên vùng.
+- Phân biệt sáu loại quyền lực: lãnh thổ, tài chính, cưỡng chế, tư pháp, tri thức/chuyên môn và chính danh; không đồng nhất ảnh hưởng với chủ quyền hoặc quyền tài phán.
+- Phân tích quan hệ nhà nước–tông môn–gia tộc–thương hội–đền thờ; bổ sung lớp luật thành văn, tập quán, quy tắc tổ chức, chuẩn mực nghề nghiệp và quy tắc khẩn cấp.
+- Xây dựng khung thẩm quyền xét xử, địa vị pháp lý, quản trị đa chủng tộc, vùng tự trị/tranh chấp/ngoài quyền kiểm soát và quản trị tài nguyên–môi trường–nông nghiệp.
+- Kế thừa Module 27 để phân biệt quyền sở hữu, vận hành, kiểm tra, thu phí và xét xử tại cửa ngõ/bí cảnh; liên hệ các vấn đề đất, nước, giấy phép và cư trú với hành trình phát triển nông trang.
+- Toàn bộ mô hình, loại hình thiết chế và tình huống Module 28 vẫn PROVISIONAL/OPEN; chưa xác lập tên chính thể, luật cụ thể, chế độ sở hữu hoặc quyền hạn pháp lý của bất kỳ tổ chức nào.
+- Tài liệu: 01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md.
