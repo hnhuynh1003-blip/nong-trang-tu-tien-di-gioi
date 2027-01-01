@@ -2,8 +2,8 @@
 ## Hệ thống quản trị, quyền lực và pháp luật toàn thế giới
 
 **Mã:** MOD-028  
-**Phiên bản:** 0.1  
-**Trạng thái:** PROVISIONAL — khung nghiên cứu, chưa được tác giả duyệt thành CANON  
+**Phiên bản:** 0.2  
+**Trạng thái:** CANON — tác giả đã duyệt khung nguyên tắc và cấu trúc phân tích; chi tiết từng chính thể, luật lệ và cơ quan vẫn PROVISIONAL/OPEN  
 **Phạm vi:** Toàn thế giới; đa chủng tộc, đa địa vực, đa mô hình chính trị  
 **Phụ thuộc:** World Bible 0.1; Module 13, 14, 15, 22, 23, 27
 
@@ -365,3 +365,10 @@ Trước khi viết một sự kiện liên quan đến quyền lực hoặc ph�
 ## 17. Kết luận trạng thái
 
 Module 28 là khung nghiên cứu PROVISIONAL. Các tầng quản trị, loại quyền lực, lớp pháp luật và tình huống nêu trên là công cụ phân tích, không khẳng định mọi thiết chế đều tồn tại ở mọi khu vực. Chưa xác lập tên chính thể, luật cụ thể, cơ quan xét xử, quyền hạn tông môn, chế độ sở hữu hoặc địa vị pháp lý của bất kỳ cộng đồng nào. Mọi chi tiết phải được đối chiếu với lịch sử, địa lý, kinh tế, văn hóa và năng lực thực thi trước khi đưa vào cốt truyện.
+
+
+## 18. Phạm vi phê duyệt
+
+**CANON ở cấp khung nguyên tắc:** tác giả đã duyệt Module 28. Các tầng quản trị, cách phân biệt loại quyền lực, nguyên tắc pháp luật đa lớp, quản trị đa chủng tộc, vùng tự trị/tranh chấp, quản trị tài nguyên và phân biệt quyền hạn tại cửa ngõ được sử dụng làm khung thiết kế chính thức.
+
+**Vẫn PROVISIONAL/OPEN:** mọi tên chính thể/tổ chức, mô hình cụ thể ở từng khu vực, điều khoản luật, cơ quan xét xử, chế độ sở hữu, địa vị pháp lý, hình phạt, quyền tài phán của tông môn và các thiết chế chưa được tác giả quyết định. Việc duyệt khung không đồng nghĩa xác nhận mọi ví dụ đều tồn tại trong thế giới.
