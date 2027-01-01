@@ -136,3 +136,5 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 - [Module 33 — Interracial Relations & Diplomacy](01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.2; hồ sơ nguồn đại cương về quan hệ liên chủng tộc, tính chính danh của đại diện, hợp tác, cạnh tranh, xung đột, ngoại giao và cam kết; đã làm rõ ranh giới với Module 15, 23 và 28, chưa xác lập liên minh/hiệp ước/cơ quan cụ thể.
 
 - [Module 34 — Cơ chế tiến giai tu luyện](01_WORLD/34_CULTIVATION_ADVANCEMENT_MECHANICS_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.2; hồ sơ nguồn đại cương đã được tác giả duyệt ở cấp khung, bao quát tiến triển tu luyện, điều kiện đột phá, bình cảnh/điểm nghẽn, thất bại, rủi ro và khác biệt giữa các con đường; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN.
+
+- [Module 35 — Combat & Ability Mechanics](01_WORLD/35_COMBAT_AND_ABILITY_MECHANICS_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.1; hồ sơ nguồn đại cương về mục tiêu chiến đấu, vận dụng năng lực, công–thủ, khắc chế, môi trường, nguồn lực, phối hợp và hậu quả; không xây dựng danh mục chiêu thức hoặc bảng sức mạnh phổ quát.
