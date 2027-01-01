@@ -118,3 +118,5 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 - [Module 25 — Vận mệnh, nhân quả và thời gian](01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md) — **PROVISIONAL**, phân biệt vận mệnh/nhân quả/thời gian, tiên đoán, thao túng nhân quả, giới hạn năng lực Thần Vận Mệnh và khung kiểm tra hai lần quay ngược thời gian.
 
 - [Module 26 — Tuần hoàn năng lượng thế giới, linh mạch và ma khí](01_WORLD/26_WORLD_ENERGY_CIRCULATION_DRAFT_0.1.md) — **PROVISIONAL**, khung nguồn và chu trình năng lượng, linh mạch, năng lượng ngoại lai, các giả thuyết hình thành ma khí, tác động sinh thái và khả năng thích nghi của sinh vật.
+
+- [Module 27 — Cấu trúc không gian, bí cảnh và di chuyển liên thế giới](01_WORLD/27_SPATIAL_STRUCTURE_AND_INTERWORLD_TRAVEL_DRAFT_0.1.md) — **PROVISIONAL**, phân loại cấu trúc không gian, bí cảnh/động thiên, điểm neo, hành lang liên vực/liên giới, phương thức dịch chuyển, hậu cần và quản trị cửa ngõ.
