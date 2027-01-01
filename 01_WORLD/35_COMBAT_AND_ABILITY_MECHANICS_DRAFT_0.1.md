@@ -3,7 +3,7 @@
 
 **Mã:** MOD-035  
 **Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
-**Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chưa được tác giả duyệt  
+**Trạng thái:** PROVISIONAL — tác giả đã duyệt khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN  
 **Phạm vi:** Nguyên tắc chiến đấu, cách cá thể vận dụng năng lực trong xung đột và các yếu tố quyết định kết quả thực chiến  
 **Phụ thuộc:** World Bible 0.1; Module 20, 23, 24, 26, 27, 34  
 **Tài liệu liên quan:** Module 28 — Quản trị và pháp luật; Module 32 — Giao thông và truyền tin; Module 33 — Quan hệ liên chủng tộc và ngoại giao; Module 36 — Pháp bảo, vũ khí và trang bị; Module 37 — Thần thông và cấm thuật (dự kiến); Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
@@ -307,4 +307,4 @@ Module 35 có thể hỗ trợ:
 - Ranh giới với Module 34, 36, 37, 38 và 48 được giữ ở cấp phạm vi.
 - Các mô hình và ví dụ trong tài liệu vẫn PROVISIONAL/OPEN; không phát sinh CANON mới.
 
-**Trạng thái cuối:** PROVISIONAL — chờ tác giả phản biện và duyệt.
+**Trạng thái cuối:** PROVISIONAL — tác giả đã duyệt khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN.
