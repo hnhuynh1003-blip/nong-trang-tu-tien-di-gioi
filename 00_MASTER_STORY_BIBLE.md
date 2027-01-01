@@ -693,15 +693,16 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Đã tạo bản nghiên cứu so sánh ba mô hình: Thiên Đạo là tổng thể quy luật; Thiên Đạo là cơ chế điều tiết; Thiên Đạo có ý thức. Mô hình kết hợp được giữ là hướng khảo sát, chưa được chọn.
 - Đặt các giới hạn cần kiểm tra về nhận thức, can thiệp, tốc độ, quy mô, nguồn lực và tính toàn vẹn.
 - Phân biệt quy luật thế giới, cơ chế vận hành, ý thức thế giới, Thiên Đạo, bản nguyên, linh mạch và cách cư dân diễn giải “thiên ý”.
-- Liên hệ giả thuyết nữ chính và Thần Vận Mệnh được nuôi dưỡng qua các nhánh linh mạch riêng vẫn PROVISIONAL; không chốt nguồn gốc, cấu trúc hay quyền năng của họ.
+- Không dùng giả thuyết cũ rằng nữ chính và Thần Vận Mệnh cùng được nuôi dưỡng qua các nhánh linh mạch riêng: nữ chính có nguồn gốc nhân loại, còn nguồn gốc chi tiết của Thần Vận Mệnh được xét riêng.
 - Tài liệu: `01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md`.
 
 ## Module 24 — Thiên Đạo, thần linh và sự hình thành ma khí (PROVISIONAL)
 - Mở rộng Module 24 theo hướng thần linh được Thiên Đạo diễn sinh qua ý chí và năng lượng, hình thành thần thể, không có linh hồn theo cấu trúc sinh mệnh thông thường và mang sứ mệnh riêng.
 - Linh mạch được giả thuyết là cấu trúc hội tụ/dẫn truyền/nuôi dưỡng năng lượng trong quá trình hình thành thần linh.
-- Nữ chính là sinh mệnh nhân loại xuất hiện ngoài dự kiến tại linh mạch trong thời Sơ Khai, có thân thể nhân loại và linh hồn, không có sứ mệnh ban đầu; nàng tiếp tục ngủ say.
-- Khi Thiên Đạo cần một thực thể tái lập trật tự, ý chí được truyền qua linh mạch và vô tình đánh thức nữ chính. Nàng có ý thức riêng nhưng nhận thức ban đầu non trẻ, gần như trẻ thơ, nên làm theo chỉ dẫn đầu tiên mà nàng tiếp nhận; không phải bị điều khiển tuyệt đối.
-- Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng/ý chí Thiên Đạo; lần quay ngược thời gian đầu tiên có thể gây tổn thương và phân tách một phần linh hồn.
+- Nữ chính sinh ra với thân thể nhân loại; người sinh ra nàng không nuôi dưỡng mà vứt nàng xuống vực. Nàng vô tình rơi vào linh mạch, được linh mạch nuôi dưỡng từ bên trong và duy trì trong trạng thái đình trệ đặc biệt suốt thời gian rất dài. Linh mạch không tạo ra thân thể hay linh hồn của nàng.
+- Khi thời không nổi loạn, linh mạch hao tổn; ý chí Thiên Đạo truyền lời kêu gọi khiến nữ chính thức tỉnh và bước ra khi vẫn là một đứa trẻ. Nàng chỉ bắt đầu trưởng thành dần sau khi rời khỏi nơi được linh mạch bảo tồn.
+- Nữ chính có ý thức riêng nhưng nhận thức ban đầu non trẻ, gần như trẻ thơ; nàng có xu hướng làm theo chỉ dẫn đầu tiên tiếp nhận do thiếu trải nghiệm, không phải bị điều khiển tuyệt đối.
+- Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng/ý chí được truyền qua linh mạch; lần quay ngược thời gian đầu tiên gây tổn thương nghiêm trọng và có liên hệ với việc phân tách một phần linh hồn.
 - Cuộc chiến chư thần phát sinh từ khác biệt sứ mệnh, nhận thức, lợi ích và tham vọng. Một số thần linh tự đọa thành Ma Thần; không phải mọi Ma Thần đều do ngoại lực điều khiển.
 - Bổ sung giả thuyết thực thể ngoài thế giới xâm nhập qua những vết tích chiến tranh thần linh; ma khí có thể hình thành từ tương tác giữa năng lượng ngoại lai và năng lượng bản địa.
 - Phân biệt Ma Thần tự đọa, Ma tộc thích nghi với ma khí và sinh vật bị tha hóa. Ma khí có thể làm tăng hung tính ở một số điều kiện nhưng không quyết định đạo đức của mọi cá thể.
@@ -778,8 +779,8 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 
 ### 12.2. Ba kiếp — cùng một thân thể
 - Ba kiếp là ba dòng thời gian/giai đoạn tồn tại của cùng một thân thể, không phải ba thân thể độc lập.
-- Thân thể nữ chính đã được diễn sinh từ hàng chục triệu năm trước.
-- Kiếp 1: nữ chính có thần thể/thần thông, tiếp nhận/vận dụng tín ngưỡng, từng giúp nhiều cộng đồng; cuối kiếp quay ngược thời gian với cái giá là tiêu hao sức mạnh khổng lồ và tổn thất bản thể/tồn tại.
+- Thân thể nữ chính có nguồn gốc nhân loại: nàng được sinh ra, bị bỏ rơi và vô tình rơi vào linh mạch; linh mạch nuôi dưỡng/bảo tồn nàng trong thời gian rất dài. Không đồng nhất thời gian tồn tại của thân thể với tuổi sinh trưởng, tuổi nhận thức hoặc thời gian trải nghiệm.
+- Kiếp 1: sau khi được ý chí Thiên Đạo kêu gọi, nữ chính thức tỉnh khi vẫn là đứa trẻ và trưởng thành dần sau khi rời linh mạch. Nàng có thân thể nhân loại, không phải thần thể; nàng vẫn có thể tiếp nhận/vận dụng thần thông và sức mạnh tín ngưỡng theo năng lực riêng. Trong thời Chư Thần Chiến, nàng cùng Thần Vận Mệnh tái lập thế giới và diễn sinh Tiên giới, Ma giới. Về sau Thần Vận Mệnh thao túng Tiên giới và Ma giới giao chiến, khiến thế giới suy thoái. Cuối kiếp, nữ chính sử dụng thần thông quay ngược thời gian, tiêu hao sức mạnh khổng lồ và chịu tổn thất nghiêm trọng.
 - Kiếp 2: cùng thân thể sau quay ngược; mất một phần hồn và bị thương; khi tỉnh lại, thế giới đã đến thời đại/nguyên tác; nàng tiếp tục phát triển đến hạn cuối.
 - Kiếp 3: sau lần quay ngược tiếp theo, nữ chính đã sống khoảng 30 năm tại Địa Cầu rồi xuyên vào và tái hội tụ với thân thể/linh hồn vốn có. Liên kết linh hồn–thân thể bị mất/yếu, thần lực không đủ để dùng năng lực vốn có.
 - Không gộp phần hồn mất ở kiếp 2 với tình trạng liên kết yếu ở kiếp 3. Không tự thêm thân thể thứ hai, bản sao hoặc cơ chế luân hồi độc lập.
@@ -787,8 +788,8 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 
 ### 12.3. Lịch sử, linh mạch và di sản
 - Thời đại thần linh cổ đại có linh mạch dư thừa, tạo điều kiện cho văn minh thần linh phát triển mạnh. Thần linh dùng năng lượng linh mạch duy trì thần thể và thi triển thần thông.
-- Phần lớn thần linh ngã xuống trong Chư Thần Chiến; năng lượng còn lại có thể hoàn trả linh mạch nhưng không mặc định phục hồi nguyên trạng.
-- Sau đó thế hệ tiên nhân phát triển, Tiên giới/Thiên Đình dần hình thành; xung đột Tiên giới–Ma giới lâu dài góp phần làm biến đổi liên kết Lục giới.
+- Phần lớn thần linh ngã xuống trong Chư Thần Chiến; năng lượng còn lại có thể hoàn trả linh mạch nhưng không mặc định phục hồi nguyên trạng. Nguồn linh lực vừa hoàn trả về linh mạch sau đó lại bị dẫn đi dưới sự thao túng của Thần Vận Mệnh và xung đột Tiên giới–Ma giới, góp phần làm thế giới suy thoái.
+- Tiên giới và Ma giới được diễn sinh trong quá trình nữ chính cùng Thần Vận Mệnh tái lập thế giới; về sau xung đột giữa hai giới bị Thần Vận Mệnh thao túng và kéo dài, góp phần làm biến đổi liên kết Lục giới.
 - Thời đại nguyên tác vẫn có nền tu luyện phát triển nhưng không còn độ dư thừa linh mạch như thời đại thần linh.
 - Sáu thời đại giữ nguyên tên đã duyệt; niên đại tuyệt đối, ranh giới và thời lượng từng thời đại cần nghiên cứu, không tự đặt số năm.
 
@@ -801,6 +802,8 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 ### 12.5. Khảo cổ và địa điểm khám phá
 - Lịch sử cần thể hiện qua di tích, bí cảnh/phó bản, địa vực, thư khố, bảo tàng, chiến trường cổ, công trình và vật chứng.
 - Phân biệt thời đại, sự kiện, di chỉ/địa tầng, dị thường thời gian và thiết chế lưu giữ hiện tại.
+- Một số khu vực xa xôi có thể bị kẹt lại trong không gian–thời gian cũ do biến động thời không và nhiều yếu tố kết hợp. Trạng thái phổ biến là thời gian bên trong vẫn tiếp diễn nhưng không đồng bộ với thế giới bên ngoài; đình trệ hoàn toàn là trường hợp đặc biệt. Nơi linh mạch từng bảo tồn nữ chính là trường hợp đình trệ đặc biệt đã được ghi nhận.
+- Những khu vực được bảo lưu có thể giữ lại sự hiện diện/sự kiện liên quan đến nữ chính từ thời đại cũ, dù nàng không xuất hiện ở đó trong kiếp 3. Cơ chế và phạm vi cụ thể vẫn OPEN.
 - Không mặc định mọi bí cảnh có dòng thời gian riêng hoặc mọi di tích đều liên quan nữ chính.
 - Việc khai thác di sản phải có điều kiện, rủi ro, quyền tiếp cận và giới hạn tương thích.
 
