@@ -908,3 +908,13 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 - Giữ ranh giới với Module 20, 21, 23–27, 30, 34–36, 38 và 43; tín ngưỡng có thể duy trì tồn tại hoặc cung cấp sức mạnh cho một số thực thể có khả năng tiếp nhận, nhưng Module 37 không tự đặt cơ chế chuyển hóa tín ngưỡng/công đức/khí vận/nhân quả thành năng lực.
 - Kế thừa các giới hạn đã xác lập đối với nữ chính, không mặc định nàng có thể sử dụng toàn bộ thần thông vốn có.
 - Tài liệu: `01_WORLD/37_DIVINE_ARTS_AND_FORBIDDEN_TECHNIQUES_DRAFT_0.1.md`. Không tạo danh mục năng lực hoặc cơ chế đặc thù, không phát sinh CANON mới.
+
+
+## Module 38 — So sánh năng lực liên chủng tộc (PROVISIONAL — khung hồ sơ nguồn đại cương đã được tác giả duyệt)
+
+- Module 38 Draft 0.1 thiết lập phương pháp so sánh tương quan năng lực giữa các chủng tộc theo từng tiêu chí, không tạo thứ hạng tổng thể hoặc quy đổi cảnh giới phổ quát.
+- Các chiều tham chiếu gồm nền tảng sinh mệnh/thể chất, tiếp nhận và vận dụng năng lượng, trưởng thành, nhận thức/giác quan, năng lực thực tế, môi trường, khác biệt cá thể và truyền thống/công cụ.
+- Phân biệt đặc điểm sinh học với năng lực tích lũy, lợi thế có điều kiện với ưu thế tuyệt đối, và dữ kiện thiết lập với nhận thức/định kiến trong thế giới.
+- Kế thừa Module 20, 23, 26, 29, 33–37; không xây dựng lại sinh học, tu luyện, chiến đấu, vật phẩm, năng lực đặc thù hoặc quan hệ xã hội thuộc các module tương ứng.
+- Không xác lập đặc điểm cụ thể cho bất kỳ chủng tộc nào, không phát sinh CANON mới. Các mô hình, ví dụ và chi tiết vẫn PROVISIONAL/OPEN.
+- Tài liệu: `01_WORLD/38_INTERRACIAL_CAPABILITY_COMPARISON_DRAFT_0.1.md`.
