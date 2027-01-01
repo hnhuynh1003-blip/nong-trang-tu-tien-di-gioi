@@ -360,3 +360,11 @@
 - Tạo Module 31 `01_WORLD/31_EDUCATION_KNOWLEDGE_AND_INFORMATION_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về giáo dục, đào tạo, thiết chế tri thức, lưu trữ, truyền tin, kiểm chứng và khả năng tiếp cận thông tin.
 - Phân định phạm vi Module 31 với Module 29: Module 29 giữ khía cạnh xã hội của cơ hội học tập và tác động đến địa vị; Module 31 tập trung vào con đường giáo dục, tổ chức tri thức, lưu trữ và thông tin. Không tạo Module dân số riêng vì nội dung dân cư/nhân khẩu đã nằm trong Module 29.
 - Cập nhật README và Master Story Bible để đồng bộ danh mục Module 29–31; giữ các nội dung mới ở trạng thái PROVISIONAL, không phát sinh CANON mới.
+
+
+## v3.7 — 01/01/2027
+- Tác giả duyệt Module 31 ở cấp phạm vi và cấu trúc hồ sơ nguồn đại cương; giữ các mô hình và chi tiết nội dung ở trạng thái PROVISIONAL, chưa tự động chuyển thành CANON.
+- Tạo Module 32 `01_WORLD/32_TRANSPORTATION_AND_COMMUNICATION_DRAFT_0.1.md` về giao thông, vận tải và truyền tin.
+- Xây dựng khung giao thông bộ/thủy/không và phương thức đặc thù; hạ tầng, nút giao, tuyến vận tải, dịch vụ chuyên chở, hậu cần, truyền tin, an toàn và khả năng tiếp cận.
+- Phân định Module 32 với Module 27 (cấu trúc không gian/dịch chuyển liên thế giới), Module 31 (nội dung và độ tin cậy thông tin), Module 29 (di cư) và Module 17 (danh mục loài/phương tiện ứng dụng).
+- Cập nhật README và Master Story Bible; Module 32 giữ PROVISIONAL, chưa đặt tên tuyến, địa điểm, cơ quan, giá cước hoặc thông số vận tải cụ thể.
