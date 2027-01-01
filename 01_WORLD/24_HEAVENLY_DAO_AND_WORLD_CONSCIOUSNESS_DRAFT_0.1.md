@@ -158,17 +158,13 @@ Nếu một thực thể được sinh ra từ Thiên Đạo, cần xác định
 
 Không nên mặc định mọi thực thể được sinh ra từ Thiên Đạo đều có quyền lực ngang nhau, cùng chức năng hoặc cùng mức độ hiểu biết.
 
-### 6.2. Mô hình “nhánh nuôi dưỡng” — giả thuyết làm việc
+### 6.2. Phân biệt nguồn gốc nữ chính và Thần Vận Mệnh
 
-Trong ý tưởng ba kiếp đang phát triển, nữ chính và Thần Vận Mệnh đều có nguồn gốc liên hệ với Thiên Đạo và được nuôi dưỡng qua những nhánh linh mạch riêng. Năng lực nền tảng có phần tương đồng nhưng hướng phát triển khác nhau.
+Không áp dụng giả thuyết cũ rằng nữ chính và Thần Vận Mệnh đều được nuôi dưỡng qua các nhánh linh mạch riêng.
 
-Đây là một giả thuyết cốt truyện **PROVISIONAL**, chưa được xác nhận thành canon. Nếu tiếp tục sử dụng, cần trả lời:
-- “Nhánh linh mạch” là một phần cấu trúc vật chất, một đường dẫn năng lượng, một chức năng hay một quan hệ nuôi dưỡng?
-- Hai nhánh có độc lập tương đối không?
-- Nguồn lực truyền qua nhánh có giới hạn hay không?
-- Thực thể được nuôi dưỡng có thể tồn tại khi mất kết nối không?
-- Vì sao sự nuôi dưỡng không đồng nghĩa Thiên Đạo điều khiển hoàn toàn cá thể?
-- Mức tương đồng năng lực đến từ cùng nguồn gốc hay cùng cấu trúc nền?
+- Nữ chính có nguồn gốc nhân loại: được sinh ra bởi con người, bị bỏ rơi và vô tình rơi vào linh mạch. Linh mạch nuôi dưỡng/bảo tồn thân thể nàng, không diễn sinh thân thể hay linh hồn của nàng.
+- Thần Vận Mệnh có nguồn gốc liên hệ với Thiên Đạo và là thực thể có ý chí riêng; cấu trúc nuôi dưỡng và bản thể cụ thể của hắn cần được xét độc lập.
+- Không suy ra hai cá thể có cùng bản chất, cấu trúc thân thể hoặc cơ chế tiếp nhận năng lượng chỉ vì cả hai đều có liên hệ với Thiên Đạo.
 
 ### 6.3. Độc lập và trưởng thành
 
@@ -308,18 +304,18 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 - Mỗi thần linh có chức năng/sứ mệnh riêng gắn với một phương diện của thế giới. Sứ mệnh ban đầu không đồng nghĩa mọi lựa chọn về sau đều bị Thiên Đạo điều khiển.
 - Sau khi thức tỉnh, thần linh có thể phát triển nhận thức, ham muốn, tham vọng và ý chí cá nhân; họ có thể trung thành, bất đồng, tranh chấp hoặc đi ngược chức năng ban đầu.
 
-### 11.2. Nữ chính: sinh mệnh nhân loại xuất hiện ngoài dự kiến
-- Nữ chính vô tình hình thành hoặc xuất hiện tại một linh mạch trong thời Sơ Khai; nàng không phải thần linh được chủ động diễn sinh theo quy trình thông thường.
-- Nàng có thân thể nhân loại và linh hồn, khác với thần linh có thần thể và không có linh hồn theo cấu trúc thông thường.
-- Nàng không được trao sứ mệnh lúc hình thành và tiếp tục ngủ say trong thời gian dài.
-- Khi thế giới rơi vào hỗn loạn và Thiên Đạo cần một thực thể đứng ra tái lập trật tự, ý chí Thiên Đạo được truyền qua linh mạch để đánh thức hoặc diễn sinh một thần linh phù hợp.
-- Quá trình truyền ý chí qua linh mạch vô tình đánh thức nữ chính. Nàng trở thành cá thể tiếp nhận được lời kêu gọi tại thời điểm đó; Thiên Đạo sau đó giao sứ mệnh tái lập trật tự cho nàng thay vì tiếp tục gọi một thần linh khác.
-- Đây là sự lựa chọn phát sinh từ tình huống ngoài dự kiến, không phải bằng chứng nữ chính vốn được tạo ra với sứ mệnh cứu thế.
+### 11.2. Nữ chính: sinh mệnh nhân loại được linh mạch bảo tồn
+- Nữ chính được sinh ra với thân thể nhân loại; người sinh ra nàng không nuôi dưỡng mà vứt nàng xuống vực.
+- Nàng vô tình rơi vào một khu vực linh mạch. Linh mạch nuôi dưỡng nàng từ bên trong và duy trì thân thể nàng trong thời gian rất dài; linh mạch không tạo ra thân thể hay linh hồn của nàng.
+- Trong giai đoạn được linh mạch bảo tồn, thân thể nàng ở trạng thái đình trệ đặc biệt và không phát triển theo quy luật sinh trưởng thông thường.
+- Khi thời không nổi loạn, linh mạch hao tổn. Ý chí Thiên Đạo truyền lời kêu gọi qua linh mạch, khiến nàng thức tỉnh và bước ra khi vẫn là một đứa trẻ.
+- Nữ chính chỉ bắt đầu trưởng thành dần sau khi rời khỏi nơi được linh mạch bảo tồn. Thời gian tồn tại của thân thể không đồng nghĩa với tuổi sinh trưởng, tuổi nhận thức hoặc thời gian trải nghiệm.
+- Nàng không được sinh ra với sứ mệnh cứu thế; việc được Thiên Đạo kêu gọi là sự kiện xảy ra sau khi nàng đã tồn tại và được linh mạch bảo tồn trong thời gian dài.
 
 ### 11.3. Trạng thái nhận thức khi thức tỉnh
 - Nữ chính có ý thức riêng, không phải vật chứa rỗng và không bị linh mạch điều khiển tuyệt đối.
-- Do ngủ say từ khi xuất hiện và chưa có trải nghiệm xã hội, nhận thức ban đầu của nàng gần như một đứa trẻ mới thức tỉnh: ít hiểu biết, chưa có hệ giá trị hoặc mục tiêu cá nhân ổn định.
-- Linh mạch và ý chí Thiên Đạo trở thành nguồn chỉ dẫn đầu tiên mà nàng tiếp nhận. Vì chưa có kinh nghiệm để tự đánh giá, nàng có xu hướng làm theo hướng dẫn được truyền đến.
+- Khi rời khỏi nơi bảo tồn, nàng vẫn là một đứa trẻ; do thời gian dài không có quá trình trưởng thành và trải nghiệm xã hội thông thường, nhận thức ban đầu còn non trẻ, ít hiểu biết và chưa có hệ giá trị hoặc mục tiêu cá nhân ổn định.
+- Ý chí Thiên Đạo trở thành nguồn chỉ dẫn đầu tiên mà nàng tiếp nhận sau khi thức tỉnh. Vì chưa có kinh nghiệm để tự đánh giá, nàng có xu hướng làm theo hướng dẫn được truyền đến.
 - Việc nàng làm theo chỉ dẫn ban đầu xuất phát từ trạng thái nhận thức non trẻ và thiếu lựa chọn thay thế, không phải sự cưỡng chế tuyệt đối.
 - Khi tích lũy trải nghiệm, nàng có khả năng hình thành cách hiểu và lựa chọn riêng, kể cả khi lựa chọn ấy khác với ý chí từng được truyền đến.
 
@@ -330,9 +326,12 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 - Khi sử dụng thần thông quay ngược thời gian ở kiếp đầu, nữ chính phải trả giá nghiêm trọng; một phần linh hồn bị phân tách/rơi khỏi dòng thời gian là hướng đã có trong giả thuyết ba kiếp.
 - Không đồng nhất việc được giao sứ mệnh với khả năng thực hiện sứ mệnh một cách hoàn hảo.
 
-### 11.5. Cuộc chiến chư thần và sự sa ngã
+### 11.5. Cuộc chiến chư thần, tái lập thế giới và sự thao túng của Thần Vận Mệnh
 - Cuộc chiến chư thần thuộc thời đại Sơ Khai, khi các thần linh đã thức tỉnh và bắt đầu thực hiện hoặc diễn giải sứ mệnh của mình.
-- Mâu thuẫn có thể đến từ khác biệt về cách thiết lập trật tự, quyền hạn, lãnh thổ, bản nguyên, nguồn lực và tham vọng cá nhân.
+- Nữ chính xuất hiện trong giai đoạn Chư Thần Chiến và tham gia tái lập thế giới. Nàng cùng Thần Vận Mệnh thiết lập lại thế giới, trong quá trình đó diễn sinh Tiên giới và Ma giới.
+- Về sau, Thần Vận Mệnh thao túng Tiên giới và Ma giới đối đầu, khiến chiến tranh kéo dài và thế giới vận hành theo chiều hướng suy thoái. Không đồng nhất việc hai giới được diễn sinh ban đầu với những cuộc chiến do Thần Vận Mệnh thao túng về sau.
+- Năng lượng còn lại của các thần linh ngã xuống có thể hoàn trả về linh mạch; nguồn linh lực vừa hoàn trả lại bị dẫn đi trong quá trình xung đột và thao túng, góp phần làm suy yếu thế giới. Cơ chế, chủ thể trung gian và phạm vi dẫn đi vẫn cần phối hợp với Module 26.
+- Mâu thuẫn giữa thần linh có thể đến từ khác biệt về cách thiết lập trật tự, quyền hạn, lãnh thổ, bản nguyên, nguồn lực và tham vọng cá nhân.
 - Một số thần linh có thể tự lựa chọn con đường sa ngã, biến đổi bản nguyên và trở thành Ma Thần. Sự sa ngã này không nhất thiết do thực thể bên ngoài trực tiếp điều khiển.
 - Thần Vận Mệnh cũng được trao năng lượng và ý chí như các thần linh khác. Sau khi thức tỉnh, hắn phát triển tham vọng riêng: không chỉ muốn tăng cường thần lực mà muốn chiếm đoạt hoặc kiểm soát sức mạnh Thiên Đạo.
 - Không phải mọi vị thần sa ngã đều có cùng động cơ; không phải mọi Ma Thần đều là tay sai của thực thể bên ngoài.
@@ -368,8 +367,9 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 8. Các ý tưởng ở mục 11–12 vẫn PROVISIONAL/OPEN; không thay đổi CANON của Module 23 hoặc các quyết định CANON nền tảng khác.
 
 ## 13. Câu hỏi OPEN và phụ thuộc module
-- Cơ chế chính xác khiến nữ chính vô tình hình thành tại linh mạch là gì?
+- Vì sao nữ chính bị bỏ rơi và những chi tiết nào về người sinh ra nàng cần được giữ lại trong cốt truyện?
 - “Ý chí Thiên Đạo” và “ý chí linh mạch” là một, hai tầng liên hệ hay hai khái niệm khác nhau?
+- Điều kiện nào khiến linh mạch có thể bảo tồn thân thể nữ chính trong thời gian dài, và vì sao trạng thái ấy chấm dứt khi thời không nổi loạn?
 - Vì sao tại thời điểm đó chỉ nữ chính tiếp nhận được lời kêu gọi? Đây là tính tương thích, tình huống ngẫu nhiên hay một điều kiện khác?
 - Thần linh có thể bị tổn thương, phân tách hoặc mất thần thể theo cơ chế nào?
 - Ma Thần tự đọa thay đổi bản nguyên ra sao; có thể quay lại hay không?
