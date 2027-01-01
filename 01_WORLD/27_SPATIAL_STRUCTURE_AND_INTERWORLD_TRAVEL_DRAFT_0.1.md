@@ -362,3 +362,14 @@ Trước khi sử dụng một bí cảnh, cổng dịch chuyển hoặc hành t
 14. Việc quay ngược thời gian có tạo ra biến đổi không gian hay chỉ thay đổi lịch sử của một cấu trúc thế giới?
 
 **Kết luận trạng thái:** Module 27 là khung nghiên cứu PROVISIONAL. Các phân loại và mô hình trên là công cụ thiết kế, không phải xác nhận rằng mọi loại không gian hoặc phương thức di chuyển đều tồn tại trong thế giới. Không có số lượng thế giới, cấu trúc vũ trụ, cơ chế dịch chuyển hoặc nguồn gốc bí cảnh nào được chuyển thành CANON chỉ bằng việc tạo tài liệu này.
+
+
+---
+
+## PHỤ LỤC LIÊN KẾT — DI TÍCH, BÍ CẢNH VÀ DỊ THƯỜNG THỜI GIAN
+
+- Di tích và bí cảnh cần có nguồn gốc không gian, lịch sử hình thành, chức năng ban đầu, tình trạng hiện tại và điều kiện tiếp cận.
+- Có thể tồn tại khu vực lưu giữ dấu vết thời gian hoặc có dòng chảy thời gian sai biệt; đây là hiện tượng cục bộ cần điều kiện và giới hạn riêng.
+- Không đồng nhất một bí cảnh với một nhánh lịch sử. Không mặc định mọi phó bản, động thiên, di tích hoặc vùng phong ấn đều có thời gian khác biệt.
+- Các địa điểm có dấu vết quay ngược thời gian cần được thiết kế phối hợp với Module 25; không dùng dị thường thời gian để giải thích thay cho cơ chế ba kiếp.
+- Bảo tàng, thư khố, đền thờ và tổ chức khảo cổ là thiết chế hiện tại lưu giữ/diễn giải di sản, không phải bản thân di tích cổ.
