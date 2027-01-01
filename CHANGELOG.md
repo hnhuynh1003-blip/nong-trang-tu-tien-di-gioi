@@ -417,3 +417,9 @@
 - Xây dựng khung phân loại vật phẩm theo chức năng; cấu tạo, vật liệu, nguồn gốc, công năng, điều kiện kích hoạt, tương thích, phẩm cấp/chất lượng, chi phí, giới hạn chịu tải, rủi ro, chế tạo, bảo dưỡng, vòng đời và lưu thông.
 - Phân định Module 36 với Module 20, 21, 23, 26, 34, 35, 37, 39, 41 và 48; không tạo danh mục pháp bảo, bảng phẩm cấp phổ quát hoặc cơ chế vật phẩm đặc thù.
 - Cập nhật README. Module 36 giữ PROVISIONAL, chờ tác giả phản biện và duyệt; không phát sinh CANON mới.
+
+## v3.14 — 01/01/2027
+- Rà soát tính nhất quán nội bộ và dẫn chiếu của Module 35 sau khi Module 36 được tạo.
+- Bổ sung Module 27 vào danh sách phụ thuộc của Module 35 vì §5.3 và §10 có dẫn chiếu trực tiếp đến cấu trúc không gian/dịch chuyển.
+- Đồng bộ các dẫn chiếu Module 36 từ trạng thái “dự kiến” sang module đã được tạo; không thay đổi ranh giới chuyên môn giữa cơ chế chiến đấu và vật phẩm/trang bị.
+- Giữ Module 35 ở trạng thái PROVISIONAL; không bổ sung CANON hoặc cơ chế chiến đấu mới.
