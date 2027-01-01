@@ -24,7 +24,7 @@ Có thể gồm thần linh, tiên nhân, tổ tiên, anh hùng, sinh linh đư�
 ### 1.3. Quan hệ giữa tín ngưỡng và sức mạnh
 Đã có nền tảng rằng một số thần linh cổ đại có thể tiếp nhận/vận dụng sức mạnh tín ngưỡng. Không suy rộng rằng mọi thần linh, tiên nhân hoặc đối tượng thờ phụng đều có khả năng này. Nguồn gốc, cách tích lũy, truyền dẫn, giới hạn và cơ chế sử dụng năng lượng tín ngưỡng vẫn OPEN; chỉ mở nghiên cứu sâu khi cốt truyện cần.
 
-Tín ngưỡng cần được phân biệt với khí vận và công đức. Khí vận có thể liên quan đến sự thịnh suy và tồn tại của thực thể, nhưng chưa xác định tín ngưỡng có tạo ra, duy trì hay chuyển hóa khí vận hay không.
+Tín ngưỡng cần được phân biệt với khí vận và công đức. Khí vận có thể liên quan đến sự thịnh suy và tồn tại của thực thể, nhưng chưa xác định tín ngưỡng có tạo ra, duy trì hay chuyển hóa khí vận hay không. Công đức cũng không đồng nhất với tín ngưỡng: một thực thể được thờ phụng không nhất thiết có công đức cao, và người có công đức không nhất thiết được thờ phụng. Khả năng trực tiếp vận dụng công đức có thể khác nhau tùy bản chất từng thực thể; công đức có thể tích lũy lâu dài nhưng một số cách sử dụng có thể làm tiêu hao một phần. Cơ chế cụ thể vẫn OPEN.
 
 ### 1.4. Vai trò trong cộng đồng
 Tín ngưỡng có thể gắn với ký ức tập thể, bản sắc, phong tục, lễ hội, đạo đức, tương trợ, quyền lực hoặc lợi ích của cộng đồng. Mức độ tổ chức và ảnh hưởng khác nhau theo từng nơi, thời đại và nhóm cư dân; không mặc định có một giáo hội hay hệ thống thống nhất toàn thế giới.
