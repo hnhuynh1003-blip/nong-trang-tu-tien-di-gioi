@@ -240,3 +240,12 @@
 - Tạo 01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md, đề xuất 12 nhóm quy luật nền tảng về điều kiện tương tác, chuyển hóa, tích lũy, sức chịu tải, nhân quả, tính liên tục bản thể, sinh mệnh, thích nghi, cân bằng sinh thái, không gian, thời gian và giới hạn nhận thức.
 - Bổ sung khung kiểm tra điều kiện/phạm vi/khả năng tiếp nhận/chi phí/dấu vết cho các năng lực và hiện tượng đặc biệt; liên kết với CANON hiện có mà không tự chốt các bí mật ba kiếp, Thiên Đạo hoặc nguồn gốc năng lượng.
 - Cập nhật README để lập chỉ mục roadmap và Module 23. Toàn bộ nội dung roadmap và Module 23 vẫn PROVISIONAL; chưa có quyết định mới nào được chuyển thành CANON.
+
+
+## v3.0 — 01/01/2027
+- Tác giả duyệt Module 23: bộ khung 12 nhóm quy luật nền tảng và mô hình kiểm tra tác động được chuyển thành CANON ở cấp nguyên tắc; các cơ chế vi mô, thông số, ngoại lệ và giải thích bản thể vẫn OPEN/PROVISIONAL.
+- Đồng bộ trạng thái Module 23 vào tài liệu, Master Story Bible và README.
+- Tạo `01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md` để so sánh ba mô hình bản chất Thiên Đạo: tổng thể quy luật, cơ chế điều tiết và ý thức thế giới; giữ mô hình kết hợp ở dạng giả thuyết khảo sát.
+- Bổ sung các giới hạn nhận thức, can thiệp, tốc độ, quy mô, nguồn lực và tính toàn vẹn; phân biệt Thiên Đạo với quy luật, ý thức thế giới, bản nguyên, linh mạch và cách diễn giải của cư dân.
+- Liên hệ Module 24 với giả thuyết ba kiếp nhưng không chốt nguồn gốc hoặc quyền năng của nữ chính/Thần Vận Mệnh. Module 24 giữ PROVISIONAL.
+- Cập nhật Master Story Bible và README.
