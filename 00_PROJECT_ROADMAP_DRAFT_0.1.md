@@ -37,9 +37,9 @@ Roadmap không có nghĩa mọi module đều phải được viết thành tài
 | Module | Tên làm việc | Phạm vi chính |
 |---|---|---|
 | 28 | Global Governance & Law | Chính quyền, luật pháp, quyền lực, quyền cư trú/công dân, quản lý lãnh thổ và quyền tài phán. |
-| 29 | Global Economy & Currency | Tiền tệ, trao đổi, thuế, giá cả, thị trường, tài nguyên, tín dụng và thương mại. |
-| 30 | Education, Knowledge & Information | Giáo dục, học viện, truyền thừa, thư viện, thông tin, kiểm chứng và kiểm soát tri thức. |
-| 31 | Population & Demographic Systems | Dân số, tuổi thọ, sinh sản, phân bố dân cư, di cư và cấu trúc cộng đồng. |
+| 29 | Social Structure, Class & Demographics | Cấu trúc xã hội, nhóm nghề nghiệp, địa vị, phân tầng, dân cư, gia đình, di cư và đời sống thường nhật. |
+| 30 | Religion, Faith & Cultural Institutions | Tín ngưỡng, đức tin, đối tượng thờ phụng, vai trò cộng đồng, di sản và thiết chế văn hóa. |
+| 31 | Education, Knowledge & Information | Giáo dục, đào tạo, học viện, truyền thừa, thư viện, lưu trữ, truyền tin và kiểm chứng thông tin. |
 | 32 | Transportation & Communication | Giao thông bộ/thủy/không, truyền tin, dịch vụ vận chuyển và hậu cần. |
 | 33 | Interracial Relations & Diplomacy | Quan hệ chủng tộc, ngoại giao, hiệp ước, xung đột, hợp tác và giao lưu văn hóa. |
 
