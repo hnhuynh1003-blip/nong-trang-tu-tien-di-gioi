@@ -388,6 +388,17 @@ Chỉ tạo thư mục khi có tài liệu thực tế để lưu; tránh tạo 
 
 ---
 
+### 12.9. Quan hệ giữa khí vận cá nhân và khí vận tập thể
+
+**CANON — nguyên tắc đã được tác giả duyệt; cơ chế chi tiết vẫn OPEN.**
+
+- Khí vận cá nhân và khí vận tập thể (gia tộc, tông môn, cộng đồng, quốc gia hoặc thế lực) có thể liên hệ, ảnh hưởng và đóng góp cho nhau.
+- Cá nhân có thành tựu, năng lực và ảnh hưởng có thể góp phần thúc đẩy sự phát triển của tập thể. Ngược lại, một tập thể có vận thế tốt và nền tảng phát triển có thể tạo điều kiện, tài nguyên và cơ hội để nâng đỡ các cá nhân.
+- Đây là quan hệ tác động hai chiều, không phải cơ chế chuyển giao tự động. Khí vận tốt không bảo đảm thành công, chiến thắng hoặc hưng thịnh; kết quả vẫn phụ thuộc vào lựa chọn, năng lực, hành động và điều kiện thực tế.
+- Mỗi cá nhân, gia tộc, tông môn, cộng đồng và thế lực vẫn có vận thế, con đường phát triển và ý chí riêng. Một thế lực không mặc định suy vong chỉ vì một cá nhân rời đi; cũng không tự động hưng thịnh chỉ vì có một người mang khí vận tốt.
+- Không mặc định nhân vật chính là trung tâm hoặc người chi phối toàn bộ khí vận thế giới. Những người và cộng đồng được nàng giúp đỡ có thể phát triển theo con đường riêng; nàng có thể góp phần vào vận thế của họ mà không cần chủ động điều khiển hay nhận biết toàn bộ ảnh hưởng đó.
+- Không cần xây dựng công thức, đơn vị đo hoặc cơ chế trao đổi phức tạp ở cấp độ này. Các chi tiết vận hành chỉ nghiên cứu sâu khi cốt truyện thực sự cần.
+
 ## 13. World Bible 0.1 và nguồn tham khảo
 
 ### 13.1. Trạng thái duyệt
