@@ -874,9 +874,9 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 
 ## Module 34 — Cơ chế tiến giai tu luyện (PROVISIONAL)
 
-- Module 34 Draft 0.1 thiết lập khung phân tích về tiến triển tu luyện, điều kiện đột phá, bình cảnh, đình trệ, thất bại, rủi ro và hệ quả.
+- Module 34 Draft 0.2 đã được tác giả duyệt ở cấp khung hồ sơ nguồn đại cương, thiết lập cách phân tích tiến triển tu luyện, điều kiện đột phá, bình cảnh/điểm nghẽn, đình trệ, thất bại, rủi ro và hệ quả.
 - Phân biệt tích lũy, tiến bộ trong cảnh giới, đột phá cảnh giới và mức độ thành thục năng lực; không đồng nhất cảnh giới với sức mạnh chiến đấu.
 - Không áp đặt một quy trình tiến giai phổ quát cho mọi chủng tộc hoặc truyền thống; các điều kiện và kết quả chỉ là nhóm tham chiếu, không phải quy tắc bắt buộc.
-- Kế thừa Module 20 về linh căn/thể chất/cấu trúc tu luyện, Module 23 về quy luật nền tảng và giới hạn, Module 24 về Thiên Đạo, Module 26 về tuần hoàn năng lượng. Không tự nâng các mô hình PROVISIONAL ở module phụ thuộc thành CANON.
-- Chưa xác lập thông số, thời gian, tỷ lệ thành công, phẩm cấp tài nguyên hoặc cơ chế vi mô; không phát sinh CANON mới.
+- Kế thừa Module 20 về linh căn/thể chất/cấu trúc tu luyện, Module 23 về quy luật nền tảng và giới hạn, Module 24 về Thiên Đạo, Module 26 về tuần hoàn năng lượng. Đã bổ sung liên kết về điểm nghẽn, dấu vết/phản hồi môi trường và rút gọn phần trùng lặp với Module 20.
+- Chưa xác lập thông số, thời gian, tỷ lệ thành công, phẩm cấp tài nguyên hoặc cơ chế vi mô; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN, không phát sinh CANON mới.
 - Tài liệu: `01_WORLD/34_CULTIVATION_ADVANCEMENT_MECHANICS_DRAFT_0.1.md`.
