@@ -30,7 +30,7 @@ Module này không xây dựng một danh mục chiêu thức hoàn chỉnh, kh�
 ## 1. Nguyên tắc nền tảng của chiến đấu
 
 1. **Kết quả không chỉ do cảnh giới quyết định:** nền tảng, kỹ năng, thông tin, môi trường, chuẩn bị, trạng thái sức khỏe và lựa chọn đều có thể ảnh hưởng.
-2. **Năng lực phải có điều kiện:** mọi hành động cần phương thức kích hoạt, phạm vi tác động, khả năng tiếp nhận và chi phí phù hợp.
+2. **Năng lực phải có điều kiện:** mỗi lần vận dụng năng lực cần xét phương thức kích hoạt, phạm vi tác động, khả năng tiếp nhận và chi phí phù hợp.
 3. **Công kích không đồng nghĩa gây sát thương:** mục tiêu có thể là buộc đối thủ lùi bước, phá thế, khống chế, chia cắt, bảo vệ, giải cứu hoặc tạo cơ hội rút lui.
 4. **Phòng thủ không đồng nghĩa đứng yên chịu đòn:** né tránh, che chắn, hóa giải, phân tán, chuyển hướng, ẩn nấp và rời khỏi vùng nguy hiểm đều có thể là phương thức phòng vệ.
 5. **Khắc chế phụ thuộc điều kiện:** không có hệ năng lực nào mặc định thắng tuyệt đối một hệ khác trong mọi hoàn cảnh.
