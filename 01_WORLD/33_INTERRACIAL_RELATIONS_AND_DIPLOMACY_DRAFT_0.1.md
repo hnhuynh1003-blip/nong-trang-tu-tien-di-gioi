@@ -5,8 +5,8 @@
 **Phiên bản:** Draft 0.2 — Hồ sơ nguồn đại cương  
 **Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chưa được tác giả duyệt  
 **Phạm vi:** Quan hệ giữa các chủng tộc, cộng đồng đa chủng tộc và các chủ thể đại diện ở cấp địa phương, khu vực, liên vùng  
-**Phụ thuộc:** World Bible 0.1; Module 13, 14, 15, 17, 28, 29, 30, 31, 32  
-**Tài liệu liên quan:** Module 28 — Quản trị, quyền lực và pháp luật; Module 29 — Cấu trúc xã hội; Module 30 — Tín ngưỡng và thiết chế văn hóa; Module 32 — Giao thông và truyền tin.
+**Phụ thuộc:** World Bible 0.1; Module 13, 14, 15, 17, 23, 28, 29, 30, 31, 32  
+**Tài liệu liên quan:** Module 15 — Mạng lưới di cư và giao thoa văn minh; Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới; Module 28 — Quản trị, quyền lực và pháp luật; Module 29 — Cấu trúc xã hội; Module 30 — Tín ngưỡng và thiết chế văn hóa; Module 31 — Giáo dục, tri thức và hệ thống thông tin; Module 32 — Giao thông và truyền tin.
 
 ---
 
@@ -76,7 +76,7 @@ Có thể phân tích quan hệ theo các cấp độ sau; đây là khung tham 
 
 ## 3. Động lực hợp tác và phụ thuộc lẫn nhau
 
-Module 15 giữ phần phân loại mạng lưới và dạng xung đột xuyên vùng. Phần này chỉ xét các động lực quan hệ có thể thúc đẩy hợp tác hoặc tạo ra phụ thuộc giữa các bên, không nhằm lập lại danh mục tuyến giao lưu hay phân loại xung đột ở cấp toàn cầu.
+Module 15 giữ phần phân loại mạng lưới. Phần này chỉ xét các động lực quan hệ có thể thúc đẩy hợp tác hoặc tạo ra phụ thuộc giữa các bên, không nhằm lập lại danh mục tuyến giao lưu hay phân loại xung đột ở cấp toàn cầu.
 
 Các bên có thể hợp tác khi lợi ích bổ sung hoặc khi một bên cần nguồn lực mà bên kia có khả năng cung cấp.
 
