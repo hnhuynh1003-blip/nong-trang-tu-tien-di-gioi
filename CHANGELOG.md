@@ -397,3 +397,10 @@
 - Phân biệt tiến bộ trong cảnh giới, đột phá cảnh giới và thành thục năng lực; xây dựng khung điều kiện, bình cảnh, đình trệ, thất bại, rủi ro và khác biệt giữa các con đường tu luyện.
 - Kế thừa Module 20, 23, 24 và 26; không áp đặt một hệ cảnh giới hoặc quy trình đột phá phổ quát cho mọi chủng tộc.
 - Cập nhật README và Master Story Bible; Module 34 giữ PROVISIONAL, chưa bổ sung CANON, thông số hoặc cơ chế vi mô chưa được duyệt.
+
+
+## v3.11 — 01/01/2027
+- Rà soát và hoàn thiện Module 34 thành Draft 0.2 theo phản biện đã được tác giả duyệt; giữ nguyên cấu trúc §0–§11 và phạm vi hồ sơ nguồn đại cương.
+- Rút gọn phần lặp với Module 20 bằng dẫn chiếu Module 20 §6.2, §6.3, §7 và §7.1; làm rõ quan hệ thuật ngữ giữa bình cảnh và điểm nghẽn.
+- Bổ sung khả năng đột phá để lại dấu vết/phản hồi cục bộ lên môi trường, không mặc định phát sinh thiên tượng hoặc dị tượng; chú thích Module 36, 37 và 43 là các module dự kiến triển khai.
+- Đồng bộ README và Master Story Bible. Module 34 được tác giả duyệt ở cấp khung hồ sơ nguồn đại cương; các mô hình/chi tiết cụ thể vẫn PROVISIONAL/OPEN, không phát sinh CANON mới.
