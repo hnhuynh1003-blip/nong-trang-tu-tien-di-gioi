@@ -837,6 +837,7 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Module 20, 27–29: tu luyện qua thời đại, cấu trúc bí cảnh, quản trị di tích và vai trò xã hội.
 - Module 30: Religion, Faith & Cultural Institutions — hồ sơ nguồn đại cương.
 - Module 31: Education, Knowledge & Information — hồ sơ nguồn đại cương về giáo dục, tri thức và thông tin.
+- Module 32: Transportation & Communication — hồ sơ nguồn đại cương về giao thông, vận tải, hậu cần và dịch vụ truyền tin.
 
 
 ---
