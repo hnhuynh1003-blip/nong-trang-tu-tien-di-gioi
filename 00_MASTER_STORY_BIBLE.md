@@ -866,8 +866,8 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 
 ## Module 33 — Quan hệ liên chủng tộc và ngoại giao (PROVISIONAL)
 
-- Tạo hồ sơ nguồn đại cương `01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md`.
-- Phạm vi: các cấp độ quan hệ cá nhân, cộng đồng, tổ chức và chính thể; hợp tác/phụ thuộc; cạnh tranh/xung đột; ngoại giao; hiệp ước; giao lưu văn hóa; điều kiện cùng tồn tại giữa các chủng tộc.
-- Phân định với Module 13/15 (lịch sử, di cư, mạng lưới và nhóm hiệp ước), Module 28 (quản trị/pháp luật), Module 29 (cấu trúc xã hội), Module 30 (tín ngưỡng), Module 31 (tri thức/thông tin) và Module 32 (giao thông/truyền tin).
-- Chưa xác lập chủng tộc nào có chính quyền đại diện duy nhất; chưa đặt tên liên minh, hiệp ước, cơ quan ngoại giao hoặc sự kiện cụ thể.
-- Toàn bộ khung Module 33 giữ PROVISIONAL, chờ tác giả rà soát; không phát sinh CANON mới.
+- Module 33 Draft 0.2 tiếp thu phản biện độc lập, giữ nguyên cấu trúc đại cương và làm rõ ranh giới với Module 15 (mạng lưới di cư, dạng xung đột xuyên vùng, phân loại/mẫu hồ sơ hiệp ước), Module 23 (giới hạn quy luật/năng lượng đối với hiệu lực siêu nhiên) và Module 28 (thẩm quyền, trọng tài pháp lý, điều tra/xử lý vi phạm và cưỡng chế).
+- Bổ sung phân biệt thuật ngữ chủng tộc, chính thể, quốc gia, chính quyền; làm rõ tổ chức và thế lực; bổ sung nguyên tắc về tính chính danh, phạm vi ủy quyền và sự khác biệt giữa công nhận bên ngoài với chấp thuận nội bộ của chủ thể đại diện.
+- Thu gọn phần giao lưu văn hóa về hệ quả quan hệ thay vì lặp các kênh di cư; làm rõ Module 17 là danh mục loài sinh vật/công dụng, không thay thế hồ sơ sinh học chủng tộc. Bổ sung kênh trung gian phi chính thức và tác động có thể có của khác biệt tuổi thọ lên cam kết.
+- Chưa xác lập chủng tộc nào có chính thể hoặc chính quyền đại diện duy nhất; chưa đặt tên liên minh, hiệp ước, cơ quan ngoại giao hoặc sự kiện cụ thể. Không phát sinh CANON mới.
+- Tài liệu: `01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md`.
