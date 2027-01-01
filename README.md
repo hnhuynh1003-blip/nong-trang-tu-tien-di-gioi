@@ -122,4 +122,7 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 - [Module 27 — Cấu trúc không gian, bí cảnh và di chuyển liên thế giới](01_WORLD/27_SPATIAL_STRUCTURE_AND_INTERWORLD_TRAVEL_DRAFT_0.1.md) — **PROVISIONAL**, phân loại cấu trúc không gian, bí cảnh/động thiên, điểm neo, hành lang liên vực/liên giới, phương thức dịch chuyển, hậu cần và quản trị cửa ngõ.
 
 
-- [Module 28 — Hệ thống quản trị, quyền lực và pháp luật toàn thế giới](01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md) — **PROVISIONAL**, khung quản trị nhiều tầng, các loại quyền lực, quan hệ nhà nước–tông môn–gia tộc–thương hội, pháp luật và quyền tài phán, quản trị đa chủng tộc, vùng tự trị/tranh chấp, tài nguyên và cửa ngõ liên vực.
+- [Module 28 — Hệ thống quản trị, quyền lực và pháp luật toàn thế giới](01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md) — **CANON ở cấp khung nguyên tắc**; chi tiết chính thể, luật, cơ quan xét xử, chế độ sở hữu và quyền hạn cụ thể vẫn PROVISIONAL/OPEN.
+
+
+- [Module 29 — Cấu trúc xã hội, tầng lớp và dân cư](01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md) — **PROVISIONAL**, khung dân cư, nhóm nghề nghiệp, địa vị và phân tầng xã hội, dịch chuyển giai tầng, gia đình/thân tộc, giáo dục, đô thị–nông thôn, bất bình đẳng, di cư và đời sống thường nhật; tham khảo mô-típ tiên hiệp/fantasy/nông trang có chọn lọc.
