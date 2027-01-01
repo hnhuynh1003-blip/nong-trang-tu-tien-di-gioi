@@ -733,3 +733,20 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Kế thừa Module 27 để phân biệt quyền sở hữu, vận hành, kiểm tra, thu phí và xét xử tại cửa ngõ/bí cảnh; liên hệ các vấn đề đất, nước, giấy phép và cư trú với hành trình phát triển nông trang.
 - Toàn bộ mô hình, loại hình thiết chế và tình huống Module 28 vẫn PROVISIONAL/OPEN; chưa xác lập tên chính thể, luật cụ thể, chế độ sở hữu hoặc quyền hạn pháp lý của bất kỳ tổ chức nào.
 - Tài liệu: 01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md.
+
+
+## Module 28 — Hệ thống quản trị, quyền lực và pháp luật toàn thế giới (CANON ở cấp khung nguyên tắc)
+- Tác giả đã duyệt Module 28 ở cấp khung nguyên tắc và cấu trúc phân tích. Xác lập cách tiếp cận quản trị nhiều tầng, phân biệt sáu loại quyền lực, pháp luật đa lớp, quyền tài phán, quản trị đa chủng tộc, vùng tự trị/tranh chấp và quản trị tài nguyên.
+- Phân biệt quyền sở hữu, vận hành, kiểm tra, thu phí, xét xử và nghĩa vụ cứu hộ tại cửa ngõ/bí cảnh; không đồng nhất ảnh hưởng với chủ quyền.
+- Các tên chính thể/tổ chức, điều khoản luật, cơ quan xét xử, chế độ sở hữu, địa vị pháp lý và quyền hạn cụ thể vẫn PROVISIONAL/OPEN.
+- Tài liệu: 01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md.
+
+## Module 29 — Cấu trúc xã hội, tầng lớp và dân cư (PROVISIONAL)
+- Xây dựng khung dân cư theo hộ gia đình, dòng họ, cộng đồng, đô thị, lãnh địa và mạng lưới liên vùng; theo dõi mật độ, cơ cấu tuổi, nghề nghiệp, đô thị hóa và di cư mà không ép số liệu cho mọi địa điểm.
+- Phân loại nhóm xã hội theo sinh kế: nông dân, thợ thủ công, thương nhân, lao động phụ thuộc, quan lại, học giả, tu sĩ, quân nhân, người du cư và cư dân khai hoang; không coi đây là đẳng cấp cố định.
+- Phân tích địa vị từ xuất thân, tài sản, nghề nghiệp, tu luyện, quan hệ và chính danh; tách sức mạnh cá nhân khỏi quyền lực kinh tế/pháp lý.
+- Bổ sung dịch chuyển xã hội, gia đình/thân tộc, giáo dục, truyền thừa, đô thị–nông thôn, phường thị tu tiên, kinh tế hộ gia đình, bất bình đẳng và nhịp sống thường nhật.
+- Dùng mô-típ có chọn lọc từ tiên hiệp, fantasy, truyện nông trang và mô hình xã hội lịch sử; không sao chép cấu trúc đặc thù của tác phẩm khác.
+- Liên hệ xã hội với nông trang: quyền đất/nước, lao động, nghề nghiệp, thương mại, tiếp nhận cư dân và cộng đồng đa chủng tộc; cư dân cần có động cơ độc lập với nữ chính.
+- Toàn bộ mô hình và ví dụ trong Module 29 vẫn PROVISIONAL/OPEN; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc giáo dục phổ quát.
+- Tài liệu: 01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md.
