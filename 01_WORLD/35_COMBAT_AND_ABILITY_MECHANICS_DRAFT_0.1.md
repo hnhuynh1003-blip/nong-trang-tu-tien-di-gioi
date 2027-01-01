@@ -6,7 +6,7 @@
 **Trạng thái:** PROVISIONAL — tác giả đã duyệt khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN  
 **Phạm vi:** Nguyên tắc chiến đấu, cách cá thể vận dụng năng lực trong xung đột và các yếu tố quyết định kết quả thực chiến  
 **Phụ thuộc:** World Bible 0.1; Module 20, 23, 24, 26, 27, 34  
-**Tài liệu liên quan:** Module 28 — Quản trị và pháp luật; Module 32 — Giao thông và truyền tin; Module 33 — Quan hệ liên chủng tộc và ngoại giao; Module 36 — Pháp bảo, vũ khí và trang bị; Module 37 — Thần thông và cấm thuật (dự kiến); Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
+**Tài liệu liên quan:** Module 28 — Quản trị và pháp luật; Module 32 — Giao thông và truyền tin; Module 33 — Quan hệ liên chủng tộc và ngoại giao; Module 36 — Pháp bảo, vũ khí và trang bị; Module 37 — Thần thông, bí thuật và cấm thuật; Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
 
 ---
 
@@ -282,7 +282,7 @@ Module 35 có thể hỗ trợ:
 - **Module 32 — Giao thông và truyền tin:** cung cấp bối cảnh về di chuyển, liên lạc và hậu cần; không xây dựng lại hệ thống truyền tin.
 - **Module 34 — Cơ chế tiến giai tu luyện:** phân biệt cảnh giới, tiến bộ và thành thục; cảnh giới không tự động quyết định kết quả thực chiến.
 - **Module 36 — Pháp bảo, vũ khí và trang bị:** phụ trách phương tiện và công năng trang bị.
-- **Module 37 — Thần thông và cấm thuật (dự kiến):** phụ trách các năng lực đặc thù, điều kiện kích hoạt và di chứng chuyên biệt.
+- **Module 37 — Thần thông, bí thuật và cấm thuật:** phụ trách các năng lực đặc thù, điều kiện kích hoạt và di chứng chuyên biệt.
 - **Module 38 — So sánh năng lực liên chủng tộc (dự kiến):** phụ trách so sánh tương quan giữa các hệ thống và chủng tộc.
 - **Module 48 — Tổ chức quân sự và an ninh (dự kiến):** phụ trách tổ chức, chỉ huy, phân công và vận hành lực lượng.
 
