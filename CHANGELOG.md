@@ -383,3 +383,11 @@
 - Chuẩn hóa thuật ngữ chủng tộc, chính thể, quốc gia, chính quyền; làm rõ tổ chức/thế lực; bổ sung tính chính danh và phạm vi ủy quyền của đại diện.
 - Thu gọn §7 theo hướng tập trung hệ quả quan hệ thay vì lặp các kênh di cư; làm rõ phạm vi Module 17; bổ sung kênh trung gian phi chính thức và lưu ý về khác biệt tuổi thọ/ký ức đối với cam kết.
 - Cập nhật README và Master Story Bible. Module 33 vẫn PROVISIONAL; không có nội dung mới nào được nâng thành CANON.
+
+
+## 14. Rà soát và hiệu chỉnh liên kết Module 17, 28, 33 — 01/01/2027
+
+- Module 33: bổ sung Module 23 vào danh sách phụ thuộc; đồng bộ danh sách tài liệu liên quan với các module được viện dẫn; thu gọn câu mở đầu §3 để phần phân loại dạng xung đột xuyên vùng chỉ nằm ở ranh giới Module 15/§4; làm rõ phạm vi hồ sơ Module 14 là khu vực A–B–D–E.
+- Module 28: sửa câu tại §17 để thống nhất với trạng thái CANON ở cấp khung nguyên tắc; ví dụ, mô hình và chi tiết thiết chế cụ thể vẫn PROVISIONAL/OPEN.
+- Module 17: sửa đánh số hai mục cuối từ §16–§17 thành §15–§16. Không bổ sung nội dung mới hoặc thay đổi trạng thái PROVISIONAL.
+- Đây là hiệu chỉnh biên tập và nhất quán dẫn chiếu; không phát sinh CANON mới.
