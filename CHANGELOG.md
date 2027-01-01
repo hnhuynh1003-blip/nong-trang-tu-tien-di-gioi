@@ -336,3 +336,12 @@
 - Phân biệt tác dụng duy trì tồn tại với tác dụng cung cấp sức mạnh; không mặc định mọi tín ngưỡng đều chuyển thành sức mạnh chiến đấu hoặc mọi thần linh/tiên nhân đều có khả năng tiếp nhận.
 - Không mặc định sức mạnh và khả năng duy trì tăng vô hạn theo số lượng người thờ phụng; điều kiện tương thích, giới hạn và cơ chế cụ thể vẫn OPEN.
 - Đồng bộ vào Master Story Bible và Module 30.
+
+
+## v2.15 — 01/01/2027
+- Hiệu chỉnh dứt điểm nguồn gốc nữ chính: thân thể nhân loại do con người sinh ra, bị bỏ rơi và vô tình rơi vào linh mạch; linh mạch chỉ nuôi dưỡng/bảo tồn, không diễn sinh thân thể hay linh hồn. Loại bỏ mô tả sai rằng thân thể nữ chính được diễn sinh từ hàng chục triệu năm trước hoặc nàng có thần thể.
+- Bổ sung trình tự thức tỉnh: thời không nổi loạn làm linh mạch hao tổn; ý chí Thiên Đạo truyền lời kêu gọi khiến nữ chính thức tỉnh khi vẫn là đứa trẻ; nàng bắt đầu trưởng thành sau khi rời nơi được bảo tồn.
+- Đồng bộ lịch sử kiếp 1: nữ chính xuất hiện trong thời Chư Thần Chiến, cùng Thần Vận Mệnh tái lập thế giới và diễn sinh Tiên giới, Ma giới; về sau Thần Vận Mệnh thao túng hai giới giao chiến, khiến thế giới suy thoái và nguồn linh lực vừa hoàn trả về linh mạch lại bị dẫn đi.
+- Làm rõ kiếp 2 và kiếp 3: cùng thân thể nhưng rơi vào ngủ say qua giai đoạn chiến đấu/tái lập thế giới trong các dòng thời gian liên quan; không mặc định nữ chính trực tiếp xuất hiện tại các sự kiện hoặc địa điểm chỉ được bảo lưu từ thời đại cũ.
+- Bổ sung nguyên tắc dị thường thời không: một số khu vực xa xôi có thể bị kẹt trong không gian–thời gian cũ; trạng thái phổ biến là thời gian bên trong vẫn tiếp diễn nhưng không đồng bộ với bên ngoài, còn đình trệ hoàn toàn là trường hợp đặc biệt. Khu vực linh mạch từng bảo tồn nữ chính là trường hợp đình trệ đặc biệt.
+- Đồng bộ Master Story Bible và Modules 24, 25, 26, 27, 13; giữ cơ chế thời gian chi tiết, quan hệ giữa các nhánh thời gian và cơ chế dẫn đi linh lực ở trạng thái OPEN khi chưa được xác nhận.
