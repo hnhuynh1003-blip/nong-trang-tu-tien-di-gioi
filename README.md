@@ -129,4 +129,6 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 
 - [Module 30 — Religion, Faith & Cultural Institutions](01_WORLD/30_RELIGION_FAITH_AND_CULTURAL_INSTITUTIONS_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.2; hồ sơ nguồn đại cương về bản chất tín ngưỡng, đối tượng thờ phụng, quan hệ với sức mạnh, vai trò cộng đồng và di sản; giữ ranh giới với khí vận/công đức.
 
-- [Module 31 — Education, Knowledge & Information](01_WORLD/31_EDUCATION_KNOWLEDGE_AND_INFORMATION_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.1; hồ sơ nguồn đại cương về giáo dục, đào tạo, thiết chế tri thức, lưu trữ, truyền tin, kiểm chứng và tiếp cận thông tin.
+- [Module 31 — Education, Knowledge & Information](01_WORLD/31_EDUCATION_KNOWLEDGE_AND_INFORMATION_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.1; phạm vi và cấu trúc hồ sơ nguồn đại cương đã được tác giả duyệt; mô hình/chi tiết nội dung chưa chuyển thành CANON.
+
+- [Module 32 — Transportation & Communication](01_WORLD/32_TRANSPORTATION_AND_COMMUNICATION_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.1; hồ sơ nguồn đại cương về giao thông bộ/thủy/không, hạ tầng, vận tải hàng hóa, hậu cần, dịch vụ đưa tin, an toàn và khả năng tiếp cận.
