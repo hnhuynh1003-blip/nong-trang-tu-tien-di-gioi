@@ -263,3 +263,11 @@
 - Bổ sung mô hình tác động của ma khí lên sinh vật, sinh thái, nông nghiệp và kinh tế; phân biệt Ma tộc thích nghi, Ma Thần tự đọa, sinh vật bị tha hóa và sinh vật thích nghi.
 - Giữ các mô hình nguồn gốc ma khí, chuyển hóa năng lượng và phương pháp xử lý ở trạng thái PROVISIONAL/OPEN.
 - Đồng bộ Master Story Bible và README.
+
+## v3.3 — 01/01/2027
+- Tạo Module 27 01_WORLD/27_SPATIAL_STRUCTURE_AND_INTERWORLD_TRAVEL_DRAFT_0.1.md, xây dựng khung cấu trúc không gian địa phương/liên vực/dị thường/liên thế giới.
+- Phân biệt thế giới, địa vực, không gian cục bộ, dòng thời gian và nhánh thời gian; kế thừa mô hình CANON nhiều lục địa/đại dương và năm địa vực năng lượng không phải năm tầng xếp chồng.
+- Bổ sung phân loại bí cảnh, động thiên, vùng dị thường, điểm neo, cửa ngõ, hành lang và trạm trung chuyển; phân tích phương thức di chuyển, điều kiện, chi phí, giới hạn và dấu vết.
+- Bổ sung môi trường trung gian, hậu cần liên giới, kinh tế, an ninh, quản trị cửa ngõ và rủi ro sinh thái.
+- Liên hệ giả thuyết thực thể ngoài thế giới xâm nhập qua tổn thương linh mạch/kết cấu không gian; giữ cấu trúc vũ trụ, số lượng thế giới và cơ chế dịch chuyển ở trạng thái PROVISIONAL/OPEN.
+- Đồng bộ Master Story Bible và README; không nâng giả thuyết Module 27 thành CANON.
