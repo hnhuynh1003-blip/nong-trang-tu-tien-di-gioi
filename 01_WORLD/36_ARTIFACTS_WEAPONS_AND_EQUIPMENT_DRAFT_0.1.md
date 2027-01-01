@@ -2,11 +2,11 @@
 ## Pháp bảo, vũ khí và trang bị
 
 **Mã:** MOD-036  
-**Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
-**Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chưa được tác giả duyệt  
+**Phiên bản:** Draft 0.2 — Hồ sơ nguồn đại cương đã rà soát  
+**Trạng thái:** PROVISIONAL — tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN  
 **Phạm vi:** Vật phẩm và thiết bị được chế tạo, cải biến hoặc sử dụng để hỗ trợ sinh hoạt, tu luyện, sản xuất, phòng vệ và chiến đấu  
 **Phụ thuộc:** World Bible 0.1; Module 20, 21, 23, 26, 34, 35  
-**Tài liệu liên quan:** Module 27 — Cấu trúc không gian và di chuyển liên thế giới; Module 31 — Giáo dục, tri thức và thông tin; Module 32 — Giao thông và truyền tin; Module 37 — Thần thông và cấm thuật (dự kiến); Module 39 — Nông nghiệp và kinh tế nông nghiệp (dự kiến); Module 41 — Chế tác và chuỗi sản xuất (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
+**Tài liệu liên quan:** Module 27 — Cấu trúc không gian và di chuyển liên thế giới; Module 28 — Quản trị và pháp luật; Module 31 — Giáo dục, tri thức và thông tin; Module 32 — Giao thông và truyền tin; Module 37 — Thần thông và cấm thuật (dự kiến); Module 39 — Nông nghiệp và kinh tế nông nghiệp (dự kiến); Module 41 — Chế tác và chuỗi sản xuất (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
 
 ---
 
@@ -24,7 +24,9 @@ Trọng tâm là quan hệ giữa cấu tạo, vật liệu, công năng, ngư�
 - Module 34 phụ trách tiến giai; Module 35 phụ trách vận dụng năng lực trong chiến đấu.
 - Module 37 phụ trách thần thông, bí thuật và cấm thuật; vật phẩm hỗ trợ không đồng nhất với bản thân năng lực đặc thù.
 - Module 41 sẽ phụ trách quy trình sản xuất và chuỗi cung ứng; Module 36 không thay thế hồ sơ kỹ nghệ.
+- Module 28 phụ trách quy định pháp lý, quyền sở hữu, quyền lưu thông và trách nhiệm liên quan đến vật phẩm; Module 36 chỉ xét các đặc điểm vật phẩm và hệ quả sử dụng, không xây dựng hệ thống pháp luật.
 - Module 48 phụ trách tổ chức trang bị, cấp phát và quản lý trang bị trong lực lượng.
+- Vật phẩm là đơn vị/công cụ được chế tạo, cải biến hoặc sử dụng riêng; trận pháp cố định, công trình tích hợp cơ chế và hệ thống lắp đặt không mặc định là một vật phẩm đơn lẻ. Sinh vật được huấn luyện hoặc hỗ trợ công việc vẫn thuộc phạm vi sinh vật, không chuyển thành trang bị.
 
 **Nguyên tắc trạng thái:** Các nhóm phân loại và mô hình dưới đây là công cụ nghiên cứu PROVISIONAL. Không tự động biến tên gọi, phẩm cấp hoặc cách giải thích của một truyền thống thành sự thật phổ quát.
 
@@ -75,7 +77,7 @@ Bao gồm công cụ nông nghiệp, chế tác, xây dựng, khai thác, chế 
 
 ### 2.6. Vật phẩm lưu trữ, vận chuyển và truyền tin
 
-Có thể dùng để chứa vật chất, bảo quản, vận chuyển, ghi nhận hoặc truyền tải thông tin/năng lượng. Các chức năng này cần giới hạn về dung lượng, phạm vi, độ tin cậy, bảo mật và điều kiện vận hành.
+Có thể dùng để chứa vật chất, bảo quản, vận chuyển, ghi nhận hoặc truyền tải thông tin/năng lượng. Phần này tập trung vào vật phẩm và thiết bị cụ thể; nội dung thông tin, tri thức được lưu giữ thuộc Module 31, còn mạng lưới, dịch vụ liên lạc và vận chuyển thuộc Module 32. Các chức năng của vật phẩm cần giới hạn về dung lượng, phạm vi, độ tin cậy, bảo mật và điều kiện vận hành.
 
 Vật phẩm không được khiến khoảng cách, hậu cần hoặc việc truyền tin mất ý nghĩa nếu chưa có cơ chế và chi phí tương xứng.
 
@@ -130,6 +132,8 @@ Vật phẩm có thể:
 - Hỗ trợ thao tác, chế tác, chữa trị hoặc sản xuất.
 - Tạo điều kiện tiếp cận, di chuyển hoặc bảo quản.
 - Kích hoạt một hiệu ứng có điều kiện.
+
+Vật phẩm có thể tạo ra, hỗ trợ hoặc mô phỏng một phần hiệu ứng, nhưng điều đó không đồng nghĩa vật phẩm sở hữu năng lực đặc thù của chủ thể. Điều kiện, bản chất và di chứng của thần thông, bí thuật hoặc cấm thuật thuộc Module 37. Một vật phẩm có thể hỗ trợ vận dụng năng lực mà không thay thế năng lực gốc.
 
 Một vật phẩm có thể có nhiều công năng nhưng không mặc định mọi công năng đều đạt hiệu quả tối đa đồng thời.
 
@@ -268,10 +272,11 @@ Nông trang không cần tự chế tạo toàn bộ công cụ. Có thể mua, 
 - **Module 32 — Giao thông và truyền tin:** liên quan phương tiện, thiết bị vận tải, liên lạc và hậu cần.
 - **Module 34 — Cơ chế tiến giai tu luyện:** vật phẩm hỗ trợ không thay thế điều kiện và quá trình tiến giai.
 - **Module 35 — Cơ chế chiến đấu và vận dụng năng lực:** cung cấp bối cảnh sử dụng vũ khí, trang bị, phòng hộ và công cụ chiến đấu.
-- **Module 37 — Thần thông và cấm thuật (dự kiến):** phân biệt năng lực đặc thù của cá thể với vật phẩm có thể hỗ trợ hoặc mô phỏng một phần hiệu ứng.
+- **Module 37 — Thần thông và cấm thuật (dự kiến):** phụ trách bản thân thần thông, bí thuật, cấm thuật và năng lực đặc thù của chủ thể, gồm điều kiện kích hoạt và di chứng riêng. Module 36 chỉ xét vật phẩm hỗ trợ, dẫn truyền hoặc mô phỏng một phần hiệu ứng; không thay thế hồ sơ năng lực gốc.
 - **Module 39 — Nông nghiệp và kinh tế nông nghiệp (dự kiến):** xác định nhu cầu công cụ, thiết bị và vật tư nông nghiệp.
 - **Module 41 — Chế tác và chuỗi sản xuất (dự kiến):** nghiên cứu sâu quy trình sản xuất, vật liệu và chuỗi cung ứng.
 - **Module 48 — Tổ chức quân sự và an ninh (dự kiến):** phụ trách cấp phát, quản lý, tiêu chuẩn trang bị và trách nhiệm tổ chức.
+- **Module 28 — Quản trị và pháp luật:** phụ trách quy định pháp lý, quyền sở hữu/lưu thông, hành vi sử dụng và trách nhiệm pháp lý; Module 36 không xây dựng lại các quy định này.
 
 ## 11. Các vấn đề OPEN
 
@@ -284,14 +289,14 @@ Nông trang không cần tự chế tạo toàn bộ công cụ. Có thể mua, 
 7. Những loại vật phẩm nào cần quy định sở hữu, vận chuyển hoặc sử dụng đặc biệt?
 8. Mức độ phục hồi vật phẩm cổ và vật phẩm bị hư hại sâu có giới hạn ra sao?
 9. Có cần xây dựng ví dụ vật phẩm tiêu biểu cho nông trang, đời sống và chiến đấu ở module sau không?
-10. Ranh giới giữa vật phẩm, sinh vật được huấn luyện, trận pháp cố định và công trình có tích hợp năng lực cần xử lý thế nào trong từng trường hợp?
+10. Những trường hợp giáp ranh giữa vật phẩm có thể tách rời, bộ phận lắp đặt, trận pháp cố định và công trình tích hợp cơ chế cần được phân loại cụ thể ra sao khi xuất hiện trong cốt truyện? Nguyên tắc chung vẫn là phân biệt vật phẩm riêng lẻ với hệ thống/công trình, và không xem sinh vật được huấn luyện là trang bị.
 
 ## 12. Kết luận trạng thái
 
 - Module 36 thiết lập khung phân tích về phân loại, cấu tạo, vật liệu, công năng, tương thích, phẩm cấp, chi phí, rủi ro, chế tạo, bảo dưỡng và lưu thông vật phẩm.
 - Vật phẩm phải có điều kiện vận hành, giới hạn chịu tải và chi phí phù hợp; không được dùng để xóa bỏ các quy luật nền.
 - Phẩm cấp, độ hiếm và sức mạnh không phải những thước đo đồng nhất.
-- Ranh giới với Module 21, 23, 26, 34, 35, 37 và 41 được giữ ở cấp phạm vi.
+- Ranh giới với Module 21, 23, 26, 28, 31, 32, 34, 35, 37 và 41 được giữ ở cấp phạm vi; Module 36 không thay thế nội dung về tri thức, mạng lưới truyền tin, pháp luật, năng lực đặc thù hoặc hệ thống/công trình.
 - Các mô hình và đề xuất trong tài liệu vẫn PROVISIONAL/OPEN; không phát sinh CANON mới.
 
-**Trạng thái cuối:** PROVISIONAL — chờ tác giả phản biện và duyệt.
+**Trạng thái cuối:** PROVISIONAL — tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN.
