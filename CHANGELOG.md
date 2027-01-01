@@ -404,3 +404,10 @@
 - Rút gọn phần lặp với Module 20 bằng dẫn chiếu Module 20 §6.2, §6.3, §7 và §7.1; làm rõ quan hệ thuật ngữ giữa bình cảnh và điểm nghẽn.
 - Bổ sung khả năng đột phá để lại dấu vết/phản hồi cục bộ lên môi trường, không mặc định phát sinh thiên tượng hoặc dị tượng; chú thích Module 36, 37 và 43 là các module dự kiến triển khai.
 - Đồng bộ README và Master Story Bible. Module 34 được tác giả duyệt ở cấp khung hồ sơ nguồn đại cương; các mô hình/chi tiết cụ thể vẫn PROVISIONAL/OPEN, không phát sinh CANON mới.
+
+## v3.12 — 01/01/2027
+- Hoàn thiện và đồng bộ trạng thái Module 34 Draft 0.2: tác giả đã duyệt khung hồ sơ nguồn đại cương; sửa dòng trạng thái cuối còn sót nội dung “chờ tác giả duyệt”. Các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN.
+- Tạo Module 35 `01_WORLD/35_COMBAT_AND_ABILITY_MECHANICS_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về cơ chế chiến đấu và vận dụng năng lực.
+- Xây dựng khung về mục tiêu chiến đấu, trạng thái chủ thể, phương thức vận dụng, công–thủ, khắc chế, khoảng cách/thời điểm, môi trường, nguồn lực, chiến thuật cá nhân, phối hợp và hậu quả.
+- Phân định Module 35 với Module 34, 36, 37, 38 và 48; không tạo danh mục chiêu thức, bảng sức mạnh phổ quát hoặc CANON mới.
+- Cập nhật README và Master Story Bible; Module 35 giữ PROVISIONAL, chờ tác giả phản biện và duyệt.
