@@ -762,6 +762,15 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Toàn bộ mô hình và ví dụ trong Module 29 vẫn PROVISIONAL/OPEN; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc mức độ phổ cập giáo dục.
 - Tài liệu: 01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md.
 
+## Module 30 — Tín ngưỡng, đức tin và thiết chế văn hóa (PROVISIONAL)
+- Hồ sơ nguồn đại cương về bản chất tín ngưỡng, đối tượng thờ phụng, quan hệ tín ngưỡng–sức mạnh, vai trò cộng đồng, biến đổi lịch sử và di sản; phân biệt niềm tin với sự thật, truyền thuyết với sử liệu, tín ngưỡng với khí vận/công đức.
+- Tài liệu: 01_WORLD/30_RELIGION_FAITH_AND_CULTURAL_INSTITUTIONS_DRAFT_0.1.md.
+
+## Module 31 — Giáo dục, tri thức và hệ thống thông tin (PROVISIONAL)
+- Hồ sơ nguồn đại cương về con đường giáo dục/đào tạo, thiết chế tri thức, lưu trữ và truyền bá tri thức, truyền tin, độ tin cậy/kiểm chứng thông tin, bất bình đẳng trong tiếp cận và di sản tri thức.
+- Module 29 giữ góc nhìn xã hội về cơ hội học tập và tác động đến địa vị; Module 31 phụ trách cấu trúc giáo dục, tri thức và thông tin, tránh trùng lặp.
+- Tài liệu: 01_WORLD/31_EDUCATION_KNOWLEDGE_AND_INFORMATION_DRAFT_0.1.md.
+
 
 ---
 
