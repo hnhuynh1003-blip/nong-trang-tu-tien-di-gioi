@@ -120,3 +120,6 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 - [Module 26 — Tuần hoàn năng lượng thế giới, linh mạch và ma khí](01_WORLD/26_WORLD_ENERGY_CIRCULATION_DRAFT_0.1.md) — **PROVISIONAL**, khung nguồn và chu trình năng lượng, linh mạch, năng lượng ngoại lai, các giả thuyết hình thành ma khí, tác động sinh thái và khả năng thích nghi của sinh vật.
 
 - [Module 27 — Cấu trúc không gian, bí cảnh và di chuyển liên thế giới](01_WORLD/27_SPATIAL_STRUCTURE_AND_INTERWORLD_TRAVEL_DRAFT_0.1.md) — **PROVISIONAL**, phân loại cấu trúc không gian, bí cảnh/động thiên, điểm neo, hành lang liên vực/liên giới, phương thức dịch chuyển, hậu cần và quản trị cửa ngõ.
+
+
+- [Module 28 — Hệ thống quản trị, quyền lực và pháp luật toàn thế giới](01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md) — **PROVISIONAL**, khung quản trị nhiều tầng, các loại quyền lực, quan hệ nhà nước–tông môn–gia tộc–thương hội, pháp luật và quyền tài phán, quản trị đa chủng tộc, vùng tự trị/tranh chấp, tài nguyên và cửa ngõ liên vực.
