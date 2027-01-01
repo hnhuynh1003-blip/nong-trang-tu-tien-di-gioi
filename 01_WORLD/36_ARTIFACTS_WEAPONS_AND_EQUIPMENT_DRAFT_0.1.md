@@ -6,7 +6,7 @@
 **Trạng thái:** PROVISIONAL — tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN  
 **Phạm vi:** Vật phẩm và thiết bị được chế tạo, cải biến hoặc sử dụng để hỗ trợ sinh hoạt, tu luyện, sản xuất, phòng vệ và chiến đấu  
 **Phụ thuộc:** World Bible 0.1; Module 20, 21, 23, 26, 34, 35  
-**Tài liệu liên quan:** Module 27 — Cấu trúc không gian và di chuyển liên thế giới; Module 28 — Quản trị và pháp luật; Module 31 — Giáo dục, tri thức và thông tin; Module 32 — Giao thông và truyền tin; Module 37 — Thần thông và cấm thuật (dự kiến); Module 39 — Nông nghiệp và kinh tế nông nghiệp (dự kiến); Module 41 — Chế tác và chuỗi sản xuất (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
+**Tài liệu liên quan:** Module 27 — Cấu trúc không gian và di chuyển liên thế giới; Module 28 — Quản trị và pháp luật; Module 31 — Giáo dục, tri thức và thông tin; Module 32 — Giao thông và truyền tin; Module 37 — Thần thông, bí thuật và cấm thuật; Module 39 — Nông nghiệp và kinh tế nông nghiệp (dự kiến); Module 41 — Chế tác và chuỗi sản xuất (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
 
 ---
 
@@ -272,7 +272,7 @@ Nông trang không cần tự chế tạo toàn bộ công cụ. Có thể mua, 
 - **Module 32 — Giao thông và truyền tin:** liên quan phương tiện, thiết bị vận tải, liên lạc và hậu cần.
 - **Module 34 — Cơ chế tiến giai tu luyện:** vật phẩm hỗ trợ không thay thế điều kiện và quá trình tiến giai.
 - **Module 35 — Cơ chế chiến đấu và vận dụng năng lực:** cung cấp bối cảnh sử dụng vũ khí, trang bị, phòng hộ và công cụ chiến đấu.
-- **Module 37 — Thần thông và cấm thuật (dự kiến):** phụ trách bản thân thần thông, bí thuật, cấm thuật và năng lực đặc thù của chủ thể, gồm điều kiện kích hoạt và di chứng riêng. Module 36 chỉ xét vật phẩm hỗ trợ, dẫn truyền hoặc mô phỏng một phần hiệu ứng; không thay thế hồ sơ năng lực gốc.
+- **Module 37 — Thần thông, bí thuật và cấm thuật:** phụ trách bản thân thần thông, bí thuật, cấm thuật và năng lực đặc thù của chủ thể, gồm điều kiện kích hoạt và di chứng riêng. Module 36 chỉ xét vật phẩm hỗ trợ, dẫn truyền hoặc mô phỏng một phần hiệu ứng; không thay thế hồ sơ năng lực gốc.
 - **Module 39 — Nông nghiệp và kinh tế nông nghiệp (dự kiến):** xác định nhu cầu công cụ, thiết bị và vật tư nông nghiệp.
 - **Module 41 — Chế tác và chuỗi sản xuất (dự kiến):** nghiên cứu sâu quy trình sản xuất, vật liệu và chuỗi cung ứng.
 - **Module 48 — Tổ chức quân sự và an ninh (dự kiến):** phụ trách cấp phát, quản lý, tiêu chuẩn trang bị và trách nhiệm tổ chức.
