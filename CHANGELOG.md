@@ -424,3 +424,7 @@
 - Đồng bộ các dẫn chiếu Module 36 từ trạng thái “dự kiến” sang module đã được tạo; không thay đổi ranh giới chuyên môn giữa cơ chế chiến đấu và vật phẩm/trang bị.
 - Làm rõ câu về điều kiện vận dụng: giới hạn kích hoạt/phạm vi/tiếp nhận/chi phí áp dụng cho mỗi lần vận dụng năng lực, không hàm ý mọi hành động chiến đấu đều phải kích hoạt năng lực.
 - Giữ Module 35 ở trạng thái PROVISIONAL; không bổ sung CANON hoặc cơ chế chiến đấu mới.
+
+## v3.15 — 01/01/2027
+- Tác giả duyệt Module 35 ở cấp phạm vi và khung hồ sơ nguồn đại cương; đồng bộ trạng thái trong Module 35 và README. Các mô hình/chi tiết cụ thể vẫn PROVISIONAL/OPEN.
+- Không bổ sung CANON mới, không thay đổi cơ chế chiến đấu hoặc các nguyên tắc đã xác lập.
