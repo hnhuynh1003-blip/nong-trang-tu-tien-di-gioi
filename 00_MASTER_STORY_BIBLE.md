@@ -809,7 +809,11 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Khí vận có thể biến đổi tự nhiên theo quá trình vận hành và phát triển; đồng thời có thể bị tác động có chủ đích. Tác động gián tiếp qua hành động/phát triển và tác động trực tiếp bằng phương pháp đặc biệt đều được cho phép ở cấp định hướng.
 - Khí vận không quyết định tuyệt đối tương lai; không thay thế ý chí, lựa chọn, năng lực và nhân quả. Phương pháp, chủ thể, điều kiện, cái giá và giới hạn can thiệp vẫn OPEN.
 - Khí vận của thần linh gắn với sự tồn tại của chính thần linh: kể cả khi ngủ say, nếu khí vận của thần linh tiêu tan/hết đi thì thần linh cũng tiêu tan. Không mặc định ngủ say giúp thần linh tồn tại vĩnh viễn.
-- Tín ngưỡng, công đức, khí vận và nhân quả cần được phân biệt; quan hệ và cơ chế tương tác giữa chúng chưa được xác định đầy đủ. Công đức hiện chưa được xác nhận là nguồn sức mạnh tu luyện trực tiếp.
+- Tín ngưỡng, công đức, khí vận và nhân quả cần được phân biệt; chúng có thể liên hệ nhưng không đồng nhất và không tự động quy đổi cho nhau.
+- Công đức được đánh giá theo kết quả thực tế của hành động, không chỉ theo ý định, danh tiếng hoặc lời tuyên truyền. Hành động có ý tốt nhưng gây hậu quả xấu không mặc định tạo công đức.
+- Khả năng tiếp nhận/vận dụng công đức có thể khác nhau tùy bản chất và con đường tu hành của từng loại thực thể. Một số thần linh hoặc tiên nhân có thể trực tiếp sử dụng công đức theo phương thức riêng; những đối tượng khác có thể chỉ chịu ảnh hưởng gián tiếp hoặc không có khả năng chủ động vận dụng.
+- Công đức có thể được tích lũy lâu dài, nhưng khi dùng vào một số việc đặc biệt có thể tiêu hao một phần. Không mặc định mọi hình thức sử dụng đều tiêu hao hoặc mọi thực thể đều sử dụng giống nhau.
+- Chưa chốt công đức được chuyển hóa thành loại sức mạnh nào, điều kiện sử dụng, tỷ lệ tiêu hao, giới hạn hoặc khác biệt cụ thể giữa từng nhóm thực thể.
 - Các điểm trên là định hướng được tác giả xác nhận ở cấp nguyên tắc; không tự đặt đơn vị đo, con số, công thức hoặc cơ chế chi tiết.
  
 ### 12.6. Tài liệu phụ thuộc cần đồng bộ
