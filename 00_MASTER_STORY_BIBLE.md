@@ -498,7 +498,6 @@ Tài liệu nền tảng mới: [01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAF
 
 **Nguyên tắc:** Chỉ phát triển chi tiết bản đồ nhân tộc sau khi khung toàn thế giới được tác giả duyệt.
 
-
 ## 15. Cấu trúc toàn thế giới tiên hiệp–fantasy — bản nháp 0.1
 
 **Trạng thái: CANON — tác giả đã duyệt cấu trúc tổng thể ở cấp mô hình; các chi tiết địa lý cụ thể vẫn OPEN/PROVISIONAL.**
@@ -686,3 +685,23 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Phân biệt quy luật thế giới, cơ chế vận hành, ý thức thế giới, Thiên Đạo, bản nguyên, linh mạch và cách cư dân diễn giải “thiên ý”.
 - Liên hệ giả thuyết nữ chính và Thần Vận Mệnh được nuôi dưỡng qua các nhánh linh mạch riêng vẫn PROVISIONAL; không chốt nguồn gốc, cấu trúc hay quyền năng của họ.
 - Tài liệu: `01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md`.
+
+## Module 24 — Thiên Đạo, thần linh và sự hình thành ma khí (PROVISIONAL)
+- Mở rộng Module 24 theo hướng thần linh được Thiên Đạo diễn sinh qua ý chí và năng lượng, hình thành thần thể, không có linh hồn theo cấu trúc sinh mệnh thông thường và mang sứ mệnh riêng.
+- Linh mạch được giả thuyết là cấu trúc hội tụ/dẫn truyền/nuôi dưỡng năng lượng trong quá trình hình thành thần linh.
+- Nữ chính là sinh mệnh nhân loại xuất hiện ngoài dự kiến tại linh mạch trong thời Sơ Khai, có thân thể nhân loại và linh hồn, không có sứ mệnh ban đầu; nàng tiếp tục ngủ say.
+- Khi Thiên Đạo cần một thực thể tái lập trật tự, ý chí được truyền qua linh mạch và vô tình đánh thức nữ chính. Nàng có ý thức riêng nhưng nhận thức ban đầu non trẻ, gần như trẻ thơ, nên làm theo chỉ dẫn đầu tiên mà nàng tiếp nhận; không phải bị điều khiển tuyệt đối.
+- Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng/ý chí Thiên Đạo; lần quay ngược thời gian đầu tiên có thể gây tổn thương và phân tách một phần linh hồn.
+- Cuộc chiến chư thần phát sinh từ khác biệt sứ mệnh, nhận thức, lợi ích và tham vọng. Một số thần linh tự đọa thành Ma Thần; không phải mọi Ma Thần đều do ngoại lực điều khiển.
+- Bổ sung giả thuyết thực thể ngoài thế giới xâm nhập qua những vết tích chiến tranh thần linh; ma khí có thể hình thành từ tương tác giữa năng lượng ngoại lai và năng lượng bản địa.
+- Phân biệt Ma Thần tự đọa, Ma tộc thích nghi với ma khí và sinh vật bị tha hóa. Ma khí có thể làm tăng hung tính ở một số điều kiện nhưng không quyết định đạo đức của mọi cá thể.
+- Vũ trụ đa thế giới, bản chất thực thể ngoài giới và nguồn gốc chi tiết ma khí vẫn PROVISIONAL/OPEN. Hệ thống nông nghiệp tiếp tục là thế lực độc lập, chưa xác định mục đích tối hậu.
+- Tài liệu: 01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md.
+
+## Module 25 — Vận mệnh, nhân quả và thời gian (PROVISIONAL)
+- Tạo khung phân biệt vận mệnh, nhân quả, thời gian, dòng sự kiện, nhánh thời gian, tiên đoán và can thiệp vận mệnh.
+- Giữ vận mệnh không mặc định là kịch bản tuyệt đối; năng lực của Thần Vận Mệnh có giới hạn nhận thức và chỉ tác động các mắt xích hắn tiếp cận/nhận biết được.
+- Đưa ra bộ điều kiện kiểm tra cho quay ngược thời gian: chủ thể, phạm vi, mốc quay về, đối tượng được giữ lại/thay đổi, chi phí, dấu vết và giới hạn.
+- Liên hệ hai lần quay ngược thời gian trong giả thuyết ba kiếp: lần đầu do nữ chính, lần hai do Thần Vận Mệnh; chưa chốt cơ chế nhánh thời gian, phạm vi hoặc mốc.
+- Tách tính liên tục bản thể khỏi ký ức, thân thể, linh hồn và sức mạnh; không mặc định các thành phần phục hồi đồng thời.
+- Tài liệu: 01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md.
