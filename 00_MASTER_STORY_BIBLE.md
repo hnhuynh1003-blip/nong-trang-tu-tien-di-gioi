@@ -889,3 +889,12 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 - Phân định Module 35 với Module 34 (tiến giai), Module 36 (pháp bảo/vũ khí/trang bị), Module 37 (thần thông/cấm thuật), Module 38 (so sánh năng lực liên chủng tộc) và Module 48 (tổ chức quân sự/an ninh).
 - Không tạo danh mục chiêu thức, bảng xếp hạng chủng tộc, quy đổi cảnh giới hoặc cơ chế năng lực đặc thù. Các mô hình và ví dụ vẫn PROVISIONAL/OPEN; không phát sinh CANON mới.
 - Tài liệu: `01_WORLD/35_COMBAT_AND_ABILITY_MECHANICS_DRAFT_0.1.md`.
+
+## Module 36 — Pháp bảo, vũ khí và trang bị (PROVISIONAL — khung hồ sơ nguồn đại cương đã được tác giả duyệt)
+
+- Tác giả đã duyệt phạm vi và cấu trúc hồ sơ nguồn đại cương Module 36 Draft 0.2; các mô hình, ví dụ và chi tiết cụ thể vẫn PROVISIONAL/OPEN, không tự động trở thành CANON.
+- Module 36 bao quát phân loại vật phẩm theo chức năng; cấu tạo, vật liệu, nguồn gốc, công năng, tương thích, phẩm cấp/chất lượng, chi phí, giới hạn chịu tải, rủi ro, chế tạo, bảo dưỡng, vòng đời, sở hữu và lưu thông.
+- Phân định Module 36 với Module 21 (nghề chế tác), Module 28 (quy định pháp lý và trách nhiệm), Module 31 (tri thức/nội dung thông tin), Module 32 (mạng lưới giao thông/truyền tin), Module 35 (vận dụng năng lực chiến đấu), Module 37 (năng lực đặc thù), Module 41 (quy trình sản xuất) và Module 48 (quản lý trang bị trong lực lượng).
+- Vật phẩm hỗ trợ hoặc mô phỏng một phần hiệu ứng không đồng nghĩa sở hữu năng lực gốc; vật phẩm riêng lẻ được phân biệt với trận pháp cố định, công trình tích hợp và sinh vật được huấn luyện.
+- Không tạo danh mục pháp bảo, bảng phẩm cấp phổ quát hoặc cơ chế vật phẩm đặc thù; không phát sinh CANON mới.
+- Tài liệu: `01_WORLD/36_ARTIFACTS_WEAPONS_AND_EQUIPMENT_DRAFT_0.1.md`.
