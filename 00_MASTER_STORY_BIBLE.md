@@ -497,7 +497,6 @@ Tài liệu nền tảng mới: [01_WORLD/06_GLOBAL_FANTASY_WORLD_GEOGRAPHY_DRAF
 - Bản đồ nhân tộc A–D và mạng lưới giao thương cũ được tạm giữ ở trạng thái tư liệu tham khảo; chưa dùng làm cấu trúc địa lý mặc định.
 
 **Nguyên tắc:** Chỉ phát triển chi tiết bản đồ nhân tộc sau khi khung toàn thế giới được tác giả duyệt.
-
 ## 15. Cấu trúc toàn thế giới tiên hiệp–fantasy — bản nháp 0.1
 
 **Trạng thái: CANON — tác giả đã duyệt cấu trúc tổng thể ở cấp mô hình; các chi tiết địa lý cụ thể vẫn OPEN/PROVISIONAL.**
@@ -697,7 +696,6 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Phân biệt Ma Thần tự đọa, Ma tộc thích nghi với ma khí và sinh vật bị tha hóa. Ma khí có thể làm tăng hung tính ở một số điều kiện nhưng không quyết định đạo đức của mọi cá thể.
 - Vũ trụ đa thế giới, bản chất thực thể ngoài giới và nguồn gốc chi tiết ma khí vẫn PROVISIONAL/OPEN. Hệ thống nông nghiệp tiếp tục là thế lực độc lập, chưa xác định mục đích tối hậu.
 - Tài liệu: 01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md.
-
 ## Module 25 — Vận mệnh, nhân quả và thời gian (PROVISIONAL)
 - Tạo khung phân biệt vận mệnh, nhân quả, thời gian, dòng sự kiện, nhánh thời gian, tiên đoán và can thiệp vận mệnh.
 - Giữ vận mệnh không mặc định là kịch bản tuyệt đối; năng lực của Thần Vận Mệnh có giới hạn nhận thức và chỉ tác động các mắt xích hắn tiếp cận/nhận biết được.
@@ -705,3 +703,13 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Liên hệ hai lần quay ngược thời gian trong giả thuyết ba kiếp: lần đầu do nữ chính, lần hai do Thần Vận Mệnh; chưa chốt cơ chế nhánh thời gian, phạm vi hoặc mốc.
 - Tách tính liên tục bản thể khỏi ký ức, thân thể, linh hồn và sức mạnh; không mặc định các thành phần phục hồi đồng thời.
 - Tài liệu: 01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md.
+
+## Module 26 — Tuần hoàn năng lượng thế giới, linh mạch và ma khí (PROVISIONAL)
+- Tạo khung tuần hoàn năng lượng gồm phát sinh/cung cấp, lưu chuyển, tích tụ, tiếp nhận, chuyển hóa/sử dụng và phân tán/hoàn trả/suy thoái.
+- Phân biệt nguồn năng lượng, dạng năng lượng, linh mạch, linh khí, năng lượng ngoại lai, ma khí, bản nguyên và năng lượng dự trữ.
+- Phát triển vai trò linh mạch trong dẫn truyền/phân phối năng lượng, nuôi dưỡng sinh thái và quá trình hình thành thần linh thời Sơ Khai; ghi nhận các trạng thái ổn định, suy yếu, tắc nghẽn, tổn thương và nhiễu loạn.
+- Đề xuất giả thuyết ma khí hình thành từ tương tác giữa năng lượng ngoại lai và cấu trúc năng lượng bản địa; đưa ra ba mô hình cạnh tranh: hỗn hợp trực tiếp, biến đổi xúc tác và tha hóa cấu trúc.
+- Phân biệt Ma tộc thích nghi, Ma Thần tự đọa, sinh vật bị tha hóa và sinh vật thích nghi với môi trường ma khí; không đồng nhất ma khí với tà ác.
+- Bổ sung khung tác động của ma khí lên sinh vật, sinh thái, nông nghiệp, tài nguyên, kinh tế và quản lý rủi ro.
+- Toàn bộ cơ chế, mô hình và phân loại trong Module 26 vẫn PROVISIONAL/OPEN.
+- Tài liệu: 01_WORLD/26_WORLD_ENERGY_CIRCULATION_DRAFT_0.1.md.
