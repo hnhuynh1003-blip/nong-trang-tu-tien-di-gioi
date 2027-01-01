@@ -704,7 +704,7 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Nữ chính có ý thức riêng nhưng nhận thức ban đầu non trẻ, gần như trẻ thơ; nàng có xu hướng làm theo chỉ dẫn đầu tiên tiếp nhận do thiếu trải nghiệm, không phải bị điều khiển tuyệt đối.
 - Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng/ý chí được truyền qua linh mạch; lần quay ngược thời gian đầu tiên gây tổn thương nghiêm trọng và có liên hệ với việc phân tách một phần linh hồn.
 - Cuộc chiến chư thần phát sinh từ khác biệt sứ mệnh, nhận thức, lợi ích và tham vọng. Một số thần linh tự đọa thành Ma Thần; không phải mọi Ma Thần đều do ngoại lực điều khiển.
-- Bổ sung giả thuyết thực thể ngoài thế giới xâm nhập qua những vết tích chiến tranh thần linh; ma khí có thể hình thành từ tương tác giữa năng lượng ngoại lai và năng lượng bản địa.
+- Bổ sung giả thuyết thực thể ngoài thế giới xâm nhập qua những vết tích chiến tranh thần linh; tương tác giữa năng lượng ngoại lai và năng lượng bản địa vẫn là một khả năng cần nghiên cứu, không phải nguồn gốc duy nhất đã xác nhận của ma khí.
 - Phân biệt Ma Thần tự đọa, Ma tộc thích nghi với ma khí và sinh vật bị tha hóa. Ma khí có thể làm tăng hung tính ở một số điều kiện nhưng không quyết định đạo đức của mọi cá thể.
 - Vũ trụ đa thế giới, bản chất thực thể ngoài giới và nguồn gốc chi tiết ma khí vẫn PROVISIONAL/OPEN. Hệ thống nông nghiệp tiếp tục là thế lực độc lập, chưa xác định mục đích tối hậu.
 - Tài liệu: 01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md.
@@ -717,13 +717,12 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Tài liệu: 01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md.
 
 ## Module 26 — Tuần hoàn năng lượng thế giới, linh mạch và ma khí (PROVISIONAL)
-- Tạo khung tuần hoàn năng lượng gồm phát sinh/cung cấp, lưu chuyển, tích tụ, tiếp nhận, chuyển hóa/sử dụng và phân tán/hoàn trả/suy thoái.
-- Phân biệt nguồn năng lượng, dạng năng lượng, linh mạch, linh khí, năng lượng ngoại lai, ma khí, bản nguyên và năng lượng dự trữ.
-- Phát triển vai trò linh mạch trong dẫn truyền/phân phối năng lượng, nuôi dưỡng sinh thái và quá trình hình thành thần linh thời Sơ Khai; ghi nhận các trạng thái ổn định, suy yếu, tắc nghẽn, tổn thương và nhiễu loạn.
-- Đề xuất giả thuyết ma khí hình thành từ tương tác giữa năng lượng ngoại lai và cấu trúc năng lượng bản địa; đưa ra ba mô hình cạnh tranh: hỗn hợp trực tiếp, biến đổi xúc tác và tha hóa cấu trúc.
-- Phân biệt Ma tộc thích nghi, Ma Thần tự đọa, sinh vật bị tha hóa và sinh vật thích nghi với môi trường ma khí; không đồng nhất ma khí với tà ác.
-- Bổ sung khung tác động của ma khí lên sinh vật, sinh thái, nông nghiệp, tài nguyên, kinh tế và quản lý rủi ro.
-- Toàn bộ cơ chế, mô hình và phân loại trong Module 26 vẫn PROVISIONAL/OPEN.
+- Ghi nhận linh mạch là nguồn năng lượng nguyên thủy; thời đại thần linh có linh khí dồi dào, thần linh sử dụng năng lượng linh mạch để duy trì thần thể và thi triển thần thông; năng lượng còn lại khi thần linh ngã xuống có thể hoàn trả về linh mạch.
+- Sau khi tiên nhân phát triển, hoạt động tu luyện tạo ra nhu cầu hấp thu và sử dụng linh khí; một bộ phận linh khí có thể biến đổi thành ma khí.
+- Ma khí có thể tồn tại độc lập, lưu thông, tích tụ và được sinh linh phù hợp sử dụng; ma khí có thể chuyển hóa trở lại thành linh khí, tự nhiên tương đối chậm hoặc nhanh hơn khi có điều kiện đặc biệt.
+- Nhu cầu sử dụng linh khí, quá trình biến đổi linh khí thành ma khí và chiến tranh Tiên giới – Ma giới kéo dài cùng góp phần làm thay đổi cân bằng năng lượng, khiến thế giới suy thoái. Thần Vận Mệnh thao túng xung đột nhưng không trực tiếp dẫn đi năng lượng hoàn trả về linh mạch.
+- Không đồng nhất ma khí với tà ác; giả thuyết năng lượng ngoại lai tương tác với năng lượng bản địa vẫn có thể được nghiên cứu nhưng chưa phải nguồn gốc duy nhất đã xác nhận.
+- Điều kiện, tốc độ, mức hao hụt và cơ chế vi mô của các quá trình chuyển hóa vẫn OPEN; không mở rộng thông số khi cốt truyện chưa cần.
 - Tài liệu: 01_WORLD/26_WORLD_ENERGY_CIRCULATION_DRAFT_0.1.md.
 
 ## Module 27 — Cấu trúc không gian, bí cảnh và di chuyển liên thế giới (PROVISIONAL)
