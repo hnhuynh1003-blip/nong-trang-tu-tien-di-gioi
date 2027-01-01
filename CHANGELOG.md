@@ -345,3 +345,11 @@
 - Làm rõ kiếp 2 và kiếp 3: cùng thân thể nhưng rơi vào ngủ say qua giai đoạn chiến đấu/tái lập thế giới trong các dòng thời gian liên quan; không mặc định nữ chính trực tiếp xuất hiện tại các sự kiện hoặc địa điểm chỉ được bảo lưu từ thời đại cũ.
 - Bổ sung nguyên tắc dị thường thời không: một số khu vực xa xôi có thể bị kẹt trong không gian–thời gian cũ; trạng thái phổ biến là thời gian bên trong vẫn tiếp diễn nhưng không đồng bộ với bên ngoài, còn đình trệ hoàn toàn là trường hợp đặc biệt. Khu vực linh mạch từng bảo tồn nữ chính là trường hợp đình trệ đặc biệt.
 - Đồng bộ Master Story Bible và Modules 24, 25, 26, 27, 13; giữ cơ chế thời gian chi tiết, quan hệ giữa các nhánh thời gian và cơ chế dẫn đi linh lực ở trạng thái OPEN khi chưa được xác nhận.
+
+
+## v2.16 — 01/01/2027
+- Tác giả duyệt các nguyên tắc nền tảng về tuần hoàn năng lượng: tiên nhân cần hấp thu linh khí để tu luyện; một bộ phận linh khí có thể biến đổi thành ma khí.
+- Xác nhận ma khí có thể tồn tại độc lập, lưu thông/tích tụ và được sinh linh phù hợp sử dụng; ma khí có thể chuyển hóa trở lại thành linh khí, tự nhiên tương đối chậm hoặc nhanh hơn khi có điều kiện đặc biệt.
+- Hiệu chỉnh nguyên nhân suy thoái năng lượng: nhu cầu sử dụng linh khí của tiên nhân, quá trình linh khí biến đổi thành ma khí và chiến tranh Tiên giới – Ma giới kéo dài cùng góp phần làm thay đổi cân bằng năng lượng. Loại bỏ khẳng định Thần Vận Mệnh trực tiếp dẫn đi năng lượng hoàn trả về linh mạch.
+- Giữ cơ chế, điều kiện, tốc độ, mức hao hụt và vai trò cụ thể của linh mạch/năng lượng ngoại lai ở trạng thái OPEN; duy trì phạm vi nghiên cứu vừa đủ phục vụ cốt truyện.
+- Đồng bộ Module 26 và Master Story Bible; không bổ sung thông số hoặc cơ chế vi mô chưa được duyệt.
