@@ -2,11 +2,11 @@
 ## Cơ chế tiến giai tu luyện
 
 **Mã:** MOD-034  
-**Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
-**Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chưa được tác giả duyệt  
+**Phiên bản:** Draft 0.2 — Hồ sơ nguồn đại cương đã rà soát  
+**Trạng thái:** PROVISIONAL — tác giả đã duyệt khung hồ sơ nguồn đại cương; các mô hình/chi tiết cụ thể vẫn PROVISIONAL hoặc OPEN  
 **Phạm vi:** Tiến trình phát triển năng lực tu luyện của cá thể thuộc các chủng tộc và truyền thống khác nhau  
 **Phụ thuộc:** World Bible 0.1; Module 20, 23, 24, 26  
-**Tài liệu liên quan:** Module 20 — Hệ thống tu luyện, linh căn và thể chất; Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới; Module 24 — Thiên Đạo và ý thức thế giới; Module 26 — Tuần hoàn năng lượng thế giới, linh mạch và ma khí; Module 35 — Chiến đấu và cơ chế năng lực (khi triển khai).
+**Tài liệu liên quan:** Module 20 — Hệ thống tu luyện, linh căn và thể chất; Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới; Module 24 — Thiên Đạo và ý thức thế giới; Module 26 — Tuần hoàn năng lượng thế giới, linh mạch và ma khí; Module 35 — Chiến đấu và cơ chế năng lực (khi triển khai); Module 36 — Pháp bảo, vũ khí và trang bị (dự kiến); Module 37 — Thần thông và cấm thuật (dự kiến); Module 43 — Y tế và sức khỏe cộng đồng (dự kiến).
 
 ---
 
@@ -18,7 +18,7 @@ Trọng tâm là cơ chế tiến triển, không phải xây dựng lại toàn
 
 Module này không:
 - Thiết lập một hệ cảnh giới phổ quát cho mọi chủng tộc.
-- Đặc tả toàn bộ năng lực chiến đấu, pháp thuật, thần thông hoặc mức sức mạnh ở từng cảnh giới; các nội dung đó thuộc Module 35 và Module 37.
+- Đặc tả toàn bộ năng lực chiến đấu, pháp thuật, thần thông hoặc mức sức mạnh ở từng cảnh giới; các nội dung đó thuộc Module 35 và Module 37 (dự kiến triển khai).
 - Xác lập phẩm cấp, công thức hoặc hiệu quả cố định của đan dược, pháp bảo và tài nguyên.
 - Đặt con số chung về thời gian tu luyện, lượng năng lượng, tỷ lệ đột phá hoặc tuổi thọ.
 - Giải thích thay cho Module 23–26 các quy luật nền tảng, bản chất Thiên Đạo hoặc tuần hoàn năng lượng thế giới.
@@ -48,16 +48,9 @@ Tiến triển có thể diễn ra mà không đổi cảnh giới. Ngược l�
 
 ### 2.2. Các chiều tiến triển có thể phân biệt
 
-- **Tích lũy:** tăng lượng năng lượng hoặc nguồn lực có thể huy động.
-- **Tinh luyện/chuyển hóa:** cải thiện chất lượng, độ tương thích hoặc hiệu quả sử dụng.
-- **Ổn định:** giảm dao động, thất thoát hoặc phản ứng ngoài ý muốn.
-- **Điều khiển:** vận dụng chính xác, linh hoạt và tiết kiệm hơn.
-- **Thích nghi:** cơ thể, linh hồn hoặc cấu trúc tương đương chịu được trạng thái vận hành mới.
-- **Nhận thức:** hiểu sâu hơn về công pháp, quy luật, bản thân hoặc con đường đang theo đuổi.
-- **Mở rộng năng lực:** tiếp cận phương thức vận dụng mới, nếu con đường đó cho phép.
-- **Phục hồi:** cải thiện khả năng khôi phục sau tiêu hao hoặc tổn thương trong giới hạn của cá thể.
+Module 20 §6.2 đã phân loại các chiều tiến bộ trong tu luyện. Module 34 kế thừa hệ phân loại đó, không lặp lại danh sách; trọng tâm ở đây là quan hệ giữa các chiều trong tiến trình tiến giai.
 
-Các chiều này có thể phát triển không đồng đều. Một cá thể có thể tích lũy tốt nhưng điều khiển kém; hiểu biết sâu nhưng cơ thể chưa đủ sức chịu tải; hoặc có năng lực bộc phát cao nhưng khó duy trì lâu dài.
+Các chiều tiến triển có thể phát triển không đồng đều. Một cá thể có thể tích lũy tốt nhưng điều khiển kém; hiểu biết sâu nhưng cơ thể chưa đủ sức chịu tải; hoặc có năng lực bộc phát cao nhưng khó duy trì lâu dài.
 
 ### 2.3. Phân biệt ba khái niệm
 
@@ -105,7 +98,7 @@ Tri thức sai lệch có thể khiến cá thể tu luyện chậm, đi lệch 
 
 Đột phá là quá trình chuyển từ trạng thái tu luyện hiện tại sang trạng thái mới. Tùy hệ thống, sự chuyển đổi có thể bao gồm thay đổi về cấu trúc, khả năng vận hành năng lượng, sức chịu tải, nhận thức hoặc quan hệ giữa các thành phần của cá thể.
 
-Không mặc định mọi đột phá đều tạo ra biến đổi hình thái rõ rệt, thiên tượng, dị tượng hoặc dấu hiệu có thể quan sát từ bên ngoài.
+Không mặc định mọi đột phá đều tạo ra biến đổi hình thái rõ rệt, thiên tượng, dị tượng hoặc dấu hiệu có thể quan sát từ bên ngoài. Tùy quy mô và tính chất chuyển đổi, một lần đột phá cũng có thể để lại dấu vết hoặc gây phản hồi cục bộ lên môi trường; điều này không phải hệ quả bắt buộc và không nhất thiết tạo thành dị tượng đáng kể.
 
 ### 4.2. Các giai đoạn tham chiếu
 
@@ -135,7 +128,7 @@ Hỗ trợ không thay thế hoàn toàn điều kiện của cá thể và khô
 
 ### 5.1. Khái niệm
 
-**Bình cảnh** là trạng thái tiến triển bị cản trở tại một điểm nhất định, khi phương thức hoặc điều kiện hiện tại không đủ để tiếp tục theo hướng đang theo đuổi. Bình cảnh không nhất thiết là một “bức tường” giống nhau đối với mọi người.
+**Bình cảnh** là trạng thái tiến triển bị cản trở tại một điểm nhất định, khi phương thức hoặc điều kiện hiện tại không đủ để tiếp tục theo hướng đang theo đuổi; trong ngữ cảnh này, thuật ngữ gần với **điểm nghẽn** được dùng tại Module 20 §6.3. Bình cảnh không nhất thiết là một “bức tường” giống nhau đối với mọi người.
 
 **Đình trệ** là tình trạng tiến triển chậm lại hoặc tạm ngừng; có thể do bình cảnh nhưng cũng có thể do thiếu tài nguyên, thiếu thời gian, tổn thương, lựa chọn cá nhân hoặc hoàn cảnh bên ngoài.
 
@@ -211,15 +204,11 @@ Một số con đường có thể nhấn mạnh:
 
 ### 7.2. Cảnh giới và cách gọi
 
-Một hệ thống có thể chia tiến trình thành cảnh giới, giai đoạn trưởng thành, cấp độ thức tỉnh hoặc các mốc khác. Tên gọi và tiêu chí có thể khác nhau giữa truyền thống.
-
-Không ép các hệ thống khác nhau vào một bảng quy đổi tuyệt đối. Nếu cần so sánh trong giao tiếp, chiến lược hoặc ngoại giao, chỉ nên dùng mức tương quan có ghi rõ giới hạn và sai số.
+Module 20 §7 đã trình bày nguyên tắc khác biệt giữa các hệ thống tu luyện và giới hạn của việc đối chiếu cảnh giới. Module 34 kế thừa nguyên tắc đó: tên gọi, tiêu chí và mốc tiến triển có thể khác nhau giữa các truyền thống; mọi phép so sánh chỉ mang tính tương quan, phải nêu rõ giới hạn và sai số, không tạo bảng quy đổi tuyệt đối.
 
 ### 7.3. Tuổi thọ và tốc độ tiến triển
 
-Tuổi thọ dài không mặc định đồng nghĩa tiến giai nhanh; tuổi thọ ngắn cũng không mặc định khiến cá thể dễ đột phá hơn. Tốc độ tiến triển có thể chịu ảnh hưởng của sinh học, phương pháp, tài nguyên, môi trường, kinh nghiệm và lựa chọn cá nhân.
-
-Không đặt một tốc độ tu luyện chuẩn cho mọi chủng tộc hoặc mọi cá thể.
+Như nguyên tắc tại Module 20 §7.1, tuổi thọ dài không mặc định đồng nghĩa tiến giai nhanh; tuổi thọ ngắn cũng không mặc định khiến cá thể dễ đột phá hơn. Tốc độ tiến triển còn phụ thuộc sinh học, phương pháp, tài nguyên, môi trường, kinh nghiệm và lựa chọn cá nhân; không đặt một tốc độ tu luyện chuẩn cho mọi chủng tộc hoặc cá thể.
 
 ## 8. Khai thác trong truyện và liên hệ nhân vật/nông trang
 
@@ -241,9 +230,9 @@ Module 34 có thể hỗ trợ:
 - **Module 24 — Thiên Đạo và ý thức thế giới:** chỉ liên quan khi tiến giai có tác động hoặc chịu tác động từ cơ chế thế giới/Thiên Đạo; không mặc định Thiên Đạo giám sát hay ban thưởng mọi lần đột phá.
 - **Module 26 — Tuần hoàn năng lượng thế giới:** cung cấp nguồn, dạng, lưu chuyển và điều kiện môi trường năng lượng. Module 34 không xây dựng lại chu trình năng lượng.
 - **Module 35 — Chiến đấu và cơ chế năng lực:** phụ trách cách năng lực được sử dụng trong chiến đấu, hiệu quả, khắc chế và chiến thuật. Cảnh giới trong Module 34 không tự động quy đổi thành kết quả chiến đấu.
-- **Module 36 — Pháp bảo, vũ khí và trang bị:** có thể cung cấp phương tiện hỗ trợ, nhưng cơ chế chế tạo/phẩm cấp/chi phí thuộc module đó.
-- **Module 37 — Thần thông và cấm thuật:** xử lý năng lực đặc thù và giới hạn riêng; không gộp mọi thần thông vào tiến giai thông thường.
-- **Module 43 — Y tế và sức khỏe cộng đồng:** có thể liên quan phục hồi, chăm sóc và hậu quả sức khỏe ở góc độ hệ thống; điều trị chuyên biệt cho tu sĩ cần phân định theo phạm vi sau này.
+- **Module 36 — Pháp bảo, vũ khí và trang bị (dự kiến):** có thể cung cấp phương tiện hỗ trợ, nhưng cơ chế chế tạo/phẩm cấp/chi phí thuộc module đó.
+- **Module 37 — Thần thông và cấm thuật (dự kiến):** xử lý năng lực đặc thù và giới hạn riêng; không gộp mọi thần thông vào tiến giai thông thường.
+- **Module 43 — Y tế và sức khỏe cộng đồng (dự kiến):** có thể liên quan phục hồi, chăm sóc và hậu quả sức khỏe ở góc độ hệ thống; điều trị chuyên biệt cho tu sĩ cần phân định theo phạm vi sau này.
 
 ## 10. Các vấn đề OPEN
 
@@ -267,6 +256,6 @@ Module 34 có thể hỗ trợ:
 - Không áp đặt một quy trình đột phá hay hệ cảnh giới phổ quát cho mọi chủng tộc.
 - Các nhóm điều kiện và kết quả nêu trong module là khả năng tham chiếu, không phải quy tắc bắt buộc trong mọi trường hợp.
 - Chưa xác lập thông số, thời gian, tỷ lệ thành công, phẩm cấp tài nguyên hoặc cơ chế vi mô.
-- Nội dung Module 34 vẫn PROVISIONAL/OPEN cho đến khi tác giả phản biện và duyệt.
+- Tác giả đã duyệt khung hồ sơ nguồn đại cương sau rà soát Draft 0.2; các mô hình, ví dụ và chi tiết cụ thể tiếp tục PROVISIONAL/OPEN. Không phát sinh CANON mới.
 
 **Trạng thái cuối:** PROVISIONAL — chờ tác giả phản biện và duyệt.
