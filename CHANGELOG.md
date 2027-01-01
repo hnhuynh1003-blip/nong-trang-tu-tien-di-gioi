@@ -290,3 +290,13 @@
 - Định hướng tham khảo có chọn lọc các mô-típ từ tiên hiệp, fantasy, truyện nông trang và mô hình xã hội lịch sử; không sao chép cấu trúc đặc thù của tác phẩm khác.
 - Liên kết Module 29 với Module 28 và tuyến nông trang; giữ cư dân và cộng đồng có mục tiêu, lợi ích, sinh kế độc lập với nữ chính.
 - Cập nhật Master Story Bible và README. Module 29 giữ trạng thái PROVISIONAL; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc giáo dục phổ quát.
+
+
+## v2.8 — 01/01/2027
+- Ghi nhận hiệu chỉnh nền tảng về Thiên Đạo, thần linh cổ đại, tiên nhân, Thiên Đình và giới hạn của Thần Vận Mệnh trong Module 24.
+- Hiệu chỉnh Module 25: ba kiếp là ba dòng thời gian/giai đoạn của cùng một thân thể; làm rõ khác biệt giữa mất một phần hồn ở kiếp 2 và liên kết linh hồn–thân thể suy yếu ở kiếp 3 sau khoảng 30 năm tại Địa Cầu. Loại bỏ việc mặc định ba kiếp là ba thân thể hoặc chốt sẵn mô hình nhánh thời gian.
+- Bổ sung Module 26 về linh mạch dư thừa thời đại thần linh, việc thần linh dùng năng lượng linh mạch duy trì thần thể/thi triển thần thông, năng lượng còn lại có thể hoàn trả linh mạch sau Chư Thần Chiến và sự khác biệt môi trường năng lượng giữa cổ đại với hiện tại.
+- Bổ sung Module 12 về hai cộng đồng ở Nhân giới và Ma giới duy trì thờ phụng nữ chính kiếp 1 qua nhiều thế hệ.
+- Bổ sung Module 13 về mốc lịch sử, sáu thời đại, tầng di sản khảo cổ, bảo tàng/thư khố, bí cảnh và yêu cầu phân biệt dị thường thời gian với nhánh lịch sử.
+- Đồng bộ liên kết Module 20, 27, 28 và 29 về tu luyện qua thời đại, di tích/bí cảnh, quản trị di sản và vai trò xã hội.
+- Bổ sung mục Module 30 vào README như module kế hoạch tiếp theo; chưa tạo nội dung Module 30 và chưa chuyển các cơ chế còn OPEN/PROVISIONAL thành CANON.
