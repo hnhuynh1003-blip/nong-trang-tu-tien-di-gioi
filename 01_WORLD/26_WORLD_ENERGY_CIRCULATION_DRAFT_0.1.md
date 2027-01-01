@@ -9,7 +9,7 @@
 
 ## 0. Mục đích và ranh giới
 
-Module 26 nghiên cứu nguồn gốc, lưu chuyển, tích tụ, chuyển hóa, suy thoái và tương tác của các dạng năng lượng trong thế giới. Trọng tâm hiện tại là linh khí, linh mạch, năng lượng ngoại lai và giả thuyết hình thành ma khí.
+Module 26 ghi nhận ở mức nguyên tắc nguồn gốc, lưu chuyển, tích tụ, chuyển hóa và biến đổi của năng lượng thế giới. Trọng tâm là linh khí, linh mạch, ma khí và sự thay đổi môi trường năng lượng qua các thời đại; không đi sâu vào thông số hoặc cơ chế vi mô khi cốt truyện chưa cần.
 
 Tài liệu kế thừa:
 - Module 23: điều kiện tương tác, chuyển hóa/cân đối, tích lũy/ngưỡng, giới hạn/sức chịu tải, nhân quả/dấu vết và cân bằng sinh thái.
@@ -113,37 +113,22 @@ Theo giả thuyết Module 24:
 
 Chưa xác định thực thể bên ngoài là một cá thể, một loài, một thần thú vũ trụ hay dạng sinh mệnh phân tán; cũng chưa xác định năng lượng ngoại lai có ý thức hay không.
 
-## 7. Giả thuyết hình thành ma khí
+## 7. Ma khí và quan hệ chuyển hóa với linh khí
 
-### 7.1. Mô hình tương tác
+### 7.1. Nguyên tắc đã xác nhận
+- Một bộ phận linh khí có thể biến đổi thành ma khí.
+- Sau khi hình thành, ma khí có thể tồn tại độc lập, lưu thông, tích tụ và được sinh linh phù hợp tiếp nhận/sử dụng.
+- Ma khí có thể chuyển hóa trở lại thành linh khí.
+- Quá trình chuyển hóa ngược có thể diễn ra tự nhiên nhưng tương đối chậm; những điều kiện đặc biệt có thể thúc đẩy quá trình này.
+- Linh khí và ma khí là hai dạng năng lượng có đặc tính khác nhau, không đồng nhất với đạo đức. Ma khí không mặc định là tà ác hoặc ô nhiễm.
 
-Hướng nghiên cứu hiện tại:
-1. Năng lượng ngoại lai xâm nhập qua điểm yếu của thế giới.
-2. Nó tiếp xúc với linh khí, linh mạch hoặc các cấu trúc năng lượng bản địa.
-3. Tương tác kéo dài làm xuất hiện trạng thái năng lượng mới.
-4. Trạng thái mới dần ổn định trong một số môi trường và được gọi là ma khí.
-5. Ma khí có thể tiếp tục lan truyền, tích tụ hoặc được sinh vật thích nghi tiếp nhận.
+### 7.2. Phạm vi chưa xác định
+- Điều kiện cụ thể khiến linh khí biến đổi thành ma khí.
+- Điều kiện đặc biệt giúp ma khí chuyển hóa ngược nhanh hơn.
+- Mức độ hao hụt hoặc thay đổi trong quá trình chuyển hóa.
+- Vai trò cụ thể của linh mạch và các yếu tố ngoại lai trong quá trình hình thành/biến đổi ma khí.
 
-Ma khí theo mô hình này không hoàn toàn là năng lượng ngoại lai và cũng không phải linh khí thông thường. Nó là sản phẩm tương tác.
-
-### 7.2. Các điều kiện cần kiểm tra
-
-- Nguồn và lượng năng lượng ngoại lai.
-- Tình trạng tổn thương hoặc tính thấm của linh mạch/kết cấu thế giới.
-- Đặc tính của linh khí và môi trường bản địa.
-- Thời gian tương tác.
-- Khả năng ổn định hoặc phân tán sản phẩm mới.
-- Điều kiện khiến ma khí tiếp tục tồn tại sau khi điểm xâm nhập bị đóng.
-
-### 7.3. Các mô hình cạnh tranh
-
-| Mô hình | Giả thuyết | Hệ quả cần kiểm tra |
-|---|---|---|
-| A — Hỗn hợp trực tiếp | Năng lượng ngoại lai kết hợp với linh khí để tạo ma khí | Ma khí có thể cần cả hai nguồn hiện diện |
-| B — Biến đổi xúc tác | Năng lượng ngoại lai làm linh khí biến đổi, sau đó trạng thái mới tự duy trì một phần | Ma khí có thể tiếp tục tồn tại khi nguồn xâm nhập giảm |
-| C — Tha hóa cấu trúc | Năng lượng ngoại lai biến đổi linh mạch/môi trường, khiến chúng phát sinh ma khí | Ma khí có thể hình thành theo vùng và gắn với tổn thương cấu trúc |
-
-Các mô hình trên có thể được kiểm tra kết hợp, nhưng chưa chọn mô hình cuối cùng.
+Giả thuyết năng lượng ngoại lai tương tác với năng lượng bản địa vẫn có thể được nghiên cứu như một yếu tố hoặc một trường hợp hình thành, nhưng chưa được xác nhận là nguồn gốc duy nhất của ma khí.
 
 ## 8. Tác động của ma khí lên sinh vật
 
@@ -205,18 +190,12 @@ Không mặc định ma khí luôn làm cây chết hoặc luôn tạo ra cây m
 - Kiểm tra thức ăn và sức khỏe linh thú.
 - Không đưa giống biến dị vào hệ sinh thái mới nếu chưa đánh giá nguy cơ phát tán.
 
-## 12. Hướng nghiên cứu về chuyển hóa và cân bằng
+## 12. Chuyển hóa và cân bằng năng lượng
 
-Các câu hỏi chưa giải quyết:
-- Linh khí có thể chuyển thành ma khí trong điều kiện nào?
-- Ma khí có thể được chuyển hóa trở lại linh khí hay không?
-- Sinh vật có thể đồng thời sử dụng linh khí và ma khí không?
-- Có dạng năng lượng trung gian hoặc trạng thái cân bằng không?
-- Việc thanh lọc có loại bỏ năng lượng ngoại lai, sửa cấu trúc bị biến đổi hay chỉ làm giảm nồng độ?
-- Ma khí đã ổn định trong sinh vật có thể là một phần sinh lý của chúng không?
-- Ma khí có thể tồn tại độc lập với thực thể bên ngoài sau khi đã hình thành không?
+Ở cấp nguyên tắc, linh khí và ma khí có thể chuyển hóa hai chiều. Ma khí có thể tồn tại độc lập sau khi hình thành; quá trình tự nhiên chuyển ma khí trở lại linh khí diễn ra tương đối chậm, còn điều kiện đặc biệt có thể thúc đẩy quá trình này.
 
-Không mặc định thanh lọc là giải pháp duy nhất; có thể cần phân biệt loại bỏ nguồn gây hại, điều chỉnh môi trường và hỗ trợ sinh vật thích nghi.
+Các chi tiết về điều kiện, tốc độ, mức hao hụt và vai trò của linh mạch vẫn OPEN. Không mặc định tổng năng lượng được bảo toàn hoàn toàn hoặc mọi quá trình chuyển hóa đều có tỷ lệ 1:1.
+
 
 ## 13. Tài nguyên, kinh tế và quản lý rủi ro
 
@@ -253,9 +232,9 @@ Khi viết một địa điểm hoặc sinh vật chịu ảnh hưởng năng l�
 - Nguồn gốc và bản chất khách quan của linh khí là gì?
 - Linh mạch được hình thành theo quy luật nào và có thể tự phục hồi không?
 - Có bao nhiêu loại năng lượng bản địa ngoài linh khí?
-- Thực thể bên ngoài phát tán năng lượng qua cơ chế nào?
-- Ma khí hình thành theo mô hình A, B, C hay một tổ hợp?
-- Ma khí có thể tự duy trì sau khi điểm xâm nhập bị đóng không?
+- Điều kiện cụ thể nào khiến linh khí biến đổi thành ma khí?
+- Những điều kiện đặc biệt nào có thể thúc đẩy ma khí chuyển hóa trở lại linh khí?
+- Vai trò của linh mạch và năng lượng ngoại lai trong các quá trình này là gì?
 - Khả năng thích nghi với ma khí được di truyền, rèn luyện hay cả hai?
 - Điều kiện nào khiến tha hóa không thể đảo ngược?
 - Ma tộc có nguồn gốc hoàn toàn từ sinh vật thích nghi, hay còn có nhánh nguồn gốc khác?
@@ -277,16 +256,19 @@ Khi viết một địa điểm hoặc sinh vật chịu ảnh hưởng năng l�
 - Môi trường năng lượng dồi dào góp phần tạo điều kiện cho quy mô phát triển mạnh mẽ của văn minh thần linh. Tuy nhiên, không nên giải thích toàn bộ ưu thế cổ đại chỉ bằng lượng năng lượng; tri thức, cấu trúc thần thể, sinh thái và cơ sở hạ tầng cũng cần được khảo sát.
 
 ### A.2. Sau Chư Thần Chiến
-- Phần lớn thần linh cổ đại ngã xuống trong Chư Thần Chiến.
-- Năng lượng còn lại từ thần linh ngã xuống có thể hoàn trả về linh mạch. Việc hoàn trả không đồng nghĩa linh mạch lập tức phục hồi trạng thái dư thừa nguyên thủy.
-- Sau khi nữ chính cùng Thần Vận Mệnh tái lập thế giới và diễn sinh Tiên giới, Ma giới, Thần Vận Mệnh thao túng hai giới giao chiến. Nguồn linh lực vừa hoàn trả về linh mạch lại bị dẫn đi trong quá trình xung đột, góp phần khiến thế giới suy thoái. Cơ chế dẫn đi, chủ thể trung gian và tỷ lệ thất thoát vẫn OPEN.
-- Cần nghiên cứu riêng tỷ lệ hoàn trả, thất thoát, biến đổi, phân tán, tích tụ và khả năng tái sử dụng; chưa tự đặt con số hoặc cơ chế cụ thể.
-- Sự kiện thần linh ngã xuống và sự biến đổi của linh mạch là hai quá trình có liên hệ nhưng không được giản lược thành “toàn bộ năng lượng thần linh trở lại nguyên vẹn”.
+- Phần lớn thần linh cổ đại ngã xuống trong Chư Thần Chiến; năng lượng còn lại có thể hoàn trả về linh mạch. Việc hoàn trả không đồng nghĩa linh mạch lập tức phục hồi trạng thái dư thừa nguyên thủy.
+- Sau khi nữ chính cùng Thần Vận Mệnh tái lập thế giới và diễn sinh Tiên giới, Ma giới, tiên nhân dần phát triển con đường tu luyện và cần hấp thu linh khí.
+- Một bộ phận linh khí có thể biến đổi thành ma khí. Ma khí sau khi hình thành có thể tồn tại độc lập; nó cũng có thể chuyển hóa trở lại thành linh khí, tự nhiên tương đối chậm hoặc nhanh hơn khi có điều kiện đặc biệt.
+- Nhu cầu sử dụng linh khí của tiên nhân, quá trình biến đổi linh khí thành ma khí và chiến tranh Tiên giới – Ma giới kéo dài cùng góp phần làm thay đổi cân bằng năng lượng, khiến thế giới suy thoái.
+- Thần Vận Mệnh thao túng xung đột Tiên – Ma, góp phần kéo dài chiến tranh và làm trầm trọng tình trạng suy thoái; không khẳng định hắn trực tiếp dẫn đi năng lượng đã hoàn trả về linh mạch.
+- Không cần xác định tỷ lệ tiêu thụ, chuyển hóa, hoàn trả hoặc thất thoát khi cốt truyện chưa cần; không mặc định mọi năng lượng sau tu luyện đều biến mất.
 
 ### A.3. Thời đại tiên nhân và hiện tại
-- Tiên nhân phát triển trên nền môi trường năng lượng đã khác thời đại thần linh. Tiên giới/Thiên Đình dần hình thành; xung đột kéo dài giữa Tiên giới và Ma giới góp phần làm biến đổi cấu trúc liên kết Lục giới và nguồn lực.
-- Thời đại nguyên tác vẫn có linh khí và điều kiện tu luyện đáng kể, nhưng không đạt mức dư thừa và quy mô phát triển của thời đại thần linh cổ đại.
-- Văn minh tu luyện hiện tại có thể phát triển kỹ thuật thích nghi, khai thác di sản, trận pháp, đan dược và phương thức quản lý tài nguyên mới. Không mặc định mọi lĩnh vực hiện tại đều kém hơn cổ đại.
+- Tiên nhân phát triển trên nền môi trường năng lượng đã khác thời đại thần linh; hoạt động tu luyện tạo ra nhu cầu hấp thu và sử dụng linh khí.
+- Một bộ phận linh khí biến đổi thành ma khí; ma khí có thể chuyển hóa ngược thành linh khí nhưng quá trình tự nhiên tương đối chậm, có thể được thúc đẩy bởi điều kiện đặc biệt.
+- Tiên giới/Thiên Đình dần hình thành; xung đột kéo dài giữa Tiên giới và Ma giới góp phần làm biến đổi cấu trúc liên kết Lục giới và cân bằng năng lượng.
+- Thời đại nguyên tác vẫn có linh khí và điều kiện tu luyện đáng kể, nhưng không còn mức dư thừa như thời đại thần linh cổ đại.
+- Văn minh tu luyện hiện tại có thể phát triển phương thức thích nghi, khai thác di sản và quản lý tài nguyên mới. Không mặc định mọi lĩnh vực hiện tại đều kém hơn cổ đại.
 
 ### A.4. Hệ quả đối với Module 30 và di sản
 - Sức mạnh tín ngưỡng phải được phân biệt với linh khí/linh lực thông thường. Quan hệ giữa tín ngưỡng và linh mạch cần được nghiên cứu, không mặc định tín ngưỡng chỉ là một dạng linh khí.
