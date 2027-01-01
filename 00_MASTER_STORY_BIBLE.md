@@ -881,8 +881,9 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 - Chưa xác lập thông số, thời gian, tỷ lệ thành công, phẩm cấp tài nguyên hoặc cơ chế vi mô; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN, không phát sinh CANON mới.
 - Tài liệu: `01_WORLD/34_CULTIVATION_ADVANCEMENT_MECHANICS_DRAFT_0.1.md`.
 
-## Module 35 — Cơ chế chiến đấu và vận dụng năng lực (PROVISIONAL)
+## Module 35 — Cơ chế chiến đấu và vận dụng năng lực (PROVISIONAL — khung hồ sơ nguồn đại cương đã được tác giả duyệt)
 
+- Tác giả đã duyệt phạm vi và cấu trúc hồ sơ nguồn đại cương; các mô hình, ví dụ và chi tiết cụ thể vẫn PROVISIONAL/OPEN, không tự động trở thành CANON.
 - Module 35 Draft 0.1 thiết lập khung phân tích về mục tiêu chiến đấu, vận dụng năng lực, công–thủ, khắc chế, khoảng cách/thời điểm, môi trường, nguồn lực, phối hợp và hậu quả.
 - Kết quả thực chiến không được quyết định chỉ bởi cảnh giới hoặc một chỉ số sức mạnh; thông tin, kỹ năng, điều kiện, chuẩn bị, môi trường và lựa chọn đều có thể ảnh hưởng.
 - Phân định Module 35 với Module 34 (tiến giai), Module 36 (pháp bảo/vũ khí/trang bị), Module 37 (thần thông/cấm thuật), Module 38 (so sánh năng lực liên chủng tộc) và Module 48 (tổ chức quân sự/an ninh).
