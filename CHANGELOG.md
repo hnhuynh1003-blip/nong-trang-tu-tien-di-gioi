@@ -428,3 +428,9 @@
 ## v3.15 — 01/01/2027
 - Tác giả duyệt Module 35 ở cấp phạm vi và khung hồ sơ nguồn đại cương; đồng bộ trạng thái trong Module 35 và README. Các mô hình/chi tiết cụ thể vẫn PROVISIONAL/OPEN.
 - Không bổ sung CANON mới, không thay đổi cơ chế chiến đấu hoặc các nguyên tắc đã xác lập.
+
+## v3.16 — 01/01/2027
+- Tác giả duyệt Module 36 ở cấp phạm vi và khung hồ sơ nguồn đại cương; hoàn thiện Draft 0.2, giữ nguyên cấu trúc §0–§12 và trạng thái PROVISIONAL cho các mô hình/chi tiết cụ thể.
+- Bổ sung Module 28 vào tài liệu liên quan; làm rõ ranh giới vật phẩm với quy định pháp lý, nội dung tri thức/truyền tin, năng lực đặc thù, trận pháp cố định, công trình tích hợp và sinh vật được huấn luyện.
+- Làm rõ Module 36 tập trung vào vật phẩm/thiết bị cụ thể; Module 31 phụ trách nội dung thông tin, Module 32 phụ trách mạng lưới/dịch vụ liên lạc và vận chuyển; Module 37 phụ trách năng lực đặc thù của chủ thể.
+- Cập nhật README và Master Story Bible. Không tạo danh mục pháp bảo, bảng phẩm cấp phổ quát hoặc CANON mới.
