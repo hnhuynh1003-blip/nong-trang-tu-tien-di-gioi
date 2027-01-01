@@ -477,3 +477,15 @@ Trước khi đưa một nhân vật hoặc cộng đồng vào truyện:
 Module 29 là khung nghiên cứu PROVISIONAL. Các nhóm nghề, dạng phân tầng, mô hình cộng đồng và con đường dịch chuyển xã hội là bộ công cụ tham khảo, không khẳng định tất cả đều tồn tại trong mọi khu vực. Chưa xác lập số liệu dân số, tỷ lệ người tu luyện, hệ thống giai cấp chính thức, chế độ hôn nhân, chế độ nô lệ, cơ cấu giáo dục hoặc mô hình gia đình phổ quát.
 
 Khi triển khai chi tiết, cần chọn lọc mô-típ từ tiên hiệp, fantasy, truyện nông trang và mô hình xã hội lịch sử; kiểm tra tính phù hợp với địa lý, sinh thái, kinh tế, luật pháp và lịch sử đã xây dựng. Không sao chép nguyên xi cấu trúc đặc thù của tác phẩm tham khảo.
+
+
+---
+
+## PHỤ LỤC LIÊN KẾT — VAI TRÒ XÃ HỘI TRONG VIỆC LƯU GIỮ TÍN NGƯỠNG VÀ LỊCH SỬ
+
+Khi phát triển hồ sơ nghề nghiệp, cộng đồng và phân tầng xã hội, cần xem xét các vai trò:
+- Người giữ đền, người chủ trì nghi lễ, người truyền khẩu và người chăm sóc di tích.
+- Học giả, người khảo cứu cổ thư, người phiên dịch bia ký, người sưu tầm và người làm công tác bảo tồn.
+- Người hành hương, nghệ nhân chế tác vật phẩm nghi lễ, người tổ chức lễ hội và người cung cấp dịch vụ tại khu di tích.
+- Cộng đồng bản địa có tri thức địa phương về địa tầng, truyền thuyết, vùng cấm và tập quán bảo vệ di sản.
+- Các vai trò trên không mặc định thuộc một giai cấp hoặc tổ chức thống nhất; địa vị và quyền hạn thay đổi theo khu vực, chính thể và truyền thống.
