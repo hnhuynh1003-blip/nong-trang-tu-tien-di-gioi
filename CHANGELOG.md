@@ -353,3 +353,10 @@
 - Hiệu chỉnh nguyên nhân suy thoái năng lượng: nhu cầu sử dụng linh khí của tiên nhân, quá trình linh khí biến đổi thành ma khí và chiến tranh Tiên giới – Ma giới kéo dài cùng góp phần làm thay đổi cân bằng năng lượng. Loại bỏ khẳng định Thần Vận Mệnh trực tiếp dẫn đi năng lượng hoàn trả về linh mạch.
 - Giữ cơ chế, điều kiện, tốc độ, mức hao hụt và vai trò cụ thể của linh mạch/năng lượng ngoại lai ở trạng thái OPEN; duy trì phạm vi nghiên cứu vừa đủ phục vụ cốt truyện.
 - Đồng bộ Module 26 và Master Story Bible; không bổ sung thông số hoặc cơ chế vi mô chưa được duyệt.
+
+
+## v3.6 — 01/01/2027
+- Điều chỉnh Cụm B trong Project Roadmap theo cấu trúc module thực tế: Module 29 là Cấu trúc xã hội, tầng lớp và dân cư; Module 30 là Tín ngưỡng, đức tin và thiết chế văn hóa; Module 31 là Giáo dục, tri thức và hệ thống thông tin.
+- Tạo Module 31 `01_WORLD/31_EDUCATION_KNOWLEDGE_AND_INFORMATION_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về giáo dục, đào tạo, thiết chế tri thức, lưu trữ, truyền tin, kiểm chứng và khả năng tiếp cận thông tin.
+- Phân định phạm vi Module 31 với Module 29: Module 29 giữ khía cạnh xã hội của cơ hội học tập và tác động đến địa vị; Module 31 tập trung vào con đường giáo dục, tổ chức tri thức, lưu trữ và thông tin. Không tạo Module dân số riêng vì nội dung dân cư/nhân khẩu đã nằm trong Module 29.
+- Cập nhật README và Master Story Bible để đồng bộ danh mục Module 29–31; giữ các nội dung mới ở trạng thái PROVISIONAL, không phát sinh CANON mới.
