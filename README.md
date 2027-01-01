@@ -126,3 +126,5 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 
 
 - [Module 29 — Cấu trúc xã hội, tầng lớp và dân cư](01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md) — **PROVISIONAL**, khung dân cư, nhóm nghề nghiệp, địa vị và phân tầng xã hội, dịch chuyển giai tầng, gia đình/thân tộc, giáo dục, đô thị–nông thôn, bất bình đẳng, di cư và đời sống thường nhật; tham khảo mô-típ tiên hiệp/fantasy/nông trang có chọn lọc.
+
+- [Module 30 — Religion, Faith & Cultural Institutions](01_WORLD/30_RELIGION_FAITH_AND_CULTURAL_INSTITUTIONS_DRAFT_0.1.md) — **PLANNED**, khung nghiên cứu tiếp theo về bản chất tín ngưỡng, thần linh/tiên nhân và người thờ phụng, năng lượng tín ngưỡng, thiết chế tôn giáo, quyền lực xã hội, ký ức văn hóa và di sản khảo cổ. Chưa tạo bản nội dung nghiên cứu; không có giả thuyết nào được xem là CANON nếu chưa được tác giả duyệt.
