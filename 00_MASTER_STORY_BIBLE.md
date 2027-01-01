@@ -713,3 +713,13 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Bổ sung khung tác động của ma khí lên sinh vật, sinh thái, nông nghiệp, tài nguyên, kinh tế và quản lý rủi ro.
 - Toàn bộ cơ chế, mô hình và phân loại trong Module 26 vẫn PROVISIONAL/OPEN.
 - Tài liệu: 01_WORLD/26_WORLD_ENERGY_CIRCULATION_DRAFT_0.1.md.
+
+## Module 27 — Cấu trúc không gian, bí cảnh và di chuyển liên thế giới (PROVISIONAL)
+- Xây dựng khung không gian theo các cấp: không gian địa phương, liên vực, không gian cục bộ dị thường và không gian liên thế giới.
+- Phân biệt thế giới, địa vực, không gian cục bộ, dòng thời gian và nhánh thời gian; kế thừa CANON rằng năm địa vực năng lượng không phải năm thế giới/tầng xếp chồng.
+- Phân tích bí cảnh, động thiên, vùng dị thường, điểm neo, cửa ngõ, hành lang và trạm trung chuyển; không mặc định mọi bí cảnh/động thiên đều độc lập hoặc có thể mang theo.
+- Xây dựng các phương thức di chuyển thông thường, tăng cường, dịch chuyển không gian và liên giới; đặt giới hạn về định vị, tải trọng, nguồn lực, độ ổn định, môi trường và dấu vết.
+- Bổ sung môi trường trung gian, hậu cần, kinh tế, quản trị cửa ngõ, an ninh và nguy cơ sinh thái liên giới.
+- Liên hệ giả thuyết thực thể ngoài thế giới xâm nhập qua tổn thương linh mạch/kết cấu không gian; chưa chốt bản chất thực thể, số lượng thế giới hoặc cấu trúc vũ trụ.
+- Giữ hệ thống nông nghiệp độc lập; không đồng nhất kho chứa của hệ thống với động thiên hoặc cổng liên giới.
+- Tài liệu: 01_WORLD/27_SPATIAL_STRUCTURE_AND_INTERWORLD_TRAVEL_DRAFT_0.1.md.
