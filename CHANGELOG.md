@@ -368,3 +368,9 @@
 - Xây dựng khung giao thông bộ/thủy/không và phương thức đặc thù; hạ tầng, nút giao, tuyến vận tải, dịch vụ chuyên chở, hậu cần, truyền tin, an toàn và khả năng tiếp cận.
 - Phân định Module 32 với Module 27 (cấu trúc không gian/dịch chuyển liên thế giới), Module 31 (nội dung và độ tin cậy thông tin), Module 29 (di cư) và Module 17 (danh mục loài/phương tiện ứng dụng).
 - Cập nhật README và Master Story Bible; Module 32 giữ PROVISIONAL, chưa đặt tên tuyến, địa điểm, cơ quan, giá cước hoặc thông số vận tải cụ thể.
+
+## v3.8 — 01/01/2027
+- Tạo Module 33 `01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md` về quan hệ liên chủng tộc và ngoại giao.
+- Xây dựng khung quan hệ ở cấp cá nhân, cộng đồng, tổ chức và chính thể; hợp tác, phụ thuộc, cạnh tranh, xung đột, ngoại giao, cam kết và giao lưu văn hóa.
+- Phân định Module 33 với Module 13, 15, 17, 28, 29, 30, 31 và 32; không lặp lại hệ thống luật pháp, lịch sử di cư, đặc điểm sinh học hoặc hạ tầng giao thông.
+- Cập nhật README và Master Story Bible; Module 33 giữ PROVISIONAL, chưa xác lập tên riêng, liên minh, hiệp ước hoặc cơ quan ngoại giao cụ thể.
