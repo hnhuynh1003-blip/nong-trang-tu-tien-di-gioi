@@ -898,3 +898,10 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 - Vật phẩm hỗ trợ hoặc mô phỏng một phần hiệu ứng không đồng nghĩa sở hữu năng lực gốc; vật phẩm riêng lẻ được phân biệt với trận pháp cố định, công trình tích hợp và sinh vật được huấn luyện.
 - Không tạo danh mục pháp bảo, bảng phẩm cấp phổ quát hoặc cơ chế vật phẩm đặc thù; không phát sinh CANON mới.
 - Tài liệu: `01_WORLD/36_ARTIFACTS_WEAPONS_AND_EQUIPMENT_DRAFT_0.1.md`.
+
+
+## Module 37 — Thần thông, bí thuật và cấm thuật (PROVISIONAL)
+- Tạo Module 37 Draft 0.1 làm hồ sơ nguồn đại cương về bản chất năng lực đặc thù, nguồn gốc, điều kiện tiếp nhận/kích hoạt, phạm vi, giới hạn, chi phí, di chứng và cấm thuật.
+- Phân biệt năng lực gốc, phương thức vận dụng, kỹ thuật/bí thuật và hiệu ứng mô phỏng; không đồng nhất phát triển năng lực với tiến giai cảnh giới hoặc cách vận dụng trong chiến đấu.
+- Giữ ranh giới với Module 20, 23–27, 30, 34–36, 38 và 43; kế thừa các giới hạn đã xác lập đối với nữ chính, không mặc định nàng có thể sử dụng toàn bộ thần thông vốn có.
+- Tài liệu: `01_WORLD/37_DIVINE_ARTS_AND_FORBIDDEN_TECHNIQUES_DRAFT_0.1.md`. Bản nháp PROVISIONAL, chờ tác giả phản biện và duyệt; chưa phát sinh CANON.
