@@ -406,3 +406,15 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 
 ### A.4. Ranh giới cần bảo toàn
 Không dùng danh nghĩa “Thiên Đạo an bài” để giải thích mọi sự kiện. Không biến mọi xung đột thành kế hoạch của Thần Vận Mệnh. Không đồng nhất Thiên Đạo, linh mạch, bản nguyên thế giới, Thiên Đình và Vận Mệnh.
+
+
+## PHỤ LỤC HIỆU CHỈNH B — KHÍ VẬN VÀ SỰ TỒN TẠI CỦA THẦN LINH
+
+**Trạng thái:** Nguyên tắc dưới đây được tác giả xác nhận ngày 01/01/2027; cơ chế chi tiết vẫn OPEN.
+
+- Khí vận vừa phản ánh xu thế phát triển, vừa có thể tác động đến cơ duyên, sự kiện và hướng phát triển của cá nhân, cộng đồng, thế lực, địa vực hoặc thế giới.
+- Khí vận có thể biến đổi tự nhiên; đồng thời có thể bị tác động có chủ đích, theo cả con đường gián tiếp lẫn trực tiếp. Chủ thể, phương pháp, điều kiện, chi phí và giới hạn của sự can thiệp chưa được xác định.
+- Khí vận không quyết định tuyệt đối tương lai và không xóa bỏ vai trò của lựa chọn, năng lực hoặc nhân quả.
+- Khí vận của thần linh gắn với sự tồn tại của thần linh. Ngay cả khi thần linh ngủ say, nếu khí vận của thần linh tiêu tan/hết đi thì thần linh cũng tiêu tan. Ngủ say không phải phương thức bảo đảm tồn tại vĩnh viễn.
+- Đây không phải kết luận rằng mọi thần linh phải tranh đoạt khí vận theo cùng một cách; các phương thức duy trì, củng cố hoặc ứng phó với suy giảm khí vận vẫn OPEN.
+- Không tự đồng nhất khí vận với tín ngưỡng, công đức, linh khí, thần lực hoặc bản nguyên. Quan hệ giữa các phạm trù này cần được nghiên cứu riêng.
