@@ -249,3 +249,12 @@
 - Bổ sung các giới hạn nhận thức, can thiệp, tốc độ, quy mô, nguồn lực và tính toàn vẹn; phân biệt Thiên Đạo với quy luật, ý thức thế giới, bản nguyên, linh mạch và cách diễn giải của cư dân.
 - Liên hệ Module 24 với giả thuyết ba kiếp nhưng không chốt nguồn gốc hoặc quyền năng của nữ chính/Thần Vận Mệnh. Module 24 giữ PROVISIONAL.
 - Cập nhật Master Story Bible và README.
+
+
+## v3.1 — 01/01/2027
+- Mở rộng Module 24 với khung thần linh thời Sơ Khai: Thiên Đạo diễn sinh thần linh qua ý chí/năng lượng; linh mạch nuôi dưỡng thần thể; nữ chính là sinh mệnh nhân loại vô tình xuất hiện tại linh mạch và được đánh thức ngoài dự kiến khi Thiên Đạo cần tái lập trật tự.
+- Bổ sung giới hạn thân thể nhân loại của nữ chính, trạng thái nhận thức non trẻ khi thức tỉnh, sự độc lập ý chí và cái giá của việc tiếp nhận năng lượng/ý chí vượt sức chịu tải.
+- Bổ sung giả thuyết cuộc chiến chư thần, thần linh tự đọa thành Ma Thần, thực thể ngoài thế giới xâm nhập qua vết tích chiến tranh và ma khí hình thành từ tương tác năng lượng ngoại lai–bản địa.
+- Phân biệt Ma Thần tự đọa, Ma tộc thích nghi và sinh vật bị tha hóa; giữ nguyên tắc ma khí không đồng nghĩa với tà ác. Toàn bộ nội dung mới trong Module 24 vẫn PROVISIONAL/OPEN.
+- Tạo Module 25 01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md: phân biệt vận mệnh, nhân quả, thời gian, tiên đoán, thao túng nhân quả và quay ngược thời gian; đặt giới hạn cho Thần Vận Mệnh và khung kiểm tra hai lần quay ngược thời gian trong giả thuyết ba kiếp.
+- Đồng bộ Master Story Bible và README; không nâng các giả thuyết mới thành CANON.
