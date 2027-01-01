@@ -350,11 +350,12 @@ Bản nháp 0.1 cung cấp một khung lịch sử và quyền lực dùng chung
 **Trạng thái:** Các quan hệ lịch sử khái quát được ghi nhận theo xác nhận của tác giả; niên đại tuyệt đối, thời lượng từng thời đại và vị trí cụ thể vẫn OPEN.
 
 ### 1. Những mốc lịch sử cần thể hiện rõ
-- Thân thể nữ chính đã được diễn sinh từ hàng chục triệu năm trước; đây là mốc nguồn gốc thân thể, không được tự động đồng nhất với thời điểm nàng bắt đầu có nhận thức hoặc thực hiện sứ mệnh.
+- Nữ chính sinh ra với thân thể nhân loại, bị bỏ rơi và vô tình rơi vào linh mạch; linh mạch nuôi dưỡng/bảo tồn nàng trong thời gian rất dài. Nàng thức tỉnh khi vẫn là đứa trẻ sau khi thời không nổi loạn làm linh mạch hao tổn, rồi mới bắt đầu trưởng thành dần.
 - Thời đại thần linh cổ đại có linh mạch dư thừa, là giai đoạn văn minh thần linh phát triển mạnh.
-- Chư Thần Chiến khiến phần lớn thần linh cổ đại ngã xuống; năng lượng còn lại có thể hoàn trả linh mạch.
-- Sau thời đại thần linh, thế hệ tiên nhân phát triển; Tiên giới và Thiên Đình dần hình thành.
-- Xung đột kéo dài giữa Tiên giới và Ma giới góp phần làm nứt gãy/liên kết Lục giới biến đổi.
+- Trong thời kỳ Chư Thần Chiến, nữ chính xuất hiện và tham gia tái lập thế giới; nàng cùng Thần Vận Mệnh thiết lập lại thế giới, trong quá trình đó diễn sinh Tiên giới và Ma giới.
+- Phần lớn thần linh cổ đại ngã xuống; năng lượng còn lại có thể hoàn trả linh mạch nhưng không mặc định phục hồi nguyên trạng.
+- Về sau, Thần Vận Mệnh thao túng Tiên giới và Ma giới giao chiến, khiến thế giới suy thoái. Nguồn linh lực vừa hoàn trả về linh mạch lại bị dẫn đi trong quá trình xung đột.
+- Xung đột kéo dài giữa Tiên giới và Ma giới góp phần làm biến đổi liên kết Lục giới.
 - Đến thời đại nguyên tác, Nhân giới đã phát triển thành thế giới tu tiên có nền văn minh riêng, khoảng cách kết nối/giao tiếp/ảnh hưởng với Tiên giới lớn hơn trước. Không mặc định mọi liên hệ hoàn toàn bị cắt đứt.
 
 ### 2. Khung sáu thời đại
@@ -379,7 +380,7 @@ Lịch sử cần có bằng chứng vật chất và địa điểm để nhân
 1. **Thời đại:** khoảng thời gian lịch sử quy mô lớn.
 2. **Sự kiện/lớp biến cố:** chiến tranh, di cư, kiến lập, sụp đổ, truyền bá tri thức.
 3. **Di chỉ/địa tầng:** vị trí vật chất lưu giữ dấu vết của sự kiện.
-4. **Dị thường thời gian:** hiện tượng cục bộ, không đồng nghĩa một dòng lịch sử khác.
+4. **Dị thường thời gian:** hiện tượng cục bộ, không đồng nghĩa một dòng lịch sử khác. Một số vùng xa xôi có thể bị kẹt trong không gian–thời gian cũ; thời gian bên trong thường vẫn tiếp diễn nhưng không đồng bộ với bên ngoài, còn đình trệ hoàn toàn là trường hợp đặc biệt.
 5. **Thiết chế lưu giữ hiện tại:** bảo tàng, thư khố, đền thờ, học cung, tông môn hoặc cơ quan khảo cổ.
 
 Một địa điểm có thể chứa nhiều lớp lịch sử; tư liệu ở các nơi có thể mâu thuẫn hoặc bị diễn giải sai. Không phải mọi di tích đều liên quan trực tiếp đến nữ chính.
