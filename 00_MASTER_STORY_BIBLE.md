@@ -871,3 +871,12 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 - Thu gọn phần giao lưu văn hóa về hệ quả quan hệ thay vì lặp các kênh di cư; làm rõ Module 17 là danh mục loài sinh vật/công dụng, không thay thế hồ sơ sinh học chủng tộc. Bổ sung kênh trung gian phi chính thức và tác động có thể có của khác biệt tuổi thọ lên cam kết.
 - Chưa xác lập chủng tộc nào có chính thể hoặc chính quyền đại diện duy nhất; chưa đặt tên liên minh, hiệp ước, cơ quan ngoại giao hoặc sự kiện cụ thể. Không phát sinh CANON mới.
 - Tài liệu: `01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md`.
+
+## Module 34 — Cơ chế tiến giai tu luyện (PROVISIONAL)
+
+- Module 34 Draft 0.1 thiết lập khung phân tích về tiến triển tu luyện, điều kiện đột phá, bình cảnh, đình trệ, thất bại, rủi ro và hệ quả.
+- Phân biệt tích lũy, tiến bộ trong cảnh giới, đột phá cảnh giới và mức độ thành thục năng lực; không đồng nhất cảnh giới với sức mạnh chiến đấu.
+- Không áp đặt một quy trình tiến giai phổ quát cho mọi chủng tộc hoặc truyền thống; các điều kiện và kết quả chỉ là nhóm tham chiếu, không phải quy tắc bắt buộc.
+- Kế thừa Module 20 về linh căn/thể chất/cấu trúc tu luyện, Module 23 về quy luật nền tảng và giới hạn, Module 24 về Thiên Đạo, Module 26 về tuần hoàn năng lượng. Không tự nâng các mô hình PROVISIONAL ở module phụ thuộc thành CANON.
+- Chưa xác lập thông số, thời gian, tỷ lệ thành công, phẩm cấp tài nguyên hoặc cơ chế vi mô; không phát sinh CANON mới.
+- Tài liệu: `01_WORLD/34_CULTIVATION_ADVANCEMENT_MECHANICS_DRAFT_0.1.md`.
