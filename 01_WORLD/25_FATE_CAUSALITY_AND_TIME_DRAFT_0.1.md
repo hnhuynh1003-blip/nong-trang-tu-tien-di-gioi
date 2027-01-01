@@ -247,3 +247,14 @@ Trước khi viết một tình tiết liên quan vận mệnh/thời gian, cầ
 5. Những dấu vết nào của các lần quay ngược có thể được lưu giữ trong di tích, linh mạch, ký ức hoặc cấu trúc thời gian?
 
 Không tự trả lời các câu hỏi OPEN bằng cách thêm thân thể, bản sao hoặc cơ chế luân hồi chưa được tác giả xác nhận.
+
+
+## PHỤ LỤC NGHIÊN CỨU — KHÍ VẬN VÀ VẬN MỆNH
+
+**Trạng thái:** Định hướng nghiên cứu được tác giả xác nhận; chưa chốt cơ chế chi tiết.
+
+- Khí vận vừa phản ánh xu thế phát triển, vừa có thể tác động đến cơ duyên, sự kiện và hướng phát triển; không chỉ là chỉ số mô tả may rủi.
+- Khí vận có thể thay đổi tự nhiên theo quá trình vận hành và phát triển, đồng thời có thể bị tác động có chủ đích bằng con đường gián tiếp hoặc trực tiếp.
+- Không đồng nhất khí vận với vận mệnh hoặc nhân quả. Khí vận có thể liên hệ với xu thế và khả năng phát triển, nhưng quan hệ chính xác với cấu trúc vận mệnh, chuỗi nhân quả và xác suất sự kiện vẫn OPEN.
+- Khí vận không quyết định tuyệt đối kết quả; lựa chọn, hành động, năng lực và điều kiện thực tế vẫn có vai trò.
+- Chưa xác định phương pháp đo lường, đơn vị, cách tích lũy, chuyển giao, tranh đoạt hoặc can thiệp khí vận.
