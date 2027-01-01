@@ -379,3 +379,30 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 - Hệ thống nông nghiệp thuộc thế lực nào, hoạt động qua những thế giới nào và có giới hạn gì?
 
 **Phụ thuộc:** Module 25 (vận mệnh/nhân quả/thời gian), Module 26 (tuần hoàn năng lượng và ma khí), Module 27 (cấu trúc không gian và liên giới), Module 51 (niên biểu ba kiếp).
+
+
+---
+
+## PHỤ LỤC HIỆU CHỈNH A — XÁC NHẬN CỦA TÁC GIẢ VỀ THIÊN ĐẠO VÀ THỰC THỂ ĐƯỢC DIỄN SINH
+
+**Trạng thái:** Các nguyên tắc được ghi rõ là xác nhận của tác giả; cơ chế chưa được xác nhận vẫn PROVISIONAL/OPEN. Phụ lục này có ưu tiên hơn những giả thuyết trái ngược trong bản nháp trước.
+
+### A.1. Vai trò của Thiên Đạo
+- Thiên Đạo vận hành và duy trì nền tảng quy luật của toàn thế giới; không mặc định trực tiếp điều khiển mọi sinh linh, mọi lựa chọn hoặc mọi xung đột.
+- Chiến tranh, tranh chấp và cạnh tranh giữa các chủng tộc không tự động là tình trạng Thiên Đạo phải can thiệp. Chỉ khi thế giới bị tổn thương nghiêm trọng, mất khả năng tự điều chỉnh hoặc đối mặt nguy cơ đe dọa cấu trúc tồn tại thì việc can thiệp/tái lập trật tự mới trở nên cần thiết.
+- Thiên Đạo có thể diễn sinh hoặc giao sứ mệnh cho những thực thể đặc biệt, bao gồm các vai trò được gọi là Thiên Chi Nữ, Thiên Chi Tử, Thiên Quân và những tồn tại tương ứng. Tên gọi, số lượng, chức năng và quan hệ giữa các nhóm này chưa được chốt ở đây.
+- Được diễn sinh hoặc nhận sứ mệnh không đồng nghĩa bị tước ý chí độc lập. Thực thể có thể trưởng thành, nhận thức, lựa chọn và chịu trách nhiệm về hành động của mình.
+
+### A.2. Thần linh cổ đại và tiên nhân
+- Thần linh cổ đại là thế hệ thực thể được Thiên Đạo diễn sinh, có thần thể và thần thông; một số có thể tiếp nhận/vận dụng sức mạnh tín ngưỡng.
+- Tiên nhân có nguồn gốc từ sinh linh tu tiên, được ý chí Thiên Đạo chấp thuận và diễn sinh thành thế hệ mới. Không đồng nhất tiên nhân với thần linh cổ đại, cũng không mặc định tiên nhân có cùng cấu trúc thần thể.
+- Thiên Đình là thiết chế quyền lực của tiên nhân, không phải Thiên Đạo và không mặc nhiên đại diện tuyệt đối cho Thiên Đạo.
+
+### A.3. Nữ chính và Thần Vận Mệnh
+- Nữ chính và Thần Vận Mệnh có nguồn gốc liên hệ với Thiên Đạo nhưng là hai cá thể có ý chí riêng; không đồng nhất họ với Thiên Đạo.
+- Thần Vận Mệnh ban đầu có chức năng ghi nhận sự kiện/biến động vận mệnh theo cơ chế được giao; về sau phát triển nhận thức và tham vọng chiếm đoạt hoặc kiểm soát quyền năng Thiên Đạo.
+- Hắn không toàn tri, không kiểm soát tuyệt đối mọi sự kiện và có thể che giấu hành vi hoặc thao túng thông tin khiến Thiên Đạo không nhận biết đầy đủ.
+- Cơ chế chính xác của việc Thiên Đạo bị qua mặt, quyền năng bị nhắm tới và giới hạn của sự chiếm đoạt vẫn OPEN.
+
+### A.4. Ranh giới cần bảo toàn
+Không dùng danh nghĩa “Thiên Đạo an bài” để giải thích mọi sự kiện. Không biến mọi xung đột thành kế hoạch của Thần Vận Mệnh. Không đồng nhất Thiên Đạo, linh mạch, bản nguyên thế giới, Thiên Đình và Vận Mệnh.
