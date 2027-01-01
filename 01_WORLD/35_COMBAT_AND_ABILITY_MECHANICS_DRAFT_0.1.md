@@ -5,8 +5,8 @@
 **Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
 **Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chưa được tác giả duyệt  
 **Phạm vi:** Nguyên tắc chiến đấu, cách cá thể vận dụng năng lực trong xung đột và các yếu tố quyết định kết quả thực chiến  
-**Phụ thuộc:** World Bible 0.1; Module 20, 23, 24, 26, 34  
-**Tài liệu liên quan:** Module 28 — Quản trị và pháp luật; Module 32 — Giao thông và truyền tin; Module 33 — Quan hệ liên chủng tộc và ngoại giao; Module 36 — Pháp bảo, vũ khí và trang bị (dự kiến); Module 37 — Thần thông và cấm thuật (dự kiến); Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
+**Phụ thuộc:** World Bible 0.1; Module 20, 23, 24, 26, 27, 34  
+**Tài liệu liên quan:** Module 28 — Quản trị và pháp luật; Module 32 — Giao thông và truyền tin; Module 33 — Quan hệ liên chủng tộc và ngoại giao; Module 36 — Pháp bảo, vũ khí và trang bị; Module 37 — Thần thông và cấm thuật (dự kiến); Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 48 — Tổ chức quân sự và an ninh (dự kiến).
 
 ---
 
