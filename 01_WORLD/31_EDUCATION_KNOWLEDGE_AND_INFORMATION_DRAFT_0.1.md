@@ -3,7 +3,7 @@
 
 **Mã:** MOD-031  
 **Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
-**Trạng thái:** PROVISIONAL — khung nghiên cứu ban đầu, chưa được tác giả duyệt thành CANON  
+**Trạng thái:** PROVISIONAL — tác giả đã duyệt phạm vi và cấu trúc hồ sơ nguồn đại cương; các mô hình/chi tiết nội dung vẫn chưa được duyệt thành CANON  
 **Phạm vi:** Toàn thế giới; đa chủng tộc, đa địa vực và nhiều mô hình văn minh  
 **Phụ thuộc:** World Bible 0.1; Module 13, 15, 16, 21, 28, 29, 30  
 **Tài liệu liên quan:** Module 29 — Cấu trúc xã hội, tầng lớp và dân cư; Module 30 — Tín ngưỡng, đức tin và thiết chế văn hóa.
