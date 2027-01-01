@@ -281,7 +281,7 @@ Module 35 có thể hỗ trợ:
 - **Module 28 — Quản trị và pháp luật:** xử lý quyền hạn, hành vi sử dụng vũ lực, trách nhiệm và hệ quả pháp lý.
 - **Module 32 — Giao thông và truyền tin:** cung cấp bối cảnh về di chuyển, liên lạc và hậu cần; không xây dựng lại hệ thống truyền tin.
 - **Module 34 — Cơ chế tiến giai tu luyện:** phân biệt cảnh giới, tiến bộ và thành thục; cảnh giới không tự động quyết định kết quả thực chiến.
-- **Module 36 — Pháp bảo, vũ khí và trang bị (dự kiến):** phụ trách phương tiện và công năng trang bị.
+- **Module 36 — Pháp bảo, vũ khí và trang bị:** phụ trách phương tiện và công năng trang bị.
 - **Module 37 — Thần thông và cấm thuật (dự kiến):** phụ trách các năng lực đặc thù, điều kiện kích hoạt và di chứng chuyên biệt.
 - **Module 38 — So sánh năng lực liên chủng tộc (dự kiến):** phụ trách so sánh tương quan giữa các hệ thống và chủng tộc.
 - **Module 48 — Tổ chức quân sự và an ninh (dự kiến):** phụ trách tổ chức, chỉ huy, phân công và vận hành lực lượng.
