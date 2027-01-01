@@ -108,3 +108,9 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 - [Đại cương câu chuyện sau xuyên việt 0.1](04_PLOT/01_POST_TRANSITION_STORY_OUTLINE_DRAFT_0.1.md) — **PROVISIONAL**, khung tám quyển cho tuyến truyện chính: nông trang, du hành, quan hệ và hành trình chữa trị Kim Đan.
 
 Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên chưa phải CANON. Xem Story Bible để theo dõi trạng thái và câu hỏi mở.
+
+
+## Roadmap phát triển tiếp theo
+
+- [Project Roadmap — Module 23–56](00_PROJECT_ROADMAP_DRAFT_0.1.md) — **PROVISIONAL**, lưu trữ sáu cụm công việc tiếp theo: cơ chế vận hành thế giới; xã hội và nền văn minh; sức mạnh và chiến đấu; sinh thái/đời sống/nông trang; thế lực và quyền lực; đại cương và tuyến nhân vật. Đây là kế hoạch tổ chức, có thể điều chỉnh, không phải canon.
+- [Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới](01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md) — **PROVISIONAL**, bản nghiên cứu khởi tạo về điều kiện và tương tác, chuyển hóa, tích lũy, giới hạn chịu tải, nhân quả, tính liên tục bản thể, sinh mệnh, thích nghi, sinh thái, không gian, thời gian và giới hạn nhận thức.
