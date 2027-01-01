@@ -315,3 +315,10 @@
 - Xác nhận khí vận của thần linh gắn với sự tồn tại của thần linh: kể cả khi ngủ say, nếu khí vận tiêu tan/hết đi thì thần linh cũng tiêu tan.
 - Phân biệt khí vận với tín ngưỡng, công đức, vận mệnh và nhân quả; chưa chốt quan hệ, đơn vị đo hoặc cơ chế tương tác.
 - Đồng bộ nguyên tắc vào Master Story Bible, Module 24, Module 25 và ranh giới nội dung Module 30; cập nhật mô tả Module 30 trong README.
+
+
+## v2.12 — 01/01/2027
+- Tác giả duyệt nguyên tắc quan hệ hai chiều giữa khí vận cá nhân và khí vận tập thể: cá nhân có thể góp phần thúc đẩy tập thể phát triển; tập thể có thể tạo điều kiện và nâng đỡ cá nhân.
+- Làm rõ đây không phải chuyển giao tự động và không bảo đảm thành công/chiến thắng; cá nhân và tập thể vẫn có vận thế, ý chí, lựa chọn và con đường phát triển riêng.
+- Không mặc định nhân vật chính là trung tâm toàn bộ khí vận thế giới; giữ mô hình đơn giản, không bổ sung công thức hoặc cơ chế phức tạp khi truyện chưa cần.
+- Đồng bộ nguyên tắc vào Master Story Bible và phụ lục nghiên cứu Module 25; cơ chế chi tiết vẫn OPEN.
