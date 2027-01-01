@@ -2,11 +2,11 @@
 ## Thần thông, bí thuật và cấm thuật
 
 **Mã:** MOD-037  
-**Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
-**Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chờ tác giả phản biện và duyệt  
+**Phiên bản:** Draft 0.2 — Hồ sơ nguồn đại cương đã rà soát  
+**Trạng thái:** PROVISIONAL — tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN  
 **Phạm vi:** Bản chất, nguồn gốc, điều kiện vận dụng, giới hạn và hệ quả của thần thông, bí thuật, cấm thuật cùng các năng lực đặc thù gắn với chủ thể  
 **Phụ thuộc:** World Bible 0.1; Module 20, 23, 24, 25, 26, 34  
-**Tài liệu liên quan:** Module 27 — Cấu trúc không gian và di chuyển liên thế giới; Module 30 — Tín ngưỡng, đức tin và thiết chế văn hóa; Module 35 — Chiến đấu và vận dụng năng lực; Module 36 — Pháp bảo, vũ khí và trang bị; Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 43 — Y tế và sức khỏe cộng đồng (dự kiến).
+**Tài liệu liên quan:** Module 21 — Nghề nghiệp, chức nghiệp và truyền thừa; Module 27 — Cấu trúc không gian và di chuyển liên thế giới; Module 30 — Tín ngưỡng, đức tin và thiết chế văn hóa; Module 35 — Chiến đấu và vận dụng năng lực; Module 36 — Pháp bảo, vũ khí và trang bị; Module 38 — So sánh năng lực liên chủng tộc (dự kiến); Module 43 — Y tế và sức khỏe cộng đồng (dự kiến).
 
 ---
 
@@ -25,7 +25,7 @@ Module này không lập danh mục chiêu thức, không thiết lập bảng s
 - Module 34 giải thích tiến triển và đột phá tu luyện; Module 37 xét sự hình thành, lĩnh ngộ và phát triển năng lực đặc thù, không đồng nhất việc có năng lực mới với đột phá cảnh giới.
 - Module 35 phụ trách cách sử dụng năng lực trong tình huống chiến đấu; Module 37 phụ trách bản chất và điều kiện của năng lực, không thiết kế chiến thuật giao chiến.
 - Module 36 phụ trách bản thân vật phẩm và công năng của chúng; vật phẩm có thể hỗ trợ hoặc mô phỏng một phần hiệu ứng nhưng không đồng nghĩa chủ thể sở hữu năng lực gốc.
-- Module 30 phụ trách tín ngưỡng và quan hệ giữa tín ngưỡng với sự tồn tại/sức mạnh; Module 37 không tự quy đổi tín ngưỡng thành một loại thần thông.
+- Module 30 phụ trách tín ngưỡng và quan hệ giữa tín ngưỡng với sự tồn tại/sức mạnh; Module 37 không tự thiết lập cơ chế chuyển hóa tín ngưỡng thành thần thông hoặc năng lực đặc thù, cũng không tự quy đổi công đức, khí vận hay nhân quả thành năng lực.
 - Module 38 sẽ so sánh năng lực giữa các chủng tộc, không dùng Module 37 để lập bảng xếp hạng chủng tộc.
 
 **Nguyên tắc trạng thái:** Các phân loại và mô hình trong tài liệu là khung nghiên cứu PROVISIONAL. Ví dụ hoặc cách gọi của một truyền thống không tự động trở thành quy luật phổ quát hay CANON.
@@ -49,9 +49,11 @@ Các khái niệm dưới đây là cách phân biệt phục vụ nghiên cứu
 
 ### 2.1. Thần thông
 
-Trong phạm vi module, thần thông là năng lực đặc thù gắn với bản chất, cấu trúc tồn tại, nguồn gốc hoặc sự lĩnh ngộ của một chủ thể. Thần thông có thể biểu hiện tự nhiên, được đánh thức, được lĩnh ngộ hoặc phát triển qua quá trình tu luyện/trải nghiệm.
+Trong phạm vi module, **năng lực đặc thù** là thuật ngữ bao quát dùng để chỉ những khả năng vượt ngoài kỹ năng hoặc thao tác thông thường, có thể gắn với cấu trúc sinh mệnh, bản chất tồn tại, nguồn gốc, quá trình tu luyện hoặc điều kiện tiếp nhận riêng.
 
-Không mặc định mọi thần thông đều thuộc về thần linh, cũng không mặc định mọi thần linh có cùng loại thần thông. Tên gọi “thần thông” có thể được các nền văn hóa sử dụng với phạm vi nghĩa khác nhau.
+**Thần thông** là một phạm trù năng lực đặc thù có ý nghĩa riêng trong hệ thống thế giới. Nó có thể gắn với bản chất, cấu trúc tồn tại, nguồn gốc hoặc sự lĩnh ngộ của chủ thể; có thể biểu hiện tự nhiên, được đánh thức, được lĩnh ngộ hoặc phát triển qua quá trình tu luyện/trải nghiệm.
+
+Không mặc định mọi thần thông đều thuộc về thần linh, cũng không mặc định mọi thần linh có cùng loại thần thông. Đồng thời, không phải mọi năng lực bẩm sinh, kỹ năng vượt trội hoặc năng lực lĩnh ngộ đều mặc nhiên được xếp thành thần thông. Tên gọi và phạm vi sử dụng thuật ngữ “thần thông” có thể khác nhau giữa các nền văn hóa/truyền thống.
 
 ### 2.2. Bí thuật
 
@@ -80,6 +82,8 @@ Cần phân biệt:
 
 Hiệu ứng tương tự không chứng minh bản chất và nguồn gốc giống nhau.
 
+Thần thông, bí thuật và cấm thuật không phải ba nhóm phân loại loại trừ lẫn nhau. Một năng lực có thể được vận dụng thông qua bí thuật; một bí thuật hoặc phương thức vận dụng thần thông có thể đồng thời bị xem là cấm thuật tùy theo bản chất, hậu quả và quy định của cộng đồng liên quan.
+
 ## 3. Nguồn gốc và phương thức hình thành
 
 Năng lực đặc thù có thể hình thành từ nhiều con đường. Danh sách sau là nhóm khả năng nghiên cứu, không phải hệ phân loại bắt buộc.
@@ -102,7 +106,7 @@ Môi trường, linh mạch, di tích, dị thường hoặc nguồn lực đặ
 
 ### 3.5. Can thiệp từ thực thể khác
 
-Năng lực có thể liên quan đến ban cho, khế ước, chúc phúc, nguyền rủa, cải biến hoặc can thiệp từ một thực thể khác. Cần phân biệt năng lực thực sự trở thành một phần của chủ thể với hiệu ứng chỉ tồn tại khi có sự hỗ trợ bên ngoài.
+Năng lực có thể liên quan đến ban cho, khế ước, chúc phúc, nguyền rủa, cải biến hoặc can thiệp từ một thực thể khác. Việc tiếp nhận không đồng nghĩa năng lực đã trở thành một phần độc lập của chủ thể. Khi có ảnh hưởng đến cốt truyện, cần phân biệt: năng lực đã trở thành một phần cấu trúc/khả năng của chủ thể; năng lực chỉ được duy trì nhờ nguồn hỗ trợ bên ngoài; hoặc chủ thể chỉ được phép vận dụng trong điều kiện hay thời hạn nhất định. Có thể xét nguồn duy trì, quyền vận dụng, điều kiện chấm dứt và mức độ phụ thuộc mà không cần thiết lập một cơ chế khế ước phổ quát.
 
 ### 3.6. Nguồn gốc chưa được nhận biết
 
@@ -256,7 +260,7 @@ Năng lực đặc thù có thể hỗ trợ sản xuất, bảo vệ, xử lý 
 | 25 — Vận mệnh, nhân quả và thời gian | Các năng lực liên quan vận mệnh/thời gian phải tuân theo phạm vi nghiên cứu và giới hạn tại đây. |
 | 26 — Tuần hoàn năng lượng thế giới | Nguồn lực, tuần hoàn và chuyển hóa năng lượng. |
 | 27 — Cấu trúc không gian | Năng lực tác động không gian hoặc di chuyển liên vùng/liên giới. |
-| 30 — Tín ngưỡng và thiết chế văn hóa | Tín ngưỡng có thể duy trì tồn tại hoặc cung cấp sức mạnh cho một số thực thể có khả năng tiếp nhận; không tự động đồng nhất với thần thông. |
+| 30 — Tín ngưỡng và thiết chế văn hóa | Đối với một số thực thể có khả năng tiếp nhận, tín ngưỡng có thể vừa góp phần duy trì sự tồn tại, vừa cung cấp sức mạnh để vận dụng; hai chức năng cần được phân biệt. Không phải mọi tín ngưỡng đều chuyển thành sức mạnh chiến đấu hoặc mọi thực thể đều có khả năng tiếp nhận. Module 37 không tự thiết lập cơ chế chuyển hóa tín ngưỡng thành thần thông/năng lực đặc thù, cũng không tự quy đổi công đức, khí vận hay nhân quả thành năng lực. |
 | 34 — Cơ chế tiến giai | Phân biệt phát triển năng lực với tiến giai cảnh giới. |
 | 35 — Chiến đấu và vận dụng năng lực | Cách dùng năng lực trong xung đột, công–thủ và chiến thuật. |
 | 36 — Pháp bảo, vũ khí và trang bị | Vật phẩm có thể hỗ trợ/mô phỏng hiệu ứng, không đồng nghĩa sở hữu năng lực gốc. |
@@ -282,4 +286,4 @@ Năng lực đặc thù có thể hỗ trợ sản xuất, bảo vệ, xử lý 
 
 Module 37 thiết lập khung nghiên cứu về thần thông, bí thuật, cấm thuật và năng lực đặc thù theo hướng phân biệt bản chất năng lực với phương thức vận dụng, điều kiện tiếp nhận, giới hạn, chi phí và hệ quả.
 
-Tài liệu giữ trạng thái **PROVISIONAL — Draft 0.1**, chờ tác giả phản biện và duyệt. Các nhóm phân loại và mô hình nêu trong tài liệu không tự động trở thành CANON. Không có danh mục năng lực cụ thể hoặc cơ chế đặc thù nào được xác lập trong bản nháp này.
+Tài liệu giữ trạng thái **PROVISIONAL — Draft 0.2**; tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương, còn các nhóm phân loại, mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN. Không có danh mục năng lực cụ thể hoặc cơ chế đặc thù nào được xác lập. Không có danh mục năng lực cụ thể hoặc cơ chế đặc thù nào được xác lập trong bản nháp này.
