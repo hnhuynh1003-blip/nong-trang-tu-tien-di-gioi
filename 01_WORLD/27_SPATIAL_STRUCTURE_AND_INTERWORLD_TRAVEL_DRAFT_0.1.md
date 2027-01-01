@@ -370,6 +370,9 @@ Trước khi sử dụng một bí cảnh, cổng dịch chuyển hoặc hành t
 
 - Di tích và bí cảnh cần có nguồn gốc không gian, lịch sử hình thành, chức năng ban đầu, tình trạng hiện tại và điều kiện tiếp cận.
 - Có thể tồn tại khu vực lưu giữ dấu vết thời gian hoặc có dòng chảy thời gian sai biệt; đây là hiện tượng cục bộ cần điều kiện và giới hạn riêng.
+- Sau biến động thời không, một số khu vực xa xôi có thể bị kẹt lại trong không gian–thời gian cũ do nhiều yếu tố kết hợp. Trạng thái phổ biến là thời gian bên trong vẫn tiếp diễn nhưng không đồng bộ với thế giới bên ngoài; cư dân và văn minh vẫn có thể phát triển theo dòng thời gian riêng.
+- Thời gian đình trệ hoàn toàn là trường hợp đặc biệt. Nơi linh mạch từng nuôi dưỡng/bảo tồn nữ chính là một trường hợp như vậy; trạng thái này không đại diện cho mọi vùng thời không bị lệch.
+- Những khu vực bị bảo lưu có thể giữ lại sự hiện diện hoặc sự kiện liên quan đến nữ chính từ thời đại cũ, dù nàng không xuất hiện tại đó trong kiếp 3. Không xem đây là bằng chứng có hai thân thể nữ chính cùng tồn tại.
 - Không đồng nhất một bí cảnh với một nhánh lịch sử. Không mặc định mọi phó bản, động thiên, di tích hoặc vùng phong ấn đều có thời gian khác biệt.
 - Các địa điểm có dấu vết quay ngược thời gian cần được thiết kế phối hợp với Module 25; không dùng dị thường thời gian để giải thích thay cho cơ chế ba kiếp.
 - Bảo tàng, thư khố, đền thờ và tổ chức khảo cổ là thiết chế hiện tại lưu giữ/diễn giải di sản, không phải bản thân di tích cổ.
