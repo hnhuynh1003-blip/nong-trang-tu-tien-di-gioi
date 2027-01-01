@@ -431,3 +431,19 @@ Có thể để các nguồn mâu thuẫn. Ví dụ: đền thờ kể rằng m�
 Bản v0.1 thiết lập khung xã hội–tín ngưỡng–địa điểm cho lưu vực C ở cấp độ khu vực. Đã có sáu cộng đồng tiêu biểu, sáu hình tượng thần linh được thờ phụng, các dạng thiết chế tôn giáo, mạng lưới địa điểm và cách sử dụng chúng cho hai tuyến cốt truyện.
 
 **Tất cả nội dung trong tài liệu này là PROVISIONAL.** Tên gọi chỉ là tên làm việc; không xác lập chủng tộc độc quyền, quốc gia, bản đồ, thần linh có thật, thế lực cuối cùng hoặc nhân vật cụ thể. Chỉ chuyển một phần thành CANON khi tác giả duyệt rõ.
+
+
+---
+
+## PHỤ LỤC HIỆU CHỈNH — DI SẢN TÍN NGƯỠNG LIÊN QUAN ĐẾN NỮ CHÍNH KIẾP 1
+
+**Trạng thái:** Sự tồn tại của hai cộng đồng thờ phụng là thiết lập tác giả xác nhận; tên cộng đồng, địa điểm, nghi thức cụ thể và cách diễn giải vẫn OPEN.
+
+- Có hai cộng đồng đặc biệt duy trì tín ngưỡng đối với nữ chính kiếp 1: một cộng đồng thuộc Nhân giới và một bộ tộc thuộc Ma giới.
+- Cả hai từng được nữ chính kiếp 1 giúp đỡ. Tín ngưỡng được truyền qua nhiều thế hệ, không phải một phong trào mới xuất hiện ở thời đại hiện tại.
+- Dấu vết có thể gồm tượng thờ, tranh, bích họa, cổ thư, truyền thuyết, vật phẩm và nghi lễ. Chưa xác nhận loại dấu vết nào bắt buộc phải có ở cả hai cộng đồng.
+- Hai cộng đồng có thể diễn giải hình tượng nữ chính khác nhau do lịch sử, văn hóa và trải nghiệm riêng, nhưng vẫn có khả năng lưu giữ một số dấu vết chung để người đọc dần nhận ra mối liên hệ.
+- Không tự đặt tên, biểu tượng độc quyền, địa danh hoặc giáo lý hoàn chỉnh cho hai cộng đồng trước khi tác giả duyệt.
+- Tín ngưỡng này là di sản lịch sử và manh mối khám phá cho nữ chính kiếp 3; không tự động cấp lại thần lực hoặc khiến nàng lập tức nhận ra thân phận.
+- Cần phân biệt: ký ức/tư liệu về người được thờ phụng; niềm tin của cộng đồng; năng lượng tín ngưỡng thực sự được tạo ra; khả năng một thực thể tiếp nhận và vận dụng năng lượng đó.
+- Hồ sơ cộng đồng chi tiết sẽ được phát triển sau khi Module 30 xác lập khung chung.
