@@ -258,4 +258,4 @@ Module 34 có thể hỗ trợ:
 - Chưa xác lập thông số, thời gian, tỷ lệ thành công, phẩm cấp tài nguyên hoặc cơ chế vi mô.
 - Tác giả đã duyệt khung hồ sơ nguồn đại cương sau rà soát Draft 0.2; các mô hình, ví dụ và chi tiết cụ thể tiếp tục PROVISIONAL/OPEN. Không phát sinh CANON mới.
 
-**Trạng thái cuối:** PROVISIONAL — chờ tác giả phản biện và duyệt.
+**Trạng thái cuối:** PROVISIONAL — tác giả đã duyệt khung hồ sơ nguồn đại cương; các mô hình và chi tiết cụ thể vẫn PROVISIONAL/OPEN.
