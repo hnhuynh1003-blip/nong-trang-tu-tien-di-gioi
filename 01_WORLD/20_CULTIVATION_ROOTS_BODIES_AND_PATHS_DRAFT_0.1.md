@@ -365,3 +365,14 @@ Trước khi viết một năng lực tu luyện:
 10. Có mâu thuẫn với học thuyết năng lượng đang là OPEN?
 
 **Kết luận:** Module 20 đề xuất một khung tu luyện đa hệ. Ngũ hành là nền phân loại chính trong một số truyền thống, nhưng không phải bản đồ duy nhất của thực tại. Linh căn chỉ là một yếu tố trong tổ hợp thiên phú, thể chất, kiến thức, tài nguyên và lựa chọn cá nhân.
+
+
+---
+
+## PHỤ LỤC LIÊN KẾT — TU LUYỆN QUA CÁC THỜI ĐẠI
+
+- Môi trường tu luyện thời đại thần linh có độ dư thừa linh mạch vượt xa thời đại hiện tại; đây là khác biệt nền tảng về điều kiện môi trường, không tự động chứng minh mọi cá thể cổ đại mạnh hơn mọi tu sĩ hiện tại.
+- Thần linh cổ đại duy trì thần thể và thi triển thần thông bằng cách vận dụng năng lượng linh mạch. Không lấy cơ chế này làm mô hình mặc định cho tiên nhân hoặc tu sĩ.
+- Tu luyện hiện tại cần được đánh giá trong điều kiện nguồn năng lượng, độ tinh khiết, khả năng tiếp cận, kỹ thuật, công pháp, cơ thể và hạ tầng khác thời cổ đại.
+- Di sản cổ đại có thể cung cấp công pháp, tri thức, vật phẩm hoặc môi trường tu luyện, nhưng không bảo đảm người hiện tại tương thích hay có thể khai thác trọn vẹn.
+- Khi so sánh hai thời đại, phải tách các tiêu chí: năng lượng, thể chất, kỹ thuật, tri thức, khả năng chữa trị, độ bền, quy mô và hiệu suất.
