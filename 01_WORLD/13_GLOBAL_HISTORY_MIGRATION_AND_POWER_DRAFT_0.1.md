@@ -341,3 +341,51 @@ Mỗi khu vực mới (A, B, D, E và các vùng khác) được phát triển t
 Bản nháp 0.1 cung cấp một khung lịch sử và quyền lực dùng chung cho toàn thế giới, đồng thời mở rộng phạm vi phát triển vượt khỏi lưu vực C. C đã có hồ sơ địa phương tương đối rõ; A, B, D và E mới có vai trò địa lý làm việc và cần được phát triển song song theo cùng một bộ câu hỏi.
 
 **Toàn bộ nội dung trong tài liệu này là PROVISIONAL.** Đây là khung tổ chức và giả thuyết thiết kế, không phải lịch sử khách quan đã chốt, không xác lập tên quốc gia/thế lực/nhân vật, không biến các giả thuyết thành CANON. Tác giả duyệt từng lớp trước khi chuyển trạng thái.
+
+
+---
+
+## PHỤ LỤC HIỆU CHỈNH — NIÊN BIỂU THẾ GIỚI, DI SẢN VÀ CÁC TẦNG LỊCH SỬ
+
+**Trạng thái:** Các quan hệ lịch sử khái quát được ghi nhận theo xác nhận của tác giả; niên đại tuyệt đối, thời lượng từng thời đại và vị trí cụ thể vẫn OPEN.
+
+### 1. Những mốc lịch sử cần thể hiện rõ
+- Thân thể nữ chính đã được diễn sinh từ hàng chục triệu năm trước; đây là mốc nguồn gốc thân thể, không được tự động đồng nhất với thời điểm nàng bắt đầu có nhận thức hoặc thực hiện sứ mệnh.
+- Thời đại thần linh cổ đại có linh mạch dư thừa, là giai đoạn văn minh thần linh phát triển mạnh.
+- Chư Thần Chiến khiến phần lớn thần linh cổ đại ngã xuống; năng lượng còn lại có thể hoàn trả linh mạch.
+- Sau thời đại thần linh, thế hệ tiên nhân phát triển; Tiên giới và Thiên Đình dần hình thành.
+- Xung đột kéo dài giữa Tiên giới và Ma giới góp phần làm nứt gãy/liên kết Lục giới biến đổi.
+- Đến thời đại nguyên tác, Nhân giới đã phát triển thành thế giới tu tiên có nền văn minh riêng, khoảng cách kết nối/giao tiếp/ảnh hưởng với Tiên giới lớn hơn trước. Không mặc định mọi liên hệ hoàn toàn bị cắt đứt.
+
+### 2. Khung sáu thời đại
+Giữ nguyên tên sáu thời đại đã được duyệt ở cấp khung: Sơ Khai; Vạn Tộc Khai Minh; Thịnh Thế Vạn Pháp; Đại Kiếp Phân Thiên; Chư Tộc Phân Trị; Hiện Tại. Cần xây dựng bảng niên biểu chi tiết hơn trong một vòng nghiên cứu riêng, xác định:
+- Ranh giới và tiêu chí chuyển thời đại.
+- Những biến cố có tính toàn cầu và những biến cố chỉ diễn ra ở một khu vực.
+- Tình trạng linh mạch, dân cư, chủng tộc, văn minh, giao thông và thiết chế quyền lực.
+- Mức độ chắc chắn của từng nguồn sử liệu.
+
+Không tự đặt số năm hoặc độ dài từng thời đại khi chưa có quyết định của tác giả.
+
+### 3. Khảo cổ học và tầng di sản
+Lịch sử cần có bằng chứng vật chất và địa điểm để nhân vật khám phá, không chỉ tồn tại trong lời kể. Các nhóm di sản có thể nghiên cứu:
+- Tàn tích đô thị, công trình, đường cổ, thủy lợi, cầu cảng và cơ sở sản xuất.
+- Đền thờ, thần điện, tượng, bia ký, tranh tường, vật phẩm nghi lễ và nghĩa địa.
+- Chiến trường cổ, khu vực bị phong ấn, công trình phòng thủ và di tích hậu chiến.
+- Thư khố, cổ thư, bản đồ, kho lưu trữ và bảo tàng do các thế lực hiện tại quản lý.
+- Bí cảnh/phó bản có nguồn gốc lịch sử xác định, chứa thử thách, tri thức, tài nguyên hoặc dấu vết văn minh.
+- Địa vực có sai biệt dòng chảy thời gian hoặc dấu vết can thiệp thời gian, chỉ sử dụng khi cơ chế được Module 25 và 27 hỗ trợ.
+
+### 4. Phân biệt năm lớp mô tả
+1. **Thời đại:** khoảng thời gian lịch sử quy mô lớn.
+2. **Sự kiện/lớp biến cố:** chiến tranh, di cư, kiến lập, sụp đổ, truyền bá tri thức.
+3. **Di chỉ/địa tầng:** vị trí vật chất lưu giữ dấu vết của sự kiện.
+4. **Dị thường thời gian:** hiện tượng cục bộ, không đồng nghĩa một dòng lịch sử khác.
+5. **Thiết chế lưu giữ hiện tại:** bảo tàng, thư khố, đền thờ, học cung, tông môn hoặc cơ quan khảo cổ.
+
+Một địa điểm có thể chứa nhiều lớp lịch sử; tư liệu ở các nơi có thể mâu thuẫn hoặc bị diễn giải sai. Không phải mọi di tích đều liên quan trực tiếp đến nữ chính.
+
+### 5. So sánh năng lực văn minh qua thời đại
+- Thời đại thần linh có ưu thế về độ dư thừa năng lượng linh mạch và quy mô phát triển thần thông/văn minh.
+- Thời đại hiện tại có nguồn lực hạn chế hơn nhưng có thể phát triển chuyên môn hóa, kỹ thuật tu luyện, tổ chức xã hội và phương pháp khai thác di sản.
+- Mọi so sánh cần chỉ rõ tiêu chí: năng lượng sẵn có, sức mạnh cá thể, tri thức, kỹ thuật, hạ tầng, sản xuất, chữa trị, giao thông hoặc quản trị.
+- Không kết luận “cổ đại vượt trội mọi mặt” hay “hiện tại yếu kém toàn diện” nếu chưa có bằng chứng theo từng lĩnh vực.
