@@ -280,3 +280,13 @@
 - Bổ sung khung quyền tài phán, địa vị pháp lý, quản trị đa chủng tộc, vùng tự trị/tranh chấp/ngoài quyền kiểm soát, quản trị tài nguyên–môi trường–nông nghiệp và quyền hạn tại cửa ngõ/bí cảnh.
 - Liên hệ thiết chế với đời sống nông trang: cư trú, đất, nước, giấy phép, thuế, hợp đồng, lao động và tranh chấp; không biến nữ chính thành trung tâm của hệ thống chính trị.
 - Cập nhật Master Story Bible và README. Module 28 giữ trạng thái PROVISIONAL; chưa chốt chính thể, luật, cơ quan xét xử, chế độ sở hữu hoặc quyền hạn cụ thể.
+
+
+## v3.5 — 01/01/2027
+- Tác giả duyệt Module 28; chuyển khung nguyên tắc quản trị nhiều tầng, phân loại quyền lực, pháp luật đa lớp, quyền tài phán, quản trị đa chủng tộc, vùng tự trị/tranh chấp và quản trị tài nguyên thành CANON ở cấp khung.
+- Làm rõ các chi tiết vẫn PROVISIONAL/OPEN: tên chính thể/tổ chức, luật cụ thể, cơ quan xét xử, chế độ sở hữu, địa vị pháp lý và quyền hạn thực tế.
+- Tạo Module 29 `01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md` về cấu trúc xã hội, tầng lớp và dân cư.
+- Bổ sung khung dân cư, nhóm nghề nghiệp, địa vị xã hội đa chiều, dịch chuyển xã hội, gia đình/thân tộc, giáo dục, đô thị–nông thôn, phường thị tu tiên, kinh tế hộ gia đình, bất bình đẳng, di cư và đời sống thường nhật.
+- Định hướng tham khảo có chọn lọc các mô-típ từ tiên hiệp, fantasy, truyện nông trang và mô hình xã hội lịch sử; không sao chép cấu trúc đặc thù của tác phẩm khác.
+- Liên kết Module 29 với Module 28 và tuyến nông trang; giữ cư dân và cộng đồng có mục tiêu, lợi ích, sinh kế độc lập với nữ chính.
+- Cập nhật Master Story Bible và README. Module 29 giữ trạng thái PROVISIONAL; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc giáo dục phổ quát.
