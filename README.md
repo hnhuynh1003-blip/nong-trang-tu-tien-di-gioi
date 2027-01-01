@@ -113,4 +113,5 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 ## Roadmap phát triển tiếp theo
 
 - [Project Roadmap — Module 23–56](00_PROJECT_ROADMAP_DRAFT_0.1.md) — **PROVISIONAL**, lưu trữ sáu cụm công việc tiếp theo: cơ chế vận hành thế giới; xã hội và nền văn minh; sức mạnh và chiến đấu; sinh thái/đời sống/nông trang; thế lực và quyền lực; đại cương và tuyến nhân vật. Đây là kế hoạch tổ chức, có thể điều chỉnh, không phải canon.
-- [Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới](01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md) — **PROVISIONAL**, bản nghiên cứu khởi tạo về điều kiện và tương tác, chuyển hóa, tích lũy, giới hạn chịu tải, nhân quả, tính liên tục bản thể, sinh mệnh, thích nghi, sinh thái, không gian, thời gian và giới hạn nhận thức.
+- [Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới](01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md) — **CANON ở cấp khung nguyên tắc**, gồm 12 nhóm quy luật nền và mô hình kiểm tra điều kiện/phạm vi/khả năng tiếp nhận/chi phí/dấu vết; cơ chế chi tiết vẫn OPEN/PROVISIONAL.
+- [Module 24 — Thiên Đạo và ý thức thế giới](01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md) — **PROVISIONAL**, so sánh các mô hình bản chất Thiên Đạo, giới hạn nhận thức/can thiệp và quan hệ với sinh linh, linh mạch, các thực thể đặc biệt.
