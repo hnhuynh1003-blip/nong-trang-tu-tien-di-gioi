@@ -271,3 +271,12 @@
 - Bổ sung môi trường trung gian, hậu cần liên giới, kinh tế, an ninh, quản trị cửa ngõ và rủi ro sinh thái.
 - Liên hệ giả thuyết thực thể ngoài thế giới xâm nhập qua tổn thương linh mạch/kết cấu không gian; giữ cấu trúc vũ trụ, số lượng thế giới và cơ chế dịch chuyển ở trạng thái PROVISIONAL/OPEN.
 - Đồng bộ Master Story Bible và README; không nâng giả thuyết Module 27 thành CANON.
+
+
+## v3.4 — 01/01/2027
+- Tạo Module 28 `01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md` về hệ thống quản trị, quyền lực và pháp luật toàn thế giới.
+- Xây dựng khung quản trị nhiều tầng từ cộng đồng cơ sở đến chính thể, thiết chế xuyên lãnh thổ và cơ chế phối hợp liên vùng; phân biệt quyền lực lãnh thổ, tài chính, cưỡng chế, tư pháp, chuyên môn và chính danh.
+- Phân tích quan hệ nhà nước–tông môn–gia tộc–thương hội–đền thờ; phân lớp luật thành văn, tập quán, quy tắc tổ chức, chuẩn mực nghề nghiệp và quy tắc khẩn cấp.
+- Bổ sung khung quyền tài phán, địa vị pháp lý, quản trị đa chủng tộc, vùng tự trị/tranh chấp/ngoài quyền kiểm soát, quản trị tài nguyên–môi trường–nông nghiệp và quyền hạn tại cửa ngõ/bí cảnh.
+- Liên hệ thiết chế với đời sống nông trang: cư trú, đất, nước, giấy phép, thuế, hợp đồng, lao động và tranh chấp; không biến nữ chính thành trung tâm của hệ thống chính trị.
+- Cập nhật Master Story Bible và README. Module 28 giữ trạng thái PROVISIONAL; chưa chốt chính thể, luật, cơ quan xét xử, chế độ sở hữu hoặc quyền hạn cụ thể.
