@@ -203,3 +203,47 @@ Trước khi viết một tình tiết liên quan vận mệnh/thời gian, cầ
 - Tình tiết có vô tình biến một nhân vật thành toàn tri/toàn năng hoặc phủ nhận ý chí của người khác không?
 
 **Kết luận trạng thái:** Module 25 là khung nghiên cứu PROVISIONAL. Không có cơ chế vi mô, mốc thời gian, phạm vi quay ngược hoặc lời giải ba kiếp nào được chuyển thành CANON chỉ bằng việc tạo tài liệu này.
+
+
+---
+
+## PHỤ LỤC HIỆU CHỈNH A — MÔ HÌNH BA KIẾP, MỘT THÂN THỂ VÀ CÁC LẦN QUAY NGƯỢC
+
+**Trạng thái:** Ghi nhận các dữ kiện tác giả đã xác nhận. Phụ lục này thay thế những câu trong bản nháp cũ mô tả ba kiếp như ba bản thể độc lập, hoặc mặc định các nhánh thời gian song song đã được xác định cơ chế.
+
+### A.1. Nguyên tắc bản thể
+- Ba kiếp tương ứng ba giai đoạn/dòng thời gian trong lịch sử tồn tại của **cùng một thân thể**, không phải ba thân thể độc lập và không phải ba lần tái sinh thành ba cá thể khác nhau.
+- Thân thể nữ chính đã được diễn sinh từ hàng chục triệu năm trước. Nguồn gốc cổ xưa của thân thể không có nghĩa nữ chính đã sống liên tục với nhận thức hiện tại suốt toàn bộ khoảng thời gian đó.
+- Cần phân biệt thân thể, linh hồn, phần hồn, ý thức, ký ức, thần lực và liên kết giữa linh hồn với thân thể. Không dùng một khái niệm thay thế cho tất cả.
+
+### A.2. Kiếp 1
+- Nữ chính tồn tại trong thời đại cổ xưa với thân thể đã được diễn sinh từ trước; có thần thể/thần thông và khả năng tiếp nhận, vận dụng sức mạnh tín ngưỡng.
+- Nàng từng giúp đỡ nhiều cộng đồng/chủng tộc; một số cộng đồng duy trì việc thờ phụng nàng qua nhiều thế hệ.
+- Cuối kiếp, nàng sử dụng thần thông quay ngược thời gian. Hành động này tiêu hao sức mạnh khổng lồ và gây tổn thất nghiêm trọng cho bản thể/tồn tại. Không tự ý diễn giải tổn thất ấy thành một cơ chế phân thân hoặc tạo thân thể mới.
+
+### A.3. Kiếp 2
+- Vẫn là cùng thân thể đó sau lần quay ngược thời gian.
+- Nữ chính mất một phần hồn và bị thương. Khi tỉnh lại, thời gian thế giới đã đi đến giai đoạn tương ứng thời đại/nguyên tác.
+- Nàng tiếp tục tồn tại, xây dựng và phát triển trong giai đoạn này cho đến hạn cuối.
+- “Mất một phần hồn” ở kiếp 2 là dữ kiện riêng; không được gộp với tình trạng đứt/yếu liên kết linh hồn–thân thể ở kiếp 3.
+
+### A.4. Kiếp 3
+- Sau lần quay ngược tiếp theo, vẫn là cùng thân thể; không hình thành một thân thể nữ chính thứ ba.
+- Nữ chính đã sống khoảng 30 năm tại Địa Cầu. Khi xuyên vào thế giới này, nàng hợp nhất/tái hội tụ với thân thể và linh hồn vốn thuộc về thân thể ấy.
+- Do đã trải qua 30 năm sống ở một nơi khác, liên kết giữa linh hồn và thân thể bị mất hoặc suy yếu; nàng không có đủ thần lực để sử dụng những năng lực vốn có.
+- Không tự suy diễn rằng linh hồn Địa Cầu thay thế hoàn toàn linh hồn cũ, hoặc rằng phần hồn mất ở kiếp 2 chính là nguyên nhân duy nhất của tình trạng kiếp 3. Quan hệ giữa các phần hồn và quá trình tái kết nối vẫn cần tác giả làm rõ.
+- Nữ chính kiếp 3 phải tự phát triển con đường sức mạnh và đức tin thông qua hành động, lựa chọn và quan hệ do chính nàng tạo dựng. Tín ngưỡng cổ đại không tự động khôi phục thần lực.
+
+### A.5. Thời gian thế giới và nhánh lịch sử
+- Toàn thế giới vẫn tiếp tục vận hành theo dòng chảy thời gian của lịch sử thế giới; không mô tả thế giới như bị dừng lại chờ nữ chính.
+- Ba kiếp được tác giả mô tả là ba dòng thời gian nhưng cùng một thân thể quay ngược qua các giai đoạn. Cách các dòng thời gian liên hệ, có ghi đè, phân nhánh, bảo lưu hay một cơ chế khác vẫn cần mô tả chính xác hơn.
+- Cho đến khi có quyết định bổ sung, không tự khẳng định các lịch sử cũ bị xóa hoàn toàn, cũng không tự khẳng định tồn tại các vũ trụ song song độc lập. Các mô tả trước đây về “các nhánh song song không nhất thiết bị xóa sạch” chỉ là giả thuyết cũ, không phải kết luận.
+
+### A.6. Những điểm OPEN còn lại
+1. Lần quay ngược thứ nhất và thứ hai đưa cùng thân thể về mốc nào, theo cơ chế nào?
+2. “Ba dòng thời gian” được phân biệt ra sao với dòng thời gian liên tục của toàn thế giới?
+3. Phần hồn mất ở kiếp 2 hiện ở đâu và có còn liên hệ với cùng bản thể không?
+4. Quá trình nữ chính sống 30 năm ở Địa Cầu và tái hội tụ với thân thể/linh hồn diễn ra theo cơ chế nào?
+5. Những dấu vết nào của các lần quay ngược có thể được lưu giữ trong di tích, linh mạch, ký ức hoặc cấu trúc thời gian?
+
+Không tự trả lời các câu hỏi OPEN bằng cách thêm thân thể, bản sao hoặc cơ chế luân hồi chưa được tác giả xác nhận.
