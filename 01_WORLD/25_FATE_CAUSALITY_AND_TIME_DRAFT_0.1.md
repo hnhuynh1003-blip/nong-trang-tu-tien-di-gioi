@@ -258,3 +258,17 @@ Không tự trả lời các câu hỏi OPEN bằng cách thêm thân thể, b�
 - Không đồng nhất khí vận với vận mệnh hoặc nhân quả. Khí vận có thể liên hệ với xu thế và khả năng phát triển, nhưng quan hệ chính xác với cấu trúc vận mệnh, chuỗi nhân quả và xác suất sự kiện vẫn OPEN.
 - Khí vận không quyết định tuyệt đối kết quả; lựa chọn, hành động, năng lực và điều kiện thực tế vẫn có vai trò.
 - Chưa xác định phương pháp đo lường, đơn vị, cách tích lũy, chuyển giao, tranh đoạt hoặc can thiệp khí vận.
+
+
+## PHỤ LỤC NGHIÊN CỨU B — QUAN HỆ KHÍ VẬN CÁ NHÂN VÀ TẬP THỂ
+
+**Trạng thái: CANON ở cấp nguyên tắc theo xác nhận của tác giả; cơ chế chi tiết OPEN.**
+
+- Khí vận cá nhân và khí vận tập thể có thể liên hệ, ảnh hưởng và đóng góp cho nhau.
+- Cá nhân có thành tựu, năng lực hoặc ảnh hưởng có thể góp phần thúc đẩy gia tộc, tông môn, cộng đồng, quốc gia hay thế lực phát triển.
+- Ngược lại, tập thể có vận thế và nền tảng phát triển tốt có thể tạo điều kiện, tài nguyên và cơ hội để nâng đỡ các cá nhân.
+- Quan hệ này là hai chiều nhưng không phải chuyển giao tự động, không bảo đảm thành công hoặc chiến thắng. Năng lực, lựa chọn, hành động và điều kiện thực tế vẫn quyết định kết quả cụ thể.
+- Mỗi cá nhân và tập thể vẫn có vận thế, ý chí và con đường phát triển riêng; không mặc định một cá nhân là nguyên nhân duy nhất khiến tập thể hưng thịnh hoặc suy vong.
+- Không có nhân vật nào, kể cả nữ chính, mặc định là trung tâm của toàn bộ khí vận thế giới. Nữ chính có thể góp phần vào vận thế của những cộng đồng mình từng giúp, trong khi các cộng đồng ấy vẫn phát triển theo lựa chọn và con đường riêng.
+- Giữ cách hiểu đơn giản, trực quan; không cần công thức, đơn vị đo hoặc hệ thống trao đổi khí vận phức tạp nếu cốt truyện chưa cần.
+
