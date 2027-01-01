@@ -161,7 +161,8 @@ Không biến khác biệt sinh học thành khuôn mẫu nghề nghiệp hoặc
 ## 9. Ranh giới với các module liên quan
 
 - **Module 17–18:** danh mục loài, sinh vật, thực vật, động vật và công dụng; không thay thế hồ sơ sinh học của chủng tộc có trí tuệ.
-- **Module 20:** nền tảng sinh mệnh, linh căn, thể chất và các mô hình tu luyện; Module 38 chỉ so sánh khác biệt giữa các đối tượng.
+- **Module 20:** nền tảng sinh mệnh, linh căn, thể chất và các mô hình tu luyện; phần so sánh trong Module 20 chỉ là ghi nhận sơ bộ gắn với tu luyện, còn Module 38 phụ trách phương pháp so sánh đa tiêu chí.
+- **Module 21:** nghề nghiệp, đào tạo và truyền thừa; Module 38 chỉ tham chiếu khi các yếu tố này ảnh hưởng đến năng lực được tích lũy hoặc phương thức phát triển.
 - **Module 23:** quy luật nền tảng và giới hạn vận hành; Module 38 không tạo ngoại lệ quy luật theo chủng tộc.
 - **Module 26:** tuần hoàn năng lượng, linh mạch, linh khí và ma khí.
 - **Module 29:** hệ quả xã hội của khác biệt dân cư, địa vị, cơ hội và bất bình đẳng; Module 38 không xây dựng lại phân tầng xã hội.
