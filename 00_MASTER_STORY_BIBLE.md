@@ -863,3 +863,11 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 - Chỉ mở rộng khi yếu tố đó trở thành mắt xích quan trọng của cốt truyện hoặc khi thiếu chi tiết sẽ gây mâu thuẫn.
 - Giữ rõ CANON / PROVISIONAL / OPEN; không nâng đề xuất thành CANON chỉ vì đã được ghi vào tài liệu.
 - Nguyên tắc này không cho phép giản lược hoặc sửa đổi các CANON nền tảng đã được tác giả duyệt.
+
+## Module 33 — Quan hệ liên chủng tộc và ngoại giao (PROVISIONAL)
+
+- Tạo hồ sơ nguồn đại cương `01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md`.
+- Phạm vi: các cấp độ quan hệ cá nhân, cộng đồng, tổ chức và chính thể; hợp tác/phụ thuộc; cạnh tranh/xung đột; ngoại giao; hiệp ước; giao lưu văn hóa; điều kiện cùng tồn tại giữa các chủng tộc.
+- Phân định với Module 13/15 (lịch sử, di cư, mạng lưới và nhóm hiệp ước), Module 28 (quản trị/pháp luật), Module 29 (cấu trúc xã hội), Module 30 (tín ngưỡng), Module 31 (tri thức/thông tin) và Module 32 (giao thông/truyền tin).
+- Chưa xác lập chủng tộc nào có chính quyền đại diện duy nhất; chưa đặt tên liên minh, hiệp ước, cơ quan ngoại giao hoặc sự kiện cụ thể.
+- Toàn bộ khung Module 33 giữ PROVISIONAL, chờ tác giả rà soát; không phát sinh CANON mới.
