@@ -449,3 +449,10 @@
 - Bổ sung ranh giới với Module 21 và làm rõ Module 30: tín ngưỡng có thể duy trì tồn tại hoặc cung cấp sức mạnh cho một số thực thể có khả năng tiếp nhận; không tự đặt cơ chế chuyển hóa tín ngưỡng, công đức, khí vận hoặc nhân quả thành năng lực.
 - Đồng bộ dẫn chiếu Module 37 trong Module 35 và Module 36; cập nhật README và Master Story Bible.
 - Module 37 tiếp tục PROVISIONAL: tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương; mô hình/chi tiết cụ thể vẫn PROVISIONAL/OPEN. Không phát sinh CANON mới.
+
+
+## v3.19 — 01/01/2027
+- Tác giả duyệt phạm vi và cấu trúc đề xuất Module 38; tạo `01_WORLD/38_INTERRACIAL_CAPABILITY_COMPARISON_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về so sánh năng lực liên chủng tộc.
+- Xây dựng phương pháp so sánh theo từng tiêu chí: nền tảng sinh mệnh/thể chất, tiếp nhận và vận dụng năng lượng, trưởng thành, nhận thức/giác quan, năng lực thực tế, môi trường, khác biệt cá thể, truyền thống và công cụ.
+- Tự rà soát ranh giới với Module 17–20, 23, 26, 29, 31–37; làm rõ không dùng đặc điểm một cá thể để khái quát toàn chủng tộc, không đồng nhất tiềm năng với thành tựu và không tạo thứ hạng tổng thể.
+- Cập nhật README và Master Story Bible. Module 38 giữ PROVISIONAL; không xác lập đặc điểm cụ thể cho chủng tộc nào, không tạo bảng xếp hạng hoặc quy đổi sức mạnh phổ quát, không phát sinh CANON mới.
