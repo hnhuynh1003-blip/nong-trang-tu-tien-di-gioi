@@ -125,7 +125,7 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 - [Module 28 — Hệ thống quản trị, quyền lực và pháp luật toàn thế giới](01_WORLD/28_GLOBAL_GOVERNANCE_AND_LAW_DRAFT_0.1.md) — **CANON ở cấp khung nguyên tắc**; chi tiết chính thể, luật, cơ quan xét xử, chế độ sở hữu và quyền hạn cụ thể vẫn PROVISIONAL/OPEN.
 
 
-- [Module 29 — Cấu trúc xã hội, tầng lớp và dân cư](01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md) — **PROVISIONAL**, khung dân cư, nhóm nghề nghiệp, địa vị và phân tầng xã hội, dịch chuyển giai tầng, gia đình/thân tộc, giáo dục, đô thị–nông thôn, bất bình đẳng, di cư và đời sống thường nhật; tham khảo mô-típ tiên hiệp/fantasy/nông trang có chọn lọc.
+- [Module 29 — Cấu trúc xã hội, tầng lớp và dân cư](01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md) — **PROVISIONAL**, khung dân cư, nhóm nghề nghiệp, địa vị và phân tầng xã hội, dịch chuyển giai tầng, gia đình/thân tộc, cơ hội học tập ở góc nhìn xã hội, đô thị–nông thôn, bất bình đẳng, di cư và đời sống thường nhật; tham khảo mô-típ tiên hiệp/fantasy/nông trang có chọn lọc.
 
 - [Module 30 — Religion, Faith & Cultural Institutions](01_WORLD/30_RELIGION_FAITH_AND_CULTURAL_INSTITUTIONS_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.2; hồ sơ nguồn đại cương về bản chất tín ngưỡng, đối tượng thờ phụng, quan hệ với sức mạnh, vai trò cộng đồng và di sản; giữ ranh giới với khí vận/công đức.
 
