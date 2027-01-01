@@ -756,10 +756,10 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Xây dựng khung dân cư theo hộ gia đình, dòng họ, cộng đồng, đô thị, lãnh địa và mạng lưới liên vùng; theo dõi mật độ, cơ cấu tuổi, nghề nghiệp, đô thị hóa và di cư mà không ép số liệu cho mọi địa điểm.
 - Phân loại nhóm xã hội theo sinh kế: nông dân, thợ thủ công, thương nhân, lao động phụ thuộc, quan lại, học giả, tu sĩ, quân nhân, người du cư và cư dân khai hoang; không coi đây là đẳng cấp cố định.
 - Phân tích địa vị từ xuất thân, tài sản, nghề nghiệp, tu luyện, quan hệ và chính danh; tách sức mạnh cá nhân khỏi quyền lực kinh tế/pháp lý.
-- Bổ sung dịch chuyển xã hội, gia đình/thân tộc, giáo dục, truyền thừa, đô thị–nông thôn, phường thị tu tiên, kinh tế hộ gia đình, bất bình đẳng và nhịp sống thường nhật.
+- Bổ sung dịch chuyển xã hội, gia đình/thân tộc, cơ hội học tập và tiếp cận tri thức ở góc nhìn xã hội, đô thị–nông thôn, phường thị tu tiên, kinh tế hộ gia đình, bất bình đẳng và nhịp sống thường nhật. Khung giáo dục, thiết chế tri thức và hệ thống thông tin được tách sang Module 31.
 - Dùng mô-típ có chọn lọc từ tiên hiệp, fantasy, truyện nông trang và mô hình xã hội lịch sử; không sao chép cấu trúc đặc thù của tác phẩm khác.
 - Liên hệ xã hội với nông trang: quyền đất/nước, lao động, nghề nghiệp, thương mại, tiếp nhận cư dân và cộng đồng đa chủng tộc; cư dân cần có động cơ độc lập với nữ chính.
-- Toàn bộ mô hình và ví dụ trong Module 29 vẫn PROVISIONAL/OPEN; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc giáo dục phổ quát.
+- Toàn bộ mô hình và ví dụ trong Module 29 vẫn PROVISIONAL/OPEN; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc mức độ phổ cập giáo dục.
 - Tài liệu: 01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md.
 
 
@@ -826,7 +826,8 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Module 26: linh mạch, năng lượng thần linh và biến đổi qua thời đại.
 - Module 12–15: tín ngưỡng cộng đồng, lịch sử toàn cầu, khu vực và mạng lưới di sản.
 - Module 20, 27–29: tu luyện qua thời đại, cấu trúc bí cảnh, quản trị di tích và vai trò xã hội.
-- Module 30: Religion, Faith & Cultural Institutions — khung nghiên cứu tiếp theo.
+- Module 30: Religion, Faith & Cultural Institutions — hồ sơ nguồn đại cương.
+- Module 31: Education, Knowledge & Information — hồ sơ nguồn đại cương về giáo dục, tri thức và thông tin.
 
 
 ---
