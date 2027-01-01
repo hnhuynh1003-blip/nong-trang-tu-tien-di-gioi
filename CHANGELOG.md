@@ -456,3 +456,4 @@
 - Xây dựng phương pháp so sánh theo từng tiêu chí: nền tảng sinh mệnh/thể chất, tiếp nhận và vận dụng năng lượng, trưởng thành, nhận thức/giác quan, năng lực thực tế, môi trường, khác biệt cá thể, truyền thống và công cụ.
 - Tự rà soát ranh giới với Module 17–20, 23, 26, 29, 31–37; làm rõ không dùng đặc điểm một cá thể để khái quát toàn chủng tộc, không đồng nhất tiềm năng với thành tựu và không tạo thứ hạng tổng thể.
 - Cập nhật README và Master Story Bible. Module 38 giữ PROVISIONAL; không xác lập đặc điểm cụ thể cho chủng tộc nào, không tạo bảng xếp hạng hoặc quy đổi sức mạnh phổ quát, không phát sinh CANON mới.
+- Qua tự phản biện, làm rõ ranh giới với Module 20: phần so sánh chủng tộc trong Module 20 chỉ là ghi nhận sơ bộ gắn với nền tảng tu luyện; Module 38 phụ trách phương pháp so sánh đa tiêu chí. Bổ sung dẫn chiếu hai chiều để tránh trùng lặp và khái quát hóa các ví dụ PROVISIONAL.
