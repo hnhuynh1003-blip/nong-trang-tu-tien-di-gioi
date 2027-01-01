@@ -133,4 +133,4 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 
 - [Module 32 — Transportation & Communication](01_WORLD/32_TRANSPORTATION_AND_COMMUNICATION_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.1; hồ sơ nguồn đại cương về giao thông bộ/thủy/không, hạ tầng, vận tải hàng hóa, hậu cần, dịch vụ đưa tin, an toàn và khả năng tiếp cận.
 
-- [Module 33 — Interracial Relations & Diplomacy](01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.1; hồ sơ nguồn đại cương về quan hệ liên chủng tộc, hợp tác, cạnh tranh, xung đột, ngoại giao và giao lưu văn hóa; chưa xác lập liên minh/hiệp ước/cơ quan cụ thể.
+- [Module 33 — Interracial Relations & Diplomacy](01_WORLD/33_INTERRACIAL_RELATIONS_AND_DIPLOMACY_DRAFT_0.1.md) — **PROVISIONAL**, Draft 0.2; hồ sơ nguồn đại cương về quan hệ liên chủng tộc, tính chính danh của đại diện, hợp tác, cạnh tranh, xung đột, ngoại giao và cam kết; đã làm rõ ranh giới với Module 15, 23 và 28, chưa xác lập liên minh/hiệp ước/cơ quan cụ thể.
