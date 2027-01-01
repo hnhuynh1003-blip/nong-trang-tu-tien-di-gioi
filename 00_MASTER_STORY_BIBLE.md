@@ -800,3 +800,28 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Module 12–15: tín ngưỡng cộng đồng, lịch sử toàn cầu, khu vực và mạng lưới di sản.
 - Module 20, 27–29: tu luyện qua thời đại, cấu trúc bí cảnh, quản trị di tích và vai trò xã hội.
 - Module 30: Religion, Faith & Cultural Institutions — khung nghiên cứu tiếp theo.
+
+
+---
+
+## 13. Nguyên tắc xác định độ sâu hồ sơ và quản lý phạm vi — 01/01/2027
+
+**Trạng thái: CANON về phương pháp biên tập, áp dụng cho toàn dự án.**
+
+Độ sâu của hồ sơ thế giới phải tương xứng với mức độ quan trọng và nhu cầu thể hiện của yếu tố đó trong câu chuyện. Không xây dựng chi tiết chỉ vì có thể tưởng tượng hoặc vì muốn hệ thống hóa mọi khía cạnh của thế giới.
+
+### 13.1. Phân tầng mức độ
+- **Cốt lõi:** Ảnh hưởng trực tiếp đến nhân vật, cốt truyện, xung đột hoặc kết cục; cần nghiên cứu sâu và kiểm tra logic.
+- **Nền tảng:** Bảo đảm tính hợp lý và nhất quán của thế giới; chỉ cần đại cương, nguyên tắc và quan hệ giữa các yếu tố.
+- **Bổ trợ:** Chủ yếu làm nền cho một số tình tiết, lời kể hoặc bối cảnh; ưu tiên hồ sơ nguồn ngắn gọn, đủ để tham chiếu.
+- **Trang trí:** Không ảnh hưởng đáng kể đến logic hoặc diễn biến; chỉ bổ sung khi thực sự cần cho cảnh truyện.
+
+### 13.2. Cấu trúc tối thiểu của hồ sơ nguồn
+Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản chất/khái niệm, nguồn gốc, đặc điểm hoặc biến thể, quan hệ với các yếu tố khác, khả năng khai thác trong truyện và giới hạn/điểm còn mở. Không bắt buộc mọi hồ sơ phải có đủ mọi mục.
+
+### 13.3. Quy tắc kiểm soát phạm vi
+- Không biến một chủ đề phụ thành hệ thống hoàn chỉnh nếu truyện không có nhu cầu sử dụng.
+- Không đào sâu giáo lý, nghi lễ, chức vụ, biểu tượng, thông số hoặc cơ chế vi mô chỉ để lấp đầy hồ sơ.
+- Chỉ mở rộng khi yếu tố đó trở thành mắt xích quan trọng của cốt truyện hoặc khi thiếu chi tiết sẽ gây mâu thuẫn.
+- Giữ rõ CANON / PROVISIONAL / OPEN; không nâng đề xuất thành CANON chỉ vì đã được ghi vào tài liệu.
+- Nguyên tắc này không cho phép giản lược hoặc sửa đổi các CANON nền tảng đã được tác giả duyệt.
