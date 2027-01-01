@@ -793,6 +793,14 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Không mặc định mọi bí cảnh có dòng thời gian riêng hoặc mọi di tích đều liên quan nữ chính.
 - Việc khai thác di sản phải có điều kiện, rủi ro, quyền tiếp cận và giới hạn tương thích.
 
+### 12.7. Khí vận, tín ngưỡng và công đức
+- Khí vận được nghiên cứu theo hướng vừa phản ánh xu thế phát triển, vừa có khả năng tác động đến cơ duyên, sự kiện và hướng phát triển của cá nhân, cộng đồng, thế lực, địa vực hoặc thế giới.
+- Khí vận có thể biến đổi tự nhiên theo quá trình vận hành và phát triển; đồng thời có thể bị tác động có chủ đích. Tác động gián tiếp qua hành động/phát triển và tác động trực tiếp bằng phương pháp đặc biệt đều được cho phép ở cấp định hướng.
+- Khí vận không quyết định tuyệt đối tương lai; không thay thế ý chí, lựa chọn, năng lực và nhân quả. Phương pháp, chủ thể, điều kiện, cái giá và giới hạn can thiệp vẫn OPEN.
+- Khí vận của thần linh gắn với sự tồn tại của chính thần linh: kể cả khi ngủ say, nếu khí vận của thần linh tiêu tan/hết đi thì thần linh cũng tiêu tan. Không mặc định ngủ say giúp thần linh tồn tại vĩnh viễn.
+- Tín ngưỡng, công đức, khí vận và nhân quả cần được phân biệt; quan hệ và cơ chế tương tác giữa chúng chưa được xác định đầy đủ. Công đức hiện chưa được xác nhận là nguồn sức mạnh tu luyện trực tiếp.
+- Các điểm trên là định hướng được tác giả xác nhận ở cấp nguyên tắc; không tự đặt đơn vị đo, con số, công thức hoặc cơ chế chi tiết.
+ 
 ### 12.6. Tài liệu phụ thuộc cần đồng bộ
 - Module 24: Thiên Đạo và thực thể được diễn sinh.
 - Module 25: vận mệnh, hai lần quay ngược và tính liên tục bản thể.
