@@ -128,12 +128,12 @@ Chưa chốt việc quay ngược thời gian là:
 
 ### 7.1. Lần thứ nhất — Nữ chính
 
-Theo giả thuyết hiện tại:
-- Nữ chính kiếp đầu được đánh thức để thực hiện sứ mệnh tái lập trật tự.
-- Thế giới bị suy yếu bởi xung đột nội tại và nguy cơ xâm nhập từ thực thể bên ngoài.
-- Nàng sử dụng thần thông quay ngược thời gian nhằm cứu thế giới.
-- Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng và ý chí được truyền qua linh mạch.
-- Biến cố khiến một phần linh hồn bị phân tách/rơi khỏi dòng thời gian.
+Theo các dữ kiện đã xác nhận:
+- Nữ chính có thân thể nhân loại, được sinh ra bởi con người, bị bỏ rơi và vô tình rơi vào linh mạch. Linh mạch nuôi dưỡng/bảo tồn nàng trong thời gian rất dài; khi thời không nổi loạn và linh mạch hao tổn, ý chí Thiên Đạo truyền lời kêu gọi khiến nàng thức tỉnh khi vẫn là một đứa trẻ. Nàng trưởng thành dần sau khi rời khỏi nơi bảo tồn.
+- Nữ chính xuất hiện trong thời kỳ Chư Thần Chiến và tham gia tái lập thế giới. Nàng cùng Thần Vận Mệnh thiết lập lại thế giới, trong quá trình đó diễn sinh Tiên giới và Ma giới.
+- Về sau, Thần Vận Mệnh thao túng Tiên giới và Ma giới giao chiến, khiến thế giới suy thoái. Năng lượng còn lại của thần linh ngã xuống có thể hoàn trả linh mạch, nhưng nguồn linh lực vừa hoàn trả lại bị dẫn đi; cơ chế cụ thể thuộc phần phối hợp Module 26.
+- Khi thế giới tiếp tục suy yếu và đối diện nguy cơ, nữ chính sử dụng thần thông quay ngược thời gian. Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng/ý chí được truyền qua linh mạch.
+- Biến cố quay ngược thời gian gây tổn thất nghiêm trọng và có liên hệ với việc một phần linh hồn bị phân tách/rơi khỏi dòng thời gian.
 
 Câu hỏi OPEN: nàng quay ngược toàn bộ thế giới, một phần thế giới hay một cấu trúc lịch sử cụ thể? Phần linh hồn bị phân tách tồn tại ở đâu và bằng cách nào?
 
@@ -213,31 +213,39 @@ Trước khi viết một tình tiết liên quan vận mệnh/thời gian, cầ
 
 ### A.1. Nguyên tắc bản thể
 - Ba kiếp tương ứng ba giai đoạn/dòng thời gian trong lịch sử tồn tại của **cùng một thân thể**, không phải ba thân thể độc lập và không phải ba lần tái sinh thành ba cá thể khác nhau.
-- Thân thể nữ chính đã được diễn sinh từ hàng chục triệu năm trước. Nguồn gốc cổ xưa của thân thể không có nghĩa nữ chính đã sống liên tục với nhận thức hiện tại suốt toàn bộ khoảng thời gian đó.
+- Nữ chính có thân thể nhân loại, được sinh ra bởi con người rồi bị bỏ rơi và vô tình rơi vào linh mạch. Linh mạch nuôi dưỡng/bảo tồn nàng trong thời gian rất dài; không diễn sinh thân thể hay linh hồn của nàng.
+- Trong thời gian được bảo tồn, thân thể ở trạng thái đình trệ đặc biệt, không phát triển theo quy luật sinh trưởng thông thường. Nàng thức tỉnh khi vẫn là một đứa trẻ và chỉ bắt đầu trưởng thành sau khi rời khỏi nơi bảo tồn. Không đồng nhất thời gian tồn tại của thân thể với tuổi sinh trưởng, tuổi nhận thức hoặc thời gian trải nghiệm.
 - Cần phân biệt thân thể, linh hồn, phần hồn, ý thức, ký ức, thần lực và liên kết giữa linh hồn với thân thể. Không dùng một khái niệm thay thế cho tất cả.
 
 ### A.2. Kiếp 1
-- Nữ chính tồn tại trong thời đại cổ xưa với thân thể đã được diễn sinh từ trước; có thần thể/thần thông và khả năng tiếp nhận, vận dụng sức mạnh tín ngưỡng.
+- Nữ chính có thân thể nhân loại, không phải thần thể do Thiên Đạo diễn sinh. Sau khi được linh mạch bảo tồn trong thời gian dài, nàng thức tỉnh khi vẫn là một đứa trẻ và trưởng thành dần sau khi rời khỏi nơi bảo tồn.
+- Nàng xuất hiện trong giai đoạn Chư Thần Chiến, tham gia tái lập thế giới và cùng Thần Vận Mệnh thiết lập lại thế giới; trong quá trình đó diễn sinh Tiên giới và Ma giới.
 - Nàng từng giúp đỡ nhiều cộng đồng/chủng tộc; một số cộng đồng duy trì việc thờ phụng nàng qua nhiều thế hệ.
-- Cuối kiếp, nàng sử dụng thần thông quay ngược thời gian. Hành động này tiêu hao sức mạnh khổng lồ và gây tổn thất nghiêm trọng cho bản thể/tồn tại. Không tự ý diễn giải tổn thất ấy thành một cơ chế phân thân hoặc tạo thân thể mới.
+- Về sau, Thần Vận Mệnh thao túng Tiên giới và Ma giới giao chiến, khiến thế giới suy thoái. Năng lượng thần linh ngã xuống có thể hoàn trả linh mạch, nhưng nguồn linh lực vừa hoàn trả lại bị dẫn đi; cơ chế cụ thể còn phối hợp Module 26.
+- Cuối kiếp, nữ chính sử dụng thần thông quay ngược thời gian. Hành động này tiêu hao sức mạnh khổng lồ và gây tổn thất nghiêm trọng cho bản thể/tồn tại. Không tự ý diễn giải tổn thất ấy thành một cơ chế phân thân hoặc tạo thân thể mới.
 
 ### A.3. Kiếp 2
-- Vẫn là cùng thân thể đó sau lần quay ngược thời gian.
-- Nữ chính mất một phần hồn và bị thương. Khi tỉnh lại, thời gian thế giới đã đi đến giai đoạn tương ứng thời đại/nguyên tác.
-- Nàng tiếp tục tồn tại, xây dựng và phát triển trong giai đoạn này cho đến hạn cuối.
+- Vẫn là cùng thân thể đó sau lần quay ngược thời gian; không có thân thể nữ chính thứ hai.
+- Nữ chính rơi vào trạng thái ngủ say và đi qua giai đoạn chiến đấu/tái lập thế giới trong trạng thái ấy; không được mặc định nàng trực tiếp xuất hiện hoặc hành động trong những sự kiện này ở kiếp 2.
+- Khi tỉnh lại, thời gian thế giới đã đi đến giai đoạn tương ứng thời đại/nguyên tác. Nữ chính mất một phần hồn và bị thương; nàng tiếp tục tồn tại, xây dựng và phát triển trong giai đoạn này cho đến hạn cuối.
 - “Mất một phần hồn” ở kiếp 2 là dữ kiện riêng; không được gộp với tình trạng đứt/yếu liên kết linh hồn–thân thể ở kiếp 3.
 
 ### A.4. Kiếp 3
 - Sau lần quay ngược tiếp theo, vẫn là cùng thân thể; không hình thành một thân thể nữ chính thứ ba.
+- Nữ chính cũng rơi vào trạng thái ngủ say qua giai đoạn chiến đấu và tái lập thế giới trong dòng thời gian liên quan; không mặc định nàng đã trực tiếp xuất hiện tại những địa điểm hoặc sự kiện chỉ được bảo lưu từ thời đại cũ.
 - Nữ chính đã sống khoảng 30 năm tại Địa Cầu. Khi xuyên vào thế giới này, nàng hợp nhất/tái hội tụ với thân thể và linh hồn vốn thuộc về thân thể ấy.
 - Do đã trải qua 30 năm sống ở một nơi khác, liên kết giữa linh hồn và thân thể bị mất hoặc suy yếu; nàng không có đủ thần lực để sử dụng những năng lực vốn có.
 - Không tự suy diễn rằng linh hồn Địa Cầu thay thế hoàn toàn linh hồn cũ, hoặc rằng phần hồn mất ở kiếp 2 chính là nguyên nhân duy nhất của tình trạng kiếp 3. Quan hệ giữa các phần hồn và quá trình tái kết nối vẫn cần tác giả làm rõ.
 - Nữ chính kiếp 3 phải tự phát triển con đường sức mạnh và đức tin thông qua hành động, lựa chọn và quan hệ do chính nàng tạo dựng. Tín ngưỡng cổ đại không tự động khôi phục thần lực.
 
-### A.5. Thời gian thế giới và nhánh lịch sử
-- Toàn thế giới vẫn tiếp tục vận hành theo dòng chảy thời gian của lịch sử thế giới; không mô tả thế giới như bị dừng lại chờ nữ chính.
+### A.5. Thời gian thế giới, nhánh lịch sử và vùng thời không bị bảo lưu
+- Toàn thế giới vẫn tiếp tục vận hành theo dòng chảy thời gian; không mô tả toàn thế giới như bị dừng lại chờ nữ chính.
 - Ba kiếp được tác giả mô tả là ba dòng thời gian nhưng cùng một thân thể quay ngược qua các giai đoạn. Cách các dòng thời gian liên hệ, có ghi đè, phân nhánh, bảo lưu hay một cơ chế khác vẫn cần mô tả chính xác hơn.
-- Cho đến khi có quyết định bổ sung, không tự khẳng định các lịch sử cũ bị xóa hoàn toàn, cũng không tự khẳng định tồn tại các vũ trụ song song độc lập. Các mô tả trước đây về “các nhánh song song không nhất thiết bị xóa sạch” chỉ là giả thuyết cũ, không phải kết luận.
+- Biến động thời không gắn với việc quay ngược có thể không tác động đồng bộ đến mọi khu vực. Một số nơi xa xôi, do nhiều yếu tố kết hợp, có thể bị kẹt lại trong không gian–thời gian cũ.
+- Trạng thái phổ biến ở các khu vực bị lệch là thời gian bên trong vẫn tiếp diễn nhưng không đồng bộ với thế giới bên ngoài; sinh linh và cộng đồng vẫn có thể sinh trưởng, già đi và phát triển. Đình trệ hoàn toàn là trường hợp đặc biệt, không phải trạng thái mặc định.
+- Nơi linh mạch từng bảo tồn nữ chính là trường hợp đặc biệt có trạng thái đình trệ; việc thời không nổi loạn làm linh mạch hao tổn và góp phần chấm dứt trạng thái bảo tồn.
+- Một số khu vực bị bảo lưu có thể còn lưu giữ sự hiện diện hoặc sự kiện liên quan đến nữ chính từ thời đại cũ, dù nàng không xuất hiện tại đó trong kiếp 3. Đây không nhất thiết là sự trùng lặp của hai thân thể hay hai lần xuất hiện đồng thời; cơ chế không gian–thời gian cụ thể vẫn OPEN.
+- Không mặc định mọi bí cảnh có thời gian riêng, mọi dị thường đều do cùng một nguyên nhân, hoặc mọi khu vực bị lệch đều có cùng tốc độ thời gian.
 
 ### A.6. Những điểm OPEN còn lại
 1. Lần quay ngược thứ nhất và thứ hai đưa cùng thân thể về mốc nào, theo cơ chế nào?
