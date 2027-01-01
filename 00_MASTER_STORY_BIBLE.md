@@ -671,3 +671,18 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Hướng tác giả vừa chọn: phong cách tên cổ phong Hán Việt; quy mô thế lực vừa đủ.
 - Hướng chữa trị Kim Đan: hệ thống cung cấp manh mối, nữ chính tự quyết định hành trình; nguyên liệu cần được đánh giá/sơ chế/điều chế bởi chuyên gia phù hợp. Không dựng cơ chế rườm rà chỉ để hợp thức hóa chữa trị. Đây là hướng triển khai PROVISIONAL cho đến khi tác giả duyệt chi tiết.
 - Không thay đổi các canon nền tảng về năm địa vực, sáu thời đại, thân phận nguyên chủ, tính cách nữ chính, nông trang cố định và giới hạn hệ thống.
+
+
+## Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới (CANON)
+- Tác giả duyệt bộ khung 12 nhóm quy luật nền tảng và mô hình kiểm tra tác động làm CANON ở cấp nguyên tắc.
+- 12 nhóm: điều kiện/tương tác; chuyển hóa/cân đối; tích lũy/ngưỡng; giới hạn/sức chịu tải; nhân quả/dấu vết; liên tục/biến đổi bản thể; sinh mệnh/duy trì cấu trúc; thích nghi/di truyền; cân bằng động/phản hồi sinh thái; không gian/tính địa phương; thời gian/thứ tự sự kiện; thông tin/nhận thức hữu hạn.
+- Mọi năng lực/hiện tượng đặc biệt cần được kiểm tra theo năm yếu tố: điều kiện, phạm vi, khả năng tiếp nhận, chi phí và dấu vết/hệ quả.
+- CANON ở cấp khung nguyên tắc không tự động chốt cơ chế vi mô, thông số, ngoại lệ, bản chất năng lượng, cơ chế thời gian hoặc giải thích bản thể; các chi tiết đó tiếp tục OPEN/PROVISIONAL trong module chuyên biệt.
+- Tài liệu: `01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md`.
+
+## Module 24 — Thiên Đạo và ý thức thế giới (PROVISIONAL)
+- Đã tạo bản nghiên cứu so sánh ba mô hình: Thiên Đạo là tổng thể quy luật; Thiên Đạo là cơ chế điều tiết; Thiên Đạo có ý thức. Mô hình kết hợp được giữ là hướng khảo sát, chưa được chọn.
+- Đặt các giới hạn cần kiểm tra về nhận thức, can thiệp, tốc độ, quy mô, nguồn lực và tính toàn vẹn.
+- Phân biệt quy luật thế giới, cơ chế vận hành, ý thức thế giới, Thiên Đạo, bản nguyên, linh mạch và cách cư dân diễn giải “thiên ý”.
+- Liên hệ giả thuyết nữ chính và Thần Vận Mệnh được nuôi dưỡng qua các nhánh linh mạch riêng vẫn PROVISIONAL; không chốt nguồn gốc, cấu trúc hay quyền năng của họ.
+- Tài liệu: `01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md`.
