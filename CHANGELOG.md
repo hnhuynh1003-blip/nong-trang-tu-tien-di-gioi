@@ -411,3 +411,9 @@
 - Xây dựng khung về mục tiêu chiến đấu, trạng thái chủ thể, phương thức vận dụng, công–thủ, khắc chế, khoảng cách/thời điểm, môi trường, nguồn lực, chiến thuật cá nhân, phối hợp và hậu quả.
 - Phân định Module 35 với Module 34, 36, 37, 38 và 48; không tạo danh mục chiêu thức, bảng sức mạnh phổ quát hoặc CANON mới.
 - Cập nhật README và Master Story Bible; Module 35 giữ PROVISIONAL, chờ tác giả phản biện và duyệt.
+
+## v3.13 — 01/01/2027
+- Tạo Module 36 `01_WORLD/36_ARTIFACTS_WEAPONS_AND_EQUIPMENT_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về pháp bảo, vũ khí và trang bị.
+- Xây dựng khung phân loại vật phẩm theo chức năng; cấu tạo, vật liệu, nguồn gốc, công năng, điều kiện kích hoạt, tương thích, phẩm cấp/chất lượng, chi phí, giới hạn chịu tải, rủi ro, chế tạo, bảo dưỡng, vòng đời và lưu thông.
+- Phân định Module 36 với Module 20, 21, 23, 26, 34, 35, 37, 39, 41 và 48; không tạo danh mục pháp bảo, bảng phẩm cấp phổ quát hoặc cơ chế vật phẩm đặc thù.
+- Cập nhật README. Module 36 giữ PROVISIONAL, chờ tác giả phản biện và duyệt; không phát sinh CANON mới.
