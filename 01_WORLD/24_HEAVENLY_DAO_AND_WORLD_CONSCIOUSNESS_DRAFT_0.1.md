@@ -295,7 +295,7 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 
 ## 11. Bổ sung: thần linh, linh mạch và sự thức tỉnh ngoài dự kiến của nữ chính
 
-**Trạng thái:** PROVISIONAL — bổ sung theo định hướng tác giả trao đổi ngày 01/01/2027. Phần này cụ thể hóa giả thuyết về thần linh và nữ chính, chưa chuyển thành CANON.
+**Trạng thái:** Các dữ kiện về nguồn gốc nhân loại, việc linh mạch nuôi dưỡng/bảo tồn và thời điểm thức tỉnh của nữ chính là CANON theo xác nhận tác giả. Cơ chế vi mô về bảo tồn, đình trệ thời gian và truyền ý chí vẫn PROVISIONAL/OPEN; các giả thuyết về thần linh, ma khí và thực thể ngoài thế giới cần được đánh giá theo trạng thái riêng.
 
 ### 11.1. Linh mạch và quá trình diễn sinh thần linh
 - Trong thời Sơ Khai, linh mạch được diễn sinh như cấu trúc hội tụ, dẫn truyền và nuôi dưỡng năng lượng phục vụ quá trình hình thành thần linh.
