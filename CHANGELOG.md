@@ -329,3 +329,10 @@
 - Xác nhận khả năng tiếp nhận/vận dụng công đức khác nhau tùy bản chất và con đường của từng thực thể; một số thần linh hoặc tiên nhân có thể trực tiếp sử dụng theo phương thức riêng, đối tượng khác có thể chỉ chịu ảnh hưởng gián tiếp hoặc không thể chủ động vận dụng.
 - Xác nhận công đức có thể tích lũy lâu dài nhưng một số hình thức sử dụng đặc biệt có thể tiêu hao một phần; không mặc định mọi cách sử dụng đều tiêu hao.
 - Đồng bộ vào Master Story Bible, Module 25 và Module 30. Điều kiện, loại sức mạnh, tỷ lệ tiêu hao và giới hạn cụ thể vẫn OPEN.
+
+
+## v2.14 — 01/01/2027
+- Tác giả duyệt hướng kết hợp về sức mạnh tín ngưỡng: đối với một số thực thể có khả năng tiếp nhận, tín ngưỡng có thể vừa góp phần duy trì sự tồn tại (thần thể/thần hồn hoặc sự hiện diện), vừa cung cấp sức mạnh để vận dụng.
+- Phân biệt tác dụng duy trì tồn tại với tác dụng cung cấp sức mạnh; không mặc định mọi tín ngưỡng đều chuyển thành sức mạnh chiến đấu hoặc mọi thần linh/tiên nhân đều có khả năng tiếp nhận.
+- Không mặc định sức mạnh và khả năng duy trì tăng vô hạn theo số lượng người thờ phụng; điều kiện tương thích, giới hạn và cơ chế cụ thể vẫn OPEN.
+- Đồng bộ vào Master Story Bible và Module 30.
