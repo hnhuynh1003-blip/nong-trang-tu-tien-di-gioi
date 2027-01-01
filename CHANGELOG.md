@@ -307,3 +307,11 @@
 - Bổ sung nguyên tắc hồ sơ nguồn tối thiểu: bản chất/khái niệm, nguồn gốc, đặc điểm, quan hệ, khả năng khai thác và giới hạn/điểm mở; không bắt buộc mọi mục phải triển khai đầy đủ.
 - Điều chỉnh Module 30 từ khung nghiên cứu rộng thành hồ sơ nguồn đại cương; loại bỏ yêu cầu phát triển toàn diện các hệ thống tín ngưỡng, nghi lễ, thiết chế và cơ chế năng lượng khi truyện chưa cần.
 - Đồng bộ nguyên tắc phạm vi vào Master Story Bible. Giữ nguyên toàn bộ CANON đã duyệt; không phát sinh quyết định canon mới về nội dung tín ngưỡng.
+
+
+## v2.11 — 01/01/2027
+- Tác giả xác nhận định hướng khí vận: vừa phản ánh xu thế phát triển, vừa có thể tác động đến cơ duyên, sự kiện và hướng phát triển; không quyết định tuyệt đối tương lai.
+- Xác nhận khí vận có thể biến đổi tự nhiên và có thể bị tác động có chủ đích theo cả con đường gián tiếp lẫn trực tiếp; phương pháp, chủ thể, điều kiện, chi phí và giới hạn vẫn OPEN.
+- Xác nhận khí vận của thần linh gắn với sự tồn tại của thần linh: kể cả khi ngủ say, nếu khí vận tiêu tan/hết đi thì thần linh cũng tiêu tan.
+- Phân biệt khí vận với tín ngưỡng, công đức, vận mệnh và nhân quả; chưa chốt quan hệ, đơn vị đo hoặc cơ chế tương tác.
+- Đồng bộ nguyên tắc vào Master Story Bible, Module 24, Module 25 và ranh giới nội dung Module 30; cập nhật mô tả Module 30 trong README.
