@@ -97,7 +97,6 @@ Chỉ tham khảo cảm hứng và kỹ thuật khái quát; không sao chép n�
 ### Module 20–21 — Tu luyện và nghề nghiệp
 - [20 — Hệ thống tu luyện, linh căn và thể chất](01_WORLD/20_CULTIVATION_ROOTS_BODIES_AND_PATHS_DRAFT_0.1.md) — PROVISIONAL. Khung năng lượng đa truyền thống; ngũ hành làm nền kết hợp linh căn biến dị/đặc thù; thể chất, kinh mạch, cảnh giới và khác biệt chủng tộc.
 - [21 — Hệ thống nghề nghiệp, chức nghiệp và truyền thừa](01_WORLD/21_PROFESSIONS_OCCUPATIONS_AND_TRADITIONS_DRAFT_0.1.md) — PROVISIONAL. Phân nhóm nghề toàn thế giới; y sư, dược sư, đan sư, phù sư, trận sư, khí sư, kiếm tu, pháp sư, vu sư và nghề dân sinh; đào tạo, tổ chức, kinh tế và đạo đức nghề.
-
 **Lưu ý trạng thái:** phạm vi toàn thế giới và lựa chọn ngũ hành kết hợp biến dị/đặc thù là định hướng tác giả đã chọn. Nội dung chuyên môn chi tiết trong Module 20–21 chưa được duyệt thành CANON.
 
 
@@ -115,3 +114,5 @@ Tên riêng, nhân vật, sự kiện và quan hệ trong các bản nháp trên
 - [Project Roadmap — Module 23–56](00_PROJECT_ROADMAP_DRAFT_0.1.md) — **PROVISIONAL**, lưu trữ sáu cụm công việc tiếp theo: cơ chế vận hành thế giới; xã hội và nền văn minh; sức mạnh và chiến đấu; sinh thái/đời sống/nông trang; thế lực và quyền lực; đại cương và tuyến nhân vật. Đây là kế hoạch tổ chức, có thể điều chỉnh, không phải canon.
 - [Module 23 — Quy luật nền tảng và cơ chế vận hành thế giới](01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md) — **CANON ở cấp khung nguyên tắc**, gồm 12 nhóm quy luật nền và mô hình kiểm tra điều kiện/phạm vi/khả năng tiếp nhận/chi phí/dấu vết; cơ chế chi tiết vẫn OPEN/PROVISIONAL.
 - [Module 24 — Thiên Đạo và ý thức thế giới](01_WORLD/24_HEAVENLY_DAO_AND_WORLD_CONSCIOUSNESS_DRAFT_0.1.md) — **PROVISIONAL**, so sánh các mô hình bản chất Thiên Đạo, giới hạn nhận thức/can thiệp và quan hệ với sinh linh, linh mạch, các thực thể đặc biệt.
+
+- [Module 25 — Vận mệnh, nhân quả và thời gian](01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md) — **PROVISIONAL**, phân biệt vận mệnh/nhân quả/thời gian, tiên đoán, thao túng nhân quả, giới hạn năng lực Thần Vận Mệnh và khung kiểm tra hai lần quay ngược thời gian.
