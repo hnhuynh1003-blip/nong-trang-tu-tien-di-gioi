@@ -434,3 +434,10 @@
 - Bổ sung Module 28 vào tài liệu liên quan; làm rõ ranh giới vật phẩm với quy định pháp lý, nội dung tri thức/truyền tin, năng lực đặc thù, trận pháp cố định, công trình tích hợp và sinh vật được huấn luyện.
 - Làm rõ Module 36 tập trung vào vật phẩm/thiết bị cụ thể; Module 31 phụ trách nội dung thông tin, Module 32 phụ trách mạng lưới/dịch vụ liên lạc và vận chuyển; Module 37 phụ trách năng lực đặc thù của chủ thể.
 - Cập nhật README và Master Story Bible. Không tạo danh mục pháp bảo, bảng phẩm cấp phổ quát hoặc CANON mới.
+
+
+## v3.17 — 01/01/2027
+- Tác giả duyệt phạm vi và cấu trúc đề xuất Module 37; tạo `01_WORLD/37_DIVINE_ARTS_AND_FORBIDDEN_TECHNIQUES_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về thần thông, bí thuật, cấm thuật và năng lực đặc thù.
+- Xây dựng khung về khái niệm/phân loại, nguồn gốc, điều kiện tiếp nhận và kích hoạt, phạm vi/giới hạn, chi phí/rủi ro/di chứng, phát triển năng lực, cấm thuật, khác biệt chủng tộc và khai thác trong truyện.
+- Phân định Module 37 với Module 20, 23–27, 30, 34–36, 38 và 43; không tạo danh mục chiêu thức, bảng sức mạnh phổ quát hoặc cơ chế đặc thù chưa được duyệt.
+- Cập nhật README và Master Story Bible. Module 37 giữ PROVISIONAL Draft 0.1, chờ tác giả phản biện và duyệt; không phát sinh CANON mới.
