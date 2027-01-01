@@ -299,4 +299,4 @@
 - Bổ sung Module 12 về hai cộng đồng ở Nhân giới và Ma giới duy trì thờ phụng nữ chính kiếp 1 qua nhiều thế hệ.
 - Bổ sung Module 13 về mốc lịch sử, sáu thời đại, tầng di sản khảo cổ, bảo tàng/thư khố, bí cảnh và yêu cầu phân biệt dị thường thời gian với nhánh lịch sử.
 - Đồng bộ liên kết Module 20, 27, 28 và 29 về tu luyện qua thời đại, di tích/bí cảnh, quản trị di sản và vai trò xã hội.
-- Bổ sung mục Module 30 vào README như module kế hoạch tiếp theo; chưa tạo nội dung Module 30 và chưa chuyển các cơ chế còn OPEN/PROVISIONAL thành CANON.
+- Tạo `01_WORLD/30_RELIGION_FAITH_AND_CULTURAL_INSTITUTIONS_DRAFT_0.1.md` làm khung nghiên cứu ban đầu; bổ sung liên kết README. Module 30 vẫn PROVISIONAL và sẽ được phát triển từng cụm; chưa chuyển các cơ chế còn OPEN/PROVISIONAL thành CANON.
