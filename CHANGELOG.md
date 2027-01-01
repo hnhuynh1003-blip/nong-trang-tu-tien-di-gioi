@@ -232,3 +232,11 @@
 - Thêm Plot 01: đại cương PROVISIONAL tuyến truyện sau xuyên việt theo tám quyển; nông trang là điểm tựa, du hành và quan hệ tạo trải nghiệm, chữa trị Kim Đan là động lực dài hạn.
 - Cập nhật Story Bible và README để điều phối các tài liệu mới.
 - Không thay đổi canon nền tảng; toàn bộ tên riêng và diễn biến mới vẫn PROVISIONAL.
+
+
+## v2.9 — 01/01/2027
+- Tạo 00_PROJECT_ROADMAP_DRAFT_0.1.md để lưu tập trung kế hoạch Module 23–56 theo sáu cụm: cơ chế vận hành thế giới; xã hội và nền văn minh; sức mạnh và chiến đấu; sinh thái/đời sống/nông trang; thế lực và quyền lực; đại cương và tuyến nhân vật.
+- Bổ sung nguyên tắc quản lý phạm vi: mỗi lần tập trung vào một module chính, ghi rõ phụ thuộc, trạng thái CANON/PROVISIONAL/OPEN và không tự động nâng đề xuất thành CANON.
+- Tạo 01_WORLD/23_WORLD_LAWS_AND_FUNDAMENTAL_RULES_DRAFT_0.1.md, đề xuất 12 nhóm quy luật nền tảng về điều kiện tương tác, chuyển hóa, tích lũy, sức chịu tải, nhân quả, tính liên tục bản thể, sinh mệnh, thích nghi, cân bằng sinh thái, không gian, thời gian và giới hạn nhận thức.
+- Bổ sung khung kiểm tra điều kiện/phạm vi/khả năng tiếp nhận/chi phí/dấu vết cho các năng lực và hiện tượng đặc biệt; liên kết với CANON hiện có mà không tự chốt các bí mật ba kiếp, Thiên Đạo hoặc nguồn gốc năng lượng.
+- Cập nhật README để lập chỉ mục roadmap và Module 23. Toàn bộ nội dung roadmap và Module 23 vẫn PROVISIONAL; chưa có quyết định mới nào được chuyển thành CANON.
