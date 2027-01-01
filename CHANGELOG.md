@@ -441,3 +441,11 @@
 - Xây dựng khung về khái niệm/phân loại, nguồn gốc, điều kiện tiếp nhận và kích hoạt, phạm vi/giới hạn, chi phí/rủi ro/di chứng, phát triển năng lực, cấm thuật, khác biệt chủng tộc và khai thác trong truyện.
 - Phân định Module 37 với Module 20, 23–27, 30, 34–36, 38 và 43; không tạo danh mục chiêu thức, bảng sức mạnh phổ quát hoặc cơ chế đặc thù chưa được duyệt.
 - Cập nhật README và Master Story Bible. Module 37 giữ PROVISIONAL Draft 0.1, chờ tác giả phản biện và duyệt; không phát sinh CANON mới.
+
+## v3.18 — 01/01/2027
+- Rà soát và hoàn thiện Module 37 thành Draft 0.2 theo phản biện đã được tác giả duyệt; giữ nguyên cấu trúc §0–§13 và phạm vi hồ sơ nguồn đại cương.
+- Làm rõ “năng lực đặc thù” là thuật ngữ bao quát, còn “thần thông” là một phạm trù năng lực đặc thù; không mặc định mọi năng lực bẩm sinh hoặc lĩnh ngộ đều là thần thông.
+- Làm rõ thần thông, bí thuật và cấm thuật không phải ba nhóm loại trừ lẫn nhau; bổ sung phân biệt giữa năng lực được tiếp nhận độc lập với năng lực phụ thuộc nguồn hỗ trợ bên ngoài.
+- Bổ sung ranh giới với Module 21 và làm rõ Module 30: tín ngưỡng có thể duy trì tồn tại hoặc cung cấp sức mạnh cho một số thực thể có khả năng tiếp nhận; không tự đặt cơ chế chuyển hóa tín ngưỡng, công đức, khí vận hoặc nhân quả thành năng lực.
+- Đồng bộ dẫn chiếu Module 37 trong Module 35 và Module 36; cập nhật README và Master Story Bible.
+- Module 37 tiếp tục PROVISIONAL: tác giả đã duyệt phạm vi và khung hồ sơ nguồn đại cương; mô hình/chi tiết cụ thể vẫn PROVISIONAL/OPEN. Không phát sinh CANON mới.
