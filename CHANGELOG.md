@@ -391,3 +391,9 @@
 - Module 28: sửa câu tại §17 để thống nhất với trạng thái CANON ở cấp khung nguyên tắc; ví dụ, mô hình và chi tiết thiết chế cụ thể vẫn PROVISIONAL/OPEN.
 - Module 17: sửa đánh số hai mục cuối từ §16–§17 thành §15–§16. Không bổ sung nội dung mới hoặc thay đổi trạng thái PROVISIONAL.
 - Đây là hiệu chỉnh biên tập và nhất quán dẫn chiếu; không phát sinh CANON mới.
+
+## v3.10 — 01/01/2027
+- Tạo Module 34 `01_WORLD/34_CULTIVATION_ADVANCEMENT_MECHANICS_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về cơ chế tiến giai tu luyện.
+- Phân biệt tiến bộ trong cảnh giới, đột phá cảnh giới và thành thục năng lực; xây dựng khung điều kiện, bình cảnh, đình trệ, thất bại, rủi ro và khác biệt giữa các con đường tu luyện.
+- Kế thừa Module 20, 23, 24 và 26; không áp đặt một hệ cảnh giới hoặc quy trình đột phá phổ quát cho mọi chủng tộc.
+- Cập nhật README và Master Story Bible; Module 34 giữ PROVISIONAL, chưa bổ sung CANON, thông số hoặc cơ chế vi mô chưa được duyệt.
