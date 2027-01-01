@@ -750,3 +750,53 @@ Tài liệu triển khai: [01_WORLD/08_GLOBAL_WORLD_MAP_DRAFT_0.1.md](01_WORLD/0
 - Liên hệ xã hội với nông trang: quyền đất/nước, lao động, nghề nghiệp, thương mại, tiếp nhận cư dân và cộng đồng đa chủng tộc; cư dân cần có động cơ độc lập với nữ chính.
 - Toàn bộ mô hình và ví dụ trong Module 29 vẫn PROVISIONAL/OPEN; chưa chốt số liệu dân số, tỷ lệ tu luyện, hệ thống giai cấp, hôn nhân hoặc giáo dục phổ quát.
 - Tài liệu: 01_WORLD/29_SOCIAL_STRUCTURE_CLASS_AND_DEMOGRAPHICS_DRAFT_0.1.md.
+
+
+---
+
+## 12. Bổ sung nền tảng vũ trụ quan, ba kiếp và di sản lịch sử — 01/01/2027
+
+**Trạng thái:** Những nguyên tắc được ghi rõ là tác giả xác nhận; cơ chế chưa được xác nhận vẫn PROVISIONAL/OPEN.
+
+### 12.1. Thiên Đạo và các thực thể
+- Thiên Đạo duy trì nền tảng vận hành thế giới, không can thiệp tùy tiện vào mọi xung đột. Can thiệp/tái lập trật tự chỉ trở nên cần thiết khi thế giới bị tổn thương nghiêm trọng, mất khả năng tự điều chỉnh hoặc bị đe dọa cấu trúc tồn tại.
+- Thiên Đạo có thể diễn sinh hoặc giao sứ mệnh cho thực thể đặc biệt; những thực thể này vẫn có ý chí độc lập.
+- Thần linh cổ đại có thần thể/thần thông và có thể tiếp nhận/vận dụng tín ngưỡng. Tiên nhân có nguồn gốc từ sinh linh tu tiên được ý chí Thiên Đạo chấp thuận; không đồng nhất hai thế hệ.
+- Thiên Đình là thiết chế quyền lực của tiên nhân, không phải Thiên Đạo.
+- Thần Vận Mệnh không toàn tri/toàn năng; ban đầu ghi nhận sự kiện, về sau phát triển tham vọng chiếm đoạt/kiểm soát quyền năng Thiên Đạo.
+
+### 12.2. Ba kiếp — cùng một thân thể
+- Ba kiếp là ba dòng thời gian/giai đoạn tồn tại của cùng một thân thể, không phải ba thân thể độc lập.
+- Thân thể nữ chính đã được diễn sinh từ hàng chục triệu năm trước.
+- Kiếp 1: nữ chính có thần thể/thần thông, tiếp nhận/vận dụng tín ngưỡng, từng giúp nhiều cộng đồng; cuối kiếp quay ngược thời gian với cái giá là tiêu hao sức mạnh khổng lồ và tổn thất bản thể/tồn tại.
+- Kiếp 2: cùng thân thể sau quay ngược; mất một phần hồn và bị thương; khi tỉnh lại, thế giới đã đến thời đại/nguyên tác; nàng tiếp tục phát triển đến hạn cuối.
+- Kiếp 3: sau lần quay ngược tiếp theo, nữ chính đã sống khoảng 30 năm tại Địa Cầu rồi xuyên vào và tái hội tụ với thân thể/linh hồn vốn có. Liên kết linh hồn–thân thể bị mất/yếu, thần lực không đủ để dùng năng lực vốn có.
+- Không gộp phần hồn mất ở kiếp 2 với tình trạng liên kết yếu ở kiếp 3. Không tự thêm thân thể thứ hai, bản sao hoặc cơ chế luân hồi độc lập.
+- Toàn thế giới vẫn tiếp tục chảy theo thời gian; cơ chế chính xác liên hệ giữa ba dòng thời gian vẫn OPEN. Không tự chốt mô hình ghi đè hay nhánh song song.
+
+### 12.3. Lịch sử, linh mạch và di sản
+- Thời đại thần linh cổ đại có linh mạch dư thừa, tạo điều kiện cho văn minh thần linh phát triển mạnh. Thần linh dùng năng lượng linh mạch duy trì thần thể và thi triển thần thông.
+- Phần lớn thần linh ngã xuống trong Chư Thần Chiến; năng lượng còn lại có thể hoàn trả linh mạch nhưng không mặc định phục hồi nguyên trạng.
+- Sau đó thế hệ tiên nhân phát triển, Tiên giới/Thiên Đình dần hình thành; xung đột Tiên giới–Ma giới lâu dài góp phần làm biến đổi liên kết Lục giới.
+- Thời đại nguyên tác vẫn có nền tu luyện phát triển nhưng không còn độ dư thừa linh mạch như thời đại thần linh.
+- Sáu thời đại giữ nguyên tên đã duyệt; niên đại tuyệt đối, ranh giới và thời lượng từng thời đại cần nghiên cứu, không tự đặt số năm.
+
+### 12.4. Tín ngưỡng và di sản nữ chính
+- Hai cộng đồng đặc biệt — một ở Nhân giới, một bộ tộc ở Ma giới — duy trì thờ phụng nữ chính kiếp 1 qua nhiều thế hệ vì từng được nàng giúp đỡ.
+- Dấu vết có thể gồm tượng, tranh, bích họa, cổ thư, truyền thuyết, vật phẩm và nghi lễ; hai cộng đồng có thể diễn giải khác nhau nhưng lưu giữ một số dấu vết chung.
+- Di sản này là manh mối cho nữ chính kiếp 3, không tự động khôi phục thần lực.
+- Cần phân biệt ký ức lịch sử, niềm tin, năng lượng tín ngưỡng và khả năng tiếp nhận/vận dụng năng lượng.
+
+### 12.5. Khảo cổ và địa điểm khám phá
+- Lịch sử cần thể hiện qua di tích, bí cảnh/phó bản, địa vực, thư khố, bảo tàng, chiến trường cổ, công trình và vật chứng.
+- Phân biệt thời đại, sự kiện, di chỉ/địa tầng, dị thường thời gian và thiết chế lưu giữ hiện tại.
+- Không mặc định mọi bí cảnh có dòng thời gian riêng hoặc mọi di tích đều liên quan nữ chính.
+- Việc khai thác di sản phải có điều kiện, rủi ro, quyền tiếp cận và giới hạn tương thích.
+
+### 12.6. Tài liệu phụ thuộc cần đồng bộ
+- Module 24: Thiên Đạo và thực thể được diễn sinh.
+- Module 25: vận mệnh, hai lần quay ngược và tính liên tục bản thể.
+- Module 26: linh mạch, năng lượng thần linh và biến đổi qua thời đại.
+- Module 12–15: tín ngưỡng cộng đồng, lịch sử toàn cầu, khu vực và mạng lưới di sản.
+- Module 20, 27–29: tu luyện qua thời đại, cấu trúc bí cảnh, quản trị di tích và vai trò xã hội.
+- Module 30: Religion, Faith & Cultural Institutions — khung nghiên cứu tiếp theo.
