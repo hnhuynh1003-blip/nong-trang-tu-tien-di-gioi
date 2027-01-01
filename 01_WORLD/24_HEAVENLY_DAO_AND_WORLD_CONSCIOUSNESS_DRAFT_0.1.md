@@ -197,7 +197,6 @@ Nếu các thực thể được sinh ra từ Thiên Đạo có ý thức riêng
 ## 8. Thiên Đạo có thể bị tổn thương hoặc chiếm đoạt không?
 
 Đây là câu hỏi quan trọng đối với đại cục nhưng chưa thể trả lời bằng một cơ chế đơn giản.
-
 Nếu có thể tổn thương:
 - Tổn thương ở tầng năng lượng, cấu trúc, khả năng nhận thức hay quyền điều tiết?
 - Biểu hiện ở thế giới là gì: linh mạch suy yếu, quy luật cục bộ bất ổn, hiện tượng bất thường hay mất liên kết?
@@ -295,3 +294,88 @@ Tất cả nội dung Module 24 hiện là PROVISIONAL. Không có giả thuyế
 
 ---
 **Ghi chú:** Module 24 là bản nghiên cứu PROVISIONAL; các mô hình cạnh tranh được giữ mở để tác giả lựa chọn.
+
+---
+
+## 11. Bổ sung: thần linh, linh mạch và sự thức tỉnh ngoài dự kiến của nữ chính
+
+**Trạng thái:** PROVISIONAL — bổ sung theo định hướng tác giả trao đổi ngày 01/01/2027. Phần này cụ thể hóa giả thuyết về thần linh và nữ chính, chưa chuyển thành CANON.
+
+### 11.1. Linh mạch và quá trình diễn sinh thần linh
+- Trong thời Sơ Khai, linh mạch được diễn sinh như cấu trúc hội tụ, dẫn truyền và nuôi dưỡng năng lượng phục vụ quá trình hình thành thần linh.
+- Thần linh được sinh ra theo ý chí Thiên Đạo: nhận năng lượng và ý chí tương ứng, hình thành **thần thể** rồi thức tỉnh.
+- Thần linh không có linh hồn theo cấu trúc sinh mệnh thông thường; thần thể là nền tảng bản thể của họ.
+- Mỗi thần linh có chức năng/sứ mệnh riêng gắn với một phương diện của thế giới. Sứ mệnh ban đầu không đồng nghĩa mọi lựa chọn về sau đều bị Thiên Đạo điều khiển.
+- Sau khi thức tỉnh, thần linh có thể phát triển nhận thức, ham muốn, tham vọng và ý chí cá nhân; họ có thể trung thành, bất đồng, tranh chấp hoặc đi ngược chức năng ban đầu.
+
+### 11.2. Nữ chính: sinh mệnh nhân loại xuất hiện ngoài dự kiến
+- Nữ chính vô tình hình thành hoặc xuất hiện tại một linh mạch trong thời Sơ Khai; nàng không phải thần linh được chủ động diễn sinh theo quy trình thông thường.
+- Nàng có thân thể nhân loại và linh hồn, khác với thần linh có thần thể và không có linh hồn theo cấu trúc thông thường.
+- Nàng không được trao sứ mệnh lúc hình thành và tiếp tục ngủ say trong thời gian dài.
+- Khi thế giới rơi vào hỗn loạn và Thiên Đạo cần một thực thể đứng ra tái lập trật tự, ý chí Thiên Đạo được truyền qua linh mạch để đánh thức hoặc diễn sinh một thần linh phù hợp.
+- Quá trình truyền ý chí qua linh mạch vô tình đánh thức nữ chính. Nàng trở thành cá thể tiếp nhận được lời kêu gọi tại thời điểm đó; Thiên Đạo sau đó giao sứ mệnh tái lập trật tự cho nàng thay vì tiếp tục gọi một thần linh khác.
+- Đây là sự lựa chọn phát sinh từ tình huống ngoài dự kiến, không phải bằng chứng nữ chính vốn được tạo ra với sứ mệnh cứu thế.
+
+### 11.3. Trạng thái nhận thức khi thức tỉnh
+- Nữ chính có ý thức riêng, không phải vật chứa rỗng và không bị linh mạch điều khiển tuyệt đối.
+- Do ngủ say từ khi xuất hiện và chưa có trải nghiệm xã hội, nhận thức ban đầu của nàng gần như một đứa trẻ mới thức tỉnh: ít hiểu biết, chưa có hệ giá trị hoặc mục tiêu cá nhân ổn định.
+- Linh mạch và ý chí Thiên Đạo trở thành nguồn chỉ dẫn đầu tiên mà nàng tiếp nhận. Vì chưa có kinh nghiệm để tự đánh giá, nàng có xu hướng làm theo hướng dẫn được truyền đến.
+- Việc nàng làm theo chỉ dẫn ban đầu xuất phát từ trạng thái nhận thức non trẻ và thiếu lựa chọn thay thế, không phải sự cưỡng chế tuyệt đối.
+- Khi tích lũy trải nghiệm, nàng có khả năng hình thành cách hiểu và lựa chọn riêng, kể cả khi lựa chọn ấy khác với ý chí từng được truyền đến.
+
+### 11.4. Giới hạn thân thể và cái giá của sứ mệnh
+- Nữ chính được giao tiếp nhận năng lượng từ linh mạch và thực hiện ý chí tái lập trật tự, nhưng thân thể nhân loại không được cấu tạo để chịu tải toàn bộ năng lượng và ý chí Thiên Đạo.
+- Năng lượng được truyền đến, năng lượng nàng thực sự tiếp nhận và sức mạnh nàng có thể sử dụng là ba đại lượng cần phân biệt.
+- Việc tiếp nhận vượt quá khả năng chịu tải có thể gây tổn thương thân thể, linh hồn, mất ổn định hoặc phân tách bản thể.
+- Khi sử dụng thần thông quay ngược thời gian ở kiếp đầu, nữ chính phải trả giá nghiêm trọng; một phần linh hồn bị phân tách/rơi khỏi dòng thời gian là hướng đã có trong giả thuyết ba kiếp.
+- Không đồng nhất việc được giao sứ mệnh với khả năng thực hiện sứ mệnh một cách hoàn hảo.
+
+### 11.5. Cuộc chiến chư thần và sự sa ngã
+- Cuộc chiến chư thần thuộc thời đại Sơ Khai, khi các thần linh đã thức tỉnh và bắt đầu thực hiện hoặc diễn giải sứ mệnh của mình.
+- Mâu thuẫn có thể đến từ khác biệt về cách thiết lập trật tự, quyền hạn, lãnh thổ, bản nguyên, nguồn lực và tham vọng cá nhân.
+- Một số thần linh có thể tự lựa chọn con đường sa ngã, biến đổi bản nguyên và trở thành Ma Thần. Sự sa ngã này không nhất thiết do thực thể bên ngoài trực tiếp điều khiển.
+- Thần Vận Mệnh cũng được trao năng lượng và ý chí như các thần linh khác. Sau khi thức tỉnh, hắn phát triển tham vọng riêng: không chỉ muốn tăng cường thần lực mà muốn chiếm đoạt hoặc kiểm soát sức mạnh Thiên Đạo.
+- Không phải mọi vị thần sa ngã đều có cùng động cơ; không phải mọi Ma Thần đều là tay sai của thực thể bên ngoài.
+
+### 11.6. Thực thể ngoài thế giới và sự hình thành ma khí — giả thuyết liên giới
+- Vũ trụ có thể chứa nhiều thế giới, mỗi thế giới có Thiên Đạo, quy luật, lịch sử và cấu trúc năng lượng riêng. Đây là hướng mở rộng PROVISIONAL; cấu trúc liên giới chi tiết thuộc Module 27.
+- Một thực thể ngoài thế giới có thể tồn tại như sinh vật/thần thú vũ trụ hoặc dạng sinh mệnh săn mồi liên giới, tìm cách xâm nhập và hấp thụ năng lượng/bản nguyên của các thế giới. Hình thái, trí tuệ và động cơ cụ thể vẫn OPEN.
+- Cuộc chiến chư thần gây tổn thương cho linh mạch, không gian hoặc các cấu trúc năng lượng. Những vết tích này có thể trở thành đường xâm nhập thuận lợi cho thực thể bên ngoài.
+- Ma khí được đặt giả thuyết là hình thành khi năng lượng ngoại lai của thực thể bên ngoài len lỏi vào và tương tác với linh khí/cấu trúc năng lượng bản địa. Ma khí vì vậy là sản phẩm tương tác, không nhất thiết là năng lượng nguyên bản của riêng một phía.
+- Cơ chế vật lý/năng lượng chi tiết, các giai đoạn hình thành và quan hệ với Ma vực sẽ được nghiên cứu trong Module 26; đường xâm nhập và liên hệ giữa các thế giới thuộc Module 27.
+
+### 11.7. Ma khí, Ma Thần và Ma tộc
+- Ma khí có thể làm biến đổi sinh mệnh và môi trường. Mức độ ảnh hưởng tùy thuộc thể chất, huyết mạch, thời gian tiếp xúc, nồng độ, khả năng thích nghi và điều kiện sinh thái.
+- Tiếp xúc ma khí có thể làm tăng tính kích động, bản năng lãnh thổ hoặc xu hướng xâm lược ở một số sinh vật; không mặc định mọi cá thể đều chịu tác động giống nhau.
+- Thần linh, yêu thú, thần thú, linh thảo và các sinh vật khác đều có thể bị biến đổi hoặc tha hóa nếu tiếp xúc trong điều kiện phù hợp.
+- Ma tộc không mặc định là chủng tộc tà ác. Nhiều cá thể/cộng đồng có thể thích nghi với ma khí và xây dựng đời sống, văn hóa, thiết chế riêng.
+- Cần phân biệt Ma tộc thích nghi với ma khí, Ma Thần tự đọa, và sinh vật bị ma khí tha hóa. Ba khái niệm không thể dùng thay thế cho nhau.
+- Ma khí không đồng nghĩa với đạo đức xấu; hành vi của cá thể vẫn chịu ảnh hưởng của nhận thức, lựa chọn, văn hóa và hoàn cảnh.
+
+### 11.8. Hệ thống nông nghiệp và thế lực bên ngoài
+- Hệ thống nông nghiệp vẫn được xem là sản phẩm/công cụ của một thế lực độc lập, không mặc định thuộc Thiên Đạo hoặc thực thể xâm lược.
+- Việc hệ thống phát hiện và hỗ trợ nữ chính có thể liên quan đến tín hiệu năng lượng/nhân quả đặc biệt, nhưng hệ thống không nhất thiết hiểu toàn bộ nguồn gốc của nàng.
+- Mục đích tối hậu, phạm vi hoạt động và quan hệ của thế lực tạo hệ thống với các thế giới vẫn OPEN.
+
+## 12. Các điểm cần giữ tách biệt
+1. Thần linh được Thiên Đạo diễn sinh theo ý chí và có thần thể; nữ chính là sinh mệnh nhân loại xuất hiện ngoài dự kiến, có linh hồn.
+2. Ý chí Thiên Đạo truyền qua linh mạch có thể đánh thức nữ chính nhưng không đồng nghĩa nàng được tạo ra từ đầu để làm hóa thân tái lập trật tự.
+3. Nữ chính có ý thức riêng; trạng thái làm theo chỉ dẫn ban đầu đến từ nhận thức non trẻ, không phải bị điều khiển tuyệt đối.
+4. Thần Vận Mệnh và các thần linh khác có thể phát triển tham vọng sau khi thức tỉnh; không mặc định sinh ra đã thiện hoặc ác.
+5. Ma Thần tự đọa, Ma tộc thích nghi và sinh vật bị tha hóa là các nhóm/khái niệm khác nhau.
+6. Ma khí được giả thuyết hình thành từ tương tác giữa năng lượng ngoại lai và cấu trúc năng lượng bản địa; không dùng giả thuyết này để kết luận toàn bộ Ma tộc là tay sai của thực thể ngoài thế giới.
+7. Thực thể ngoài thế giới không tạo ra mọi mâu thuẫn nội tại; nó lợi dụng những tổn thương và khe hở đã có.
+8. Các ý tưởng ở mục 11–12 vẫn PROVISIONAL/OPEN; không thay đổi CANON của Module 23 hoặc các quyết định CANON nền tảng khác.
+
+## 13. Câu hỏi OPEN và phụ thuộc module
+- Cơ chế chính xác khiến nữ chính vô tình hình thành tại linh mạch là gì?
+- “Ý chí Thiên Đạo” và “ý chí linh mạch” là một, hai tầng liên hệ hay hai khái niệm khác nhau?
+- Vì sao tại thời điểm đó chỉ nữ chính tiếp nhận được lời kêu gọi? Đây là tính tương thích, tình huống ngẫu nhiên hay một điều kiện khác?
+- Thần linh có thể bị tổn thương, phân tách hoặc mất thần thể theo cơ chế nào?
+- Ma Thần tự đọa thay đổi bản nguyên ra sao; có thể quay lại hay không?
+- Thực thể ngoài thế giới là một cá thể, một loài hay một dạng sinh mệnh phân tán?
+- Ma khí có thể được hình thành ở nơi không có vết tích chiến tranh thần linh hay không?
+- Ma khí ảnh hưởng đến sinh vật bằng cơ chế nào, và điều kiện nào khiến biến đổi trở nên không thể đảo ngược?
+- Hệ thống nông nghiệp thuộc thế lực nào, hoạt động qua những thế giới nào và có giới hạn gì?
+
+**Phụ thuộc:** Module 25 (vận mệnh/nhân quả/thời gian), Module 26 (tuần hoàn năng lượng và ma khí), Module 27 (cấu trúc không gian và liên giới), Module 51 (niên biểu ba kiếp).
