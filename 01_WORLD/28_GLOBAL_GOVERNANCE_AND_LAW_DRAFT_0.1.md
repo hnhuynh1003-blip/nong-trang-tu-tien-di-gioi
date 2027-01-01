@@ -364,7 +364,7 @@ Trước khi viết một sự kiện liên quan đến quyền lực hoặc ph�
 
 ## 17. Kết luận trạng thái
 
-Module 28 là khung nghiên cứu PROVISIONAL. Các tầng quản trị, loại quyền lực, lớp pháp luật và tình huống nêu trên là công cụ phân tích, không khẳng định mọi thiết chế đều tồn tại ở mọi khu vực. Chưa xác lập tên chính thể, luật cụ thể, cơ quan xét xử, quyền hạn tông môn, chế độ sở hữu hoặc địa vị pháp lý của bất kỳ cộng đồng nào. Mọi chi tiết phải được đối chiếu với lịch sử, địa lý, kinh tế, văn hóa và năng lực thực thi trước khi đưa vào cốt truyện.
+Module 28 đã được tác giả duyệt ở cấp khung nguyên tắc. Các tầng quản trị, loại quyền lực, lớp pháp luật và tình huống nêu trên là công cụ phân tích, không khẳng định mọi thiết chế đều tồn tại ở mọi khu vực. Chưa xác lập tên chính thể, luật cụ thể, cơ quan xét xử, quyền hạn tông môn, chế độ sở hữu hoặc địa vị pháp lý của bất kỳ cộng đồng nào. Mọi ví dụ, mô hình và chi tiết thiết chế cụ thể vẫn PROVISIONAL/OPEN, phải được đối chiếu với lịch sử, địa lý, kinh tế, văn hóa và năng lực thực thi trước khi đưa vào cốt truyện.
 
 
 ## 18. Phạm vi phê duyệt
