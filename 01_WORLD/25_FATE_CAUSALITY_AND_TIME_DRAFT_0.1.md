@@ -1,0 +1,205 @@
+# MODULE 25 — FATE, CAUSALITY & TIME
+## Vận mệnh, nhân quả và thời gian
+
+**Phiên bản:** Draft 0.1  
+**Trạng thái:** PROVISIONAL — bản nghiên cứu, chưa được tác giả duyệt thành CANON  
+**Ngày:** 01/01/2027
+
+---
+
+## 0. Mục đích và ranh giới
+
+Module 25 xây dựng khung phân biệt vận mệnh, nhân quả, tiên đoán, can thiệp sự kiện, quay ngược thời gian và sự tồn tại của các nhánh thời gian.
+
+Module kế thừa:
+- Module 23: quy luật nền tảng, nhân quả/dấu vết, tính liên tục bản thể, thời gian và giới hạn nhận thức.
+- Module 24: Thiên Đạo có giới hạn; thần linh có ý chí riêng; Thần Vận Mệnh có nguồn gốc thần linh nhưng tham vọng phát triển sau khi thức tỉnh; nữ chính có thân thể nhân loại và linh hồn.
+- Giả thuyết ba kiếp: lần quay ngược thời gian thứ nhất do nữ chính thực hiện; lần thứ hai do Thần Vận Mệnh thực hiện; các dòng thời gian song song không nhất thiết bị xóa sạch.
+
+Module này không chốt cấu trúc không gian liên giới (Module 27), cơ chế năng lượng/ma khí (Module 26), hay toàn bộ niên biểu ba kiếp (Module 51).
+
+## 1. Phân biệt khái niệm
+
+| Khái niệm | Nghĩa làm việc |
+|---|---|
+| Thời gian | Trật tự và khoảng cách giữa các sự kiện; có thể được cảm nhận khác nhau tùy môi trường nhưng không tùy tiện đảo ngược. |
+| Nhân quả | Quan hệ phụ thuộc giữa điều kiện, hành động và hệ quả; một kết quả có thể có nhiều nguyên nhân và một nguyên nhân có thể tạo nhiều hệ quả. |
+| Vận mệnh | Cấu trúc/xu hướng của những khả năng và chuỗi nhân quả có thể dẫn đến các kết quả; không mặc định là kịch bản cố định tuyệt đối. |
+| Dòng sự kiện | Một chuỗi sự kiện có quan hệ thời gian và nhân quả trong một lịch sử cụ thể. |
+| Nhánh thời gian | Một lịch sử phát triển khác có liên hệ với một trạng thái hoặc sự kiện phân nhánh; cơ chế tồn tại cụ thể vẫn OPEN. |
+| Tiên đoán | Nhận biết trước một hoặc nhiều khả năng/hệ quả dựa trên thông tin, năng lực và mô hình nhân quả; không mặc định nhìn thấy tương lai bất biến. |
+| Can thiệp vận mệnh | Tác động vào điều kiện, lựa chọn, xác suất hoặc mắt xích nhân quả để làm thay đổi hướng phát triển của sự kiện. |
+| Quay ngược thời gian | Tác động đặc biệt làm thay đổi thứ tự thời gian hoặc đưa một cấu trúc thế giới/bản thể về trạng thái trước đó; phải xác định phạm vi và cái giá. |
+
+Không dùng “vận mệnh”, “nhân quả” và “thời gian” như ba tên gọi thay thế cho cùng một quyền năng.
+
+## 2. Vận mệnh không đồng nghĩa với kịch bản tuyệt đối
+
+Giả thuyết làm việc:
+- Một sự kiện có thể có nhiều kết quả khả dĩ tùy điều kiện và lựa chọn.
+- Một số chuỗi nhân quả có tính ổn định cao, khó thay đổi; chuỗi khác dễ bị tác động.
+- Người có năng lực vận mệnh có thể nhận biết hoặc tác động một phần các xu hướng này, nhưng không mặc định biết mọi lựa chọn cá nhân.
+- Một kết quả xảy ra không chứng minh rằng mọi chi tiết đã được định sẵn.
+- Sự thao túng có thể tạo điều kiện và gây sức ép, nhưng không tự động xóa bỏ ý chí hoặc trách nhiệm của người bị tác động.
+
+Cần phân biệt:
+1. **Xu hướng:** kết quả có khả năng xảy ra cao do điều kiện hiện tại.
+2. **Ràng buộc:** điều kiện khiến một số kết quả khó hoặc không thể xảy ra.
+3. **Dự báo:** nhận định dựa trên thông tin và năng lực.
+4. **Sắp đặt:** chủ động tạo điều kiện để dẫn đến kết quả mong muốn.
+5. **Định mệnh tuyệt đối:** giả thuyết cho rằng kết quả không thể thay đổi; chưa được xác nhận.
+
+## 3. Nhân quả và dấu vết
+
+Mọi can thiệp cần có điều kiện và hệ quả:
+- Tác động vào một mắt xích có thể làm thay đổi các hệ quả phía sau.
+- Những quan hệ nhân quả đã tích lũy lâu dài có thể khó thay đổi hơn sự kiện mới phát sinh.
+- Một can thiệp lớn có thể tạo nhiều hệ quả phụ ngoài dự kiến.
+- Che giấu một sự kiện không đồng nghĩa xóa bỏ mọi dấu vết nhân quả của nó.
+- Người thao túng chỉ có thể khai thác những mắt xích họ nhận biết hoặc có khả năng tác động.
+
+Đề xuất phân loại dấu vết:
+- Dấu vết vật chất/năng lượng.
+- Dấu vết ký ức và thông tin.
+- Dấu vết bản thể/linh hồn/thần thể.
+- Dấu vết quan hệ nhân quả.
+- Dấu vết trong cấu trúc thời gian hoặc nhánh lịch sử.
+
+Các loại dấu vết có thể không đồng thời xuất hiện và không phải ai cũng nhận biết được.
+
+## 4. Năng lực vận mệnh của Thần Vận Mệnh
+
+Thần Vận Mệnh có nguồn gốc thần linh, được trao năng lượng và ý chí, thức tỉnh với chức năng liên quan vận mệnh/nhân quả. Sau khi khai trí, hắn phát triển tham vọng chiếm đoạt hoặc kiểm soát sức mạnh Thiên Đạo.
+
+Hướng năng lực PROVISIONAL:
+- Cảm nhận một phần xu hướng nhân quả.
+- Nhận biết những mắt xích có ảnh hưởng lớn đến kết quả.
+- Tác động điều kiện hoặc lựa chọn thông qua sắp đặt, dẫn dụ và thao túng.
+- Che khuất, làm nhiễu hoặc chuyển hướng một số dấu vết nhân quả trong phạm vi năng lực.
+- Khai thác những sự kiện đã tích lũy để tạo kết quả có lợi cho mình.
+
+Giới hạn bắt buộc:
+- Không toàn tri; không biết mọi suy nghĩ, mọi nhánh thời gian hoặc mọi biến số.
+- Không thể tạo ra kết quả bất chấp mọi điều kiện vật chất, năng lượng và ý chí.
+- Không thể kiểm soát tuyệt đối mọi sinh linh.
+- Càng can thiệp vào chuỗi nhân quả phức tạp, càng có nguy cơ phát sinh hệ quả ngoài dự tính.
+- Năng lực vận mệnh không tự động đồng nghĩa với quyền năng quay ngược thời gian; hai nhóm năng lực cần điều kiện và chi phí riêng.
+
+Thần Vận Mệnh có thể lợi dụng mâu thuẫn giữa các vị thần và các thế lực, nhưng không phải nguyên nhân duy nhất tạo ra mọi xung đột.
+
+## 5. Tiên đoán và thông tin tương lai
+
+Một lời tiên đoán có thể là:
+- Nhận biết một xu hướng đang hình thành.
+- Nhìn thấy một kết quả khả dĩ nếu điều kiện không thay đổi.
+- Nhận biết một chuỗi nhân quả có độ ổn định cao.
+- Nhìn thấy một phần sự kiện thông qua năng lực đặc biệt hoặc dấu vết còn lưu lại.
+
+Không mặc định tiên đoán luôn chính xác. Sai lệch có thể đến từ:
+- Thiếu dữ liệu hoặc thông tin bị che giấu.
+- Một chủ thể đưa ra lựa chọn mới.
+- Tác động từ bên ngoài phạm vi nhận thức.
+- Nhiều nhánh thời gian cùng tồn tại.
+- Chính hành động tiên đoán làm thay đổi hành vi và điều kiện.
+
+Lời tiên tri trong tín ngưỡng có thể là diễn giải, truyền thuyết hoặc thông tin sai lệch; không phải lời nào cũng xuất phát từ năng lực thật.
+
+## 6. Quay ngược thời gian — yêu cầu thiết kế
+
+Quay ngược thời gian là năng lực đặc biệt cấp cao, không được xử lý như thao tác đơn giản có thể tùy ý lặp lại.
+
+Mỗi lần sử dụng phải xác định:
+1. **Chủ thể thực hiện:** ai kích hoạt và bằng cơ chế nào?
+2. **Phạm vi:** một cá thể, một khu vực, một thế giới hay một cấu trúc rộng hơn?
+3. **Mốc quay về:** trạng thái nào được lấy làm điểm tham chiếu?
+4. **Đối tượng được giữ lại:** ký ức, linh hồn, thần thể, dấu vết hay thông tin nào còn tồn tại?
+5. **Đối tượng bị thay đổi:** sự kiện, điều kiện, lịch sử hay một nhánh thời gian?
+6. **Chi phí:** năng lượng, tổn thương bản thể, mất mát thông tin hoặc hệ quả khác.
+7. **Dấu vết:** điều gì có thể khiến người khác phát hiện đã có can thiệp?
+8. **Giới hạn:** vì sao không thể dùng năng lực để sửa mọi thất bại?
+
+Chưa chốt việc quay ngược thời gian là:
+- Viết lại cùng một dòng lịch sử.
+- Tạo một nhánh lịch sử mới.
+- Khôi phục một thế giới về trạng thái cũ trong khi nhánh cũ vẫn tồn tại.
+- Hay một cơ chế kết hợp có giới hạn.
+
+## 7. Hai lần quay ngược thời gian trong giả thuyết ba kiếp
+
+### 7.1. Lần thứ nhất — Nữ chính
+
+Theo giả thuyết hiện tại:
+- Nữ chính kiếp đầu được đánh thức để thực hiện sứ mệnh tái lập trật tự.
+- Thế giới bị suy yếu bởi xung đột nội tại và nguy cơ xâm nhập từ thực thể bên ngoài.
+- Nàng sử dụng thần thông quay ngược thời gian nhằm cứu thế giới.
+- Thân thể nhân loại không đủ sức chịu tải toàn bộ năng lượng và ý chí được truyền qua linh mạch.
+- Biến cố khiến một phần linh hồn bị phân tách/rơi khỏi dòng thời gian.
+
+Câu hỏi OPEN: nàng quay ngược toàn bộ thế giới, một phần thế giới hay một cấu trúc lịch sử cụ thể? Phần linh hồn bị phân tách tồn tại ở đâu và bằng cách nào?
+
+### 7.2. Lần thứ hai — Thần Vận Mệnh
+
+Theo giả thuyết hiện tại:
+- Ở kiếp hai, nữ chính tiếp tục tồn tại, phát triển nhận thức và dần nhận ra sự thao túng của Thần Vận Mệnh.
+- Nàng không đủ năng lượng/bản thể để trực tiếp đánh bại hắn.
+- Nàng có thể chủ động tạo thế cờ hoặc dẫn dụ hắn đi đến quyết định quay ngược thời gian lần thứ hai; nàng không nhất thiết biết chính xác kết quả.
+- Thần Vận Mệnh muốn thu lấy năng lượng Thiên Đạo, củng cố quyền kiểm soát và chuẩn bị đối phó thực thể bên ngoài.
+- Lần quay ngược này tác động đến dòng thời gian kiếp hai, nhưng không nhất thiết xóa sạch mọi dòng thời gian song song.
+- Biến động nhân quả phát sinh có thể trở thành một trong các điều kiện khiến kiếp ba được đánh thức hoặc được thế lực tạo hệ thống phát hiện.
+
+Câu hỏi OPEN: Thần Vận Mệnh quay về mốc nào, giữ lại điều gì, và vì sao hắn tin kế hoạch đã thành công?
+
+## 8. Ba kiếp và tính liên tục bản thể
+
+Các nguyên tắc kiểm tra:
+- Nữ chính chỉ có một tính liên tục bản thể căn bản, không phải ba bản sao độc lập.
+- Kiếp là giai đoạn trải nghiệm/nhận thức; dòng thời gian là lịch sử phát triển của thế giới. Hai khái niệm không đồng nhất.
+- Kiếp hai và kiếp ba có liên hệ với các dòng thời gian song song; lần quay ngược thứ hai không mặc định xóa kiếp ba.
+- Linh hồn nữ chính có thể bị phân tách, nhưng phải giải thích cách các phần còn giữ liên hệ và điều kiện tái kết nối.
+- Ký ức, ý thức, linh hồn, thân thể và sức mạnh không nhất thiết phục hồi đồng thời.
+- Nữ chính kiếp ba có 30 năm trải nghiệm nhân loại riêng; không được xem trải nghiệm ấy là giả hoặc vô giá trị.
+- Không mặc định kiếp hai đã sắp đặt toàn bộ cuộc đời kiếp ba. Kiếp ba phải có biến số, lựa chọn và phát triển riêng.
+
+## 9. Quan hệ với Thiên Đạo, linh mạch và thực thể bên ngoài
+
+- Thiên Đạo có thể có khả năng nhận biết một số biến động nhân quả, nhưng không toàn tri và không mặc định kiểm soát mọi nhánh.
+- Linh mạch có thể lưu giữ hoặc truyền một số dấu vết năng lượng/thông tin; khả năng lưu giữ cụ thể cần được xác định.
+- Thực thể bên ngoài có thể tạo nhiễu hoặc tác động lên cấu trúc thế giới, nhưng chưa chốt nó có năng lực thao túng thời gian/nhân quả hay không.
+- Hệ thống nông nghiệp có thể phát hiện tín hiệu bất thường mà không hiểu toàn bộ nguồn gốc của nữ chính.
+- Không dùng thực thể bên ngoài để giải thích mọi sai lệch; không dùng Thần Vận Mệnh để giải thích mọi lựa chọn của nhân vật.
+
+## 10. Bảng kiểm giới hạn năng lực
+
+| Năng lực | Điều kiện cần xác định | Giới hạn cần giữ |
+|---|---|---|
+| Cảm nhận vận mệnh | Phạm vi, tín hiệu, độ rõ | Không toàn tri |
+| Tiên đoán | Dữ liệu, chuỗi nhân quả, thời điểm | Có thể sai hoặc lỗi thời |
+| Thao túng nhân quả | Mắt xích có thể tiếp cận, điều kiện trung gian | Không xóa ý chí và mọi biến số |
+| Che giấu dấu vết | Loại dấu vết, phạm vi và thời gian | Không xóa sạch mọi hệ quả |
+| Quay ngược thời gian | Chủ thể, mốc, phạm vi, nguồn lực | Chi phí lớn, hậu quả và dấu vết |
+| Giữ ký ức qua lần quay | Cấu trúc bản thể hoặc cơ chế lưu giữ | Không mặc định mọi ký ức đều nguyên vẹn |
+
+## 11. Các câu hỏi OPEN
+
+1. Vận mệnh là mạng lưới khả năng, dòng nhân quả có xu hướng hay một cấu trúc khác?
+2. Thần Vận Mệnh nhìn thấy những gì: xu hướng, nhánh, dấu vết hay kết quả?
+3. Năng lực của hắn cần tiếp xúc trực tiếp, quan sát, vật dẫn hay điều kiện đặc biệt?
+4. Hai lần quay ngược thời gian tác động lên cùng một thế giới hay các cấu trúc lịch sử khác nhau?
+5. Cơ chế nào giữ lại một phần linh hồn/ký ức sau khi thời gian bị can thiệp?
+6. Vì sao kiếp ba vẫn tồn tại khi Thần Vận Mệnh quay ngược thời gian ở kiếp hai?
+7. Thế lực tạo hệ thống phát hiện tín hiệu nào và có thể hiểu đến đâu?
+8. Thực thể bên ngoài có thể tác động nhân quả/thời gian hay chỉ xâm nhập qua không gian và năng lượng?
+9. Mối quan hệ giữa vận mệnh, ý chí Thiên Đạo và lựa chọn tự do được biểu hiện ra sao trong các nền văn hóa khác nhau?
+
+## 12. Checklist continuity
+
+Trước khi viết một tình tiết liên quan vận mệnh/thời gian, cần kiểm tra:
+- Nhân vật biết thông tin gì và biết bằng cách nào?
+- Có bao nhiêu biến số nằm ngoài nhận thức của nhân vật?
+- Can thiệp tác động vào điều kiện, lựa chọn hay chính cấu trúc thời gian?
+- Ai chịu chi phí và dấu vết còn lại là gì?
+- Sự kiện trước đó có còn tồn tại ở nhánh khác không?
+- Hệ quả có ảnh hưởng đến ký ức, thân thể, linh hồn, thần thể và thế giới như thế nào?
+- Tình tiết có vô tình biến một nhân vật thành toàn tri/toàn năng hoặc phủ nhận ý chí của người khác không?
+
+**Kết luận trạng thái:** Module 25 là khung nghiên cứu PROVISIONAL. Không có cơ chế vi mô, mốc thời gian, phạm vi quay ngược hoặc lời giải ba kiếp nào được chuyển thành CANON chỉ bằng việc tạo tài liệu này.
