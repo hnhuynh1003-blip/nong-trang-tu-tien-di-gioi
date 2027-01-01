@@ -247,6 +247,8 @@ Mỗi phương thức có giới hạn và không nhất thiết phù hợp vớ
 
 ## 7. Khung so sánh chủng tộc
 
+Phần này chỉ ghi nhận một số hướng so sánh sơ bộ gắn với nền tảng tu luyện; không phải bảng phân loại hoặc kết luận về toàn bộ năng lực của từng chủng tộc. Phương pháp so sánh liên chủng tộc theo nhiều tiêu chí, điều kiện và giới hạn được tách riêng tại Module 38. Các ví dụ trong bảng dưới đây vẫn PROVISIONAL và cần đối chiếu hồ sơ chủng tộc tương ứng.
+
 | Chủng tộc/truyền thống | Nền tảng đã nêu | Hướng phát triển PROVISIONAL | OPEN cần giải quyết |
 |---|---|---|---|
 | Nhân tộc | Linh căn, kinh mạch, đan điền trong một số hệ | Công pháp, cảnh giới, kiếm/thuật/nghề | Dị biệt cá nhân, giới hạn sinh lý |
