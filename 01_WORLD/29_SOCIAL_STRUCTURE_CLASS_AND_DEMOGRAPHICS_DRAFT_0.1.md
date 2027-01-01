@@ -258,6 +258,8 @@ Không mặc định mọi cuộc hôn nhân đều do gia tộc sắp đặt, c
 
 ## 7. Giáo dục, đào tạo và tiếp cận tri thức
 
+> Phần này trong Module 29 chỉ giữ góc nhìn xã hội: ai có cơ hội học tập, chênh lệch tiếp cận và tác động đến địa vị/dịch chuyển xã hội. Khung giáo dục, thiết chế tri thức, lưu trữ, truyền tin và kiểm chứng được phát triển tại **Module 31 — Education, Knowledge & Information**; không lặp lại chi tiết ở đây.
+
 ### 7.1. Các con đường học tập
 
 - Gia đình truyền dạy kiến thức sinh hoạt và nghề nghiệp.
