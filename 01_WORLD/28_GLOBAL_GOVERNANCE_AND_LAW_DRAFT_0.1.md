@@ -372,3 +372,15 @@ Module 28 là khung nghiên cứu PROVISIONAL. Các tầng quản trị, loại 
 **CANON ở cấp khung nguyên tắc:** tác giả đã duyệt Module 28. Các tầng quản trị, cách phân biệt loại quyền lực, nguyên tắc pháp luật đa lớp, quản trị đa chủng tộc, vùng tự trị/tranh chấp, quản trị tài nguyên và phân biệt quyền hạn tại cửa ngõ được sử dụng làm khung thiết kế chính thức.
 
 **Vẫn PROVISIONAL/OPEN:** mọi tên chính thể/tổ chức, mô hình cụ thể ở từng khu vực, điều khoản luật, cơ quan xét xử, chế độ sở hữu, địa vị pháp lý, hình phạt, quyền tài phán của tông môn và các thiết chế chưa được tác giả quyết định. Việc duyệt khung không đồng nghĩa xác nhận mọi ví dụ đều tồn tại trong thế giới.
+
+
+---
+
+## PHỤ LỤC LIÊN KẾT — QUẢN TRỊ DI TÍCH VÀ THIẾT CHẾ TÍN NGƯỠNG
+
+Các vấn đề cần đưa vào hồ sơ quản trị khi phát triển chi tiết:
+- Quyền sở hữu/quản lý đất đền, thần điện, nghĩa địa, di tích và khu hành hương.
+- Quyền khảo sát, khai quật, bảo tồn, trưng bày, di chuyển hoặc khai thác vật phẩm cổ.
+- Trách nhiệm bảo vệ di tích có giá trị với nhiều cộng đồng hoặc nhiều chính thể.
+- Tranh chấp giữa quyền tín ngưỡng, quyền cư trú, quyền nghiên cứu, quyền khai thác tài nguyên và an toàn công cộng.
+- Phân biệt cơ quan tôn giáo, cơ quan quản trị, tổ chức học thuật và đơn vị bảo tồn; một tổ chức có thể kiêm nhiệm một số chức năng nhưng không mặc định có toàn quyền.
