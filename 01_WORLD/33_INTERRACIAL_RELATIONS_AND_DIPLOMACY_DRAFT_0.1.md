@@ -2,7 +2,7 @@
 ## Quan hệ liên chủng tộc và ngoại giao
 
 **Mã:** MOD-033  
-**Phiên bản:** Draft 0.1 — Hồ sơ nguồn đại cương  
+**Phiên bản:** Draft 0.2 — Hồ sơ nguồn đại cương  
 **Trạng thái:** PROVISIONAL — bản nháp nghiên cứu, chưa được tác giả duyệt  
 **Phạm vi:** Quan hệ giữa các chủng tộc, cộng đồng đa chủng tộc và các chủ thể đại diện ở cấp địa phương, khu vực, liên vùng  
 **Phụ thuộc:** World Bible 0.1; Module 13, 14, 15, 17, 28, 29, 30, 31, 32  
@@ -14,6 +14,8 @@
 
 Module 33 mô tả cách các chủng tộc và cộng đồng có nguồn gốc khác nhau hình thành quan hệ, cùng sinh sống, hợp tác, thương lượng, cạnh tranh hoặc xung đột. Trọng tâm là **quan hệ giữa các bên**, không phải mô tả lại đặc điểm sinh học, văn hóa hay hệ thống chính trị riêng của từng chủng tộc.
 
+Trong phạm vi module này, **chủng tộc** được dùng để chỉ nhóm sinh linh được nhận diện theo nguồn gốc và bản sắc chung trong bối cảnh thế giới; thuật ngữ này không mặc nhiên đồng nghĩa với một loài sinh học, một dân tộc, một cộng đồng văn hóa hay một chính thể. Khi cần phân biệt chính xác các khái niệm đó, phải tham chiếu hồ sơ chủng tộc, khu vực và xã hội tương ứng.
+
 Module này không giả định:
 - Mỗi chủng tộc là một quốc gia hoặc có một chính quyền đại diện duy nhất.
 - Mọi thành viên cùng chủng tộc có chung lợi ích, quan điểm hay bản sắc.
@@ -23,13 +25,16 @@ Module này không giả định:
 
 **Ranh giới với module khác:**
 - Module 13 xử lý lịch sử toàn cầu, di cư và cấu trúc quyền lực theo thời đại; Module 33 chỉ sử dụng các sự kiện lịch sử để giải thích quan hệ hiện tại.
-- Module 15 xử lý mạng lưới di cư, giao lưu văn minh và khung hiệp ước xuyên vùng; Module 33 tập trung vào động lực quan hệ, cách các bên tương tác và duy trì/điều chỉnh quan hệ.
-- Module 28 xác định thẩm quyền, luật pháp, quyền tài phán và cơ chế thực thi; Module 33 không xây dựng lại bộ máy ngoại giao hay luật quốc tế chi tiết.
+- Module 15 xử lý mạng lưới di cư, hành lang giao lưu, hình thành cộng đồng xuyên vùng, các dạng xung đột xuyên vùng và khung/mẫu hồ sơ hiệp ước; Module 33 tập trung vào động lực quan hệ, tính chính danh của đại diện, cách các bên tương tác và duy trì/điều chỉnh quan hệ.
+- Module 28 xác định thẩm quyền, luật pháp, quyền tài phán, trọng tài pháp lý, điều tra/xử lý vi phạm và cơ chế thực thi; Module 33 chỉ xét thương lượng, trung gian và hệ quả ngoại giao giữa các bên, không xây dựng lại cơ chế xét xử hoặc luật quốc tế chi tiết.
 - Module 29 xử lý phân tầng, địa vị, gia đình và đời sống xã hội; Module 33 xem xét cách những yếu tố đó ảnh hưởng đến quan hệ liên chủng tộc.
 - Module 30 xử lý tín ngưỡng và thiết chế văn hóa; Module 33 chỉ xét vai trò của niềm tin/tập quán khi chúng tác động đến quan hệ giữa các bên.
 - Module 31 xử lý tri thức, thông tin và độ tin cậy; Module 32 xử lý phương tiện giao thông, truyền tin và hậu cần. Module 33 kế thừa các điều kiện này khi phân tích giao tiếp ngoại giao.
 
 ## 1. Nguyên tắc nền tảng
+
+Khi nói đến quan hệ chính trị, **chính thể** là thuật ngữ khung chỉ một thực thể chính trị có tổ chức và quyền lực quản trị, có thể là quốc gia, liên minh hoặc hình thức tương đương; **quốc gia** là một dạng chính thể; **chính quyền** chỉ bộ máy hoặc chủ thể trực tiếp thực hiện quyền quản trị. Không dùng ba thuật ngữ thay thế tùy tiện cho nhau.
+
 
 1. **Chủng tộc không đồng nhất với chính thể:** một chủng tộc có thể phân bố ở nhiều vùng, thuộc nhiều cộng đồng hoặc chịu các chính quyền khác nhau.
 2. **Cộng đồng không đồng nhất với cá nhân:** đại diện chính thức không nhất thiết phản ánh đầy đủ ý kiến của mọi thành viên.
@@ -47,7 +52,7 @@ Có thể phân tích quan hệ theo các cấp độ sau; đây là khung tham 
 ### 2.1. Quan hệ cá nhân và gia đình
 - Kết bạn, học tập, làm việc, trao đổi nghề nghiệp và quan hệ tình cảm.
 - Hôn phối, nhận nuôi, thân tộc liên chủng tộc nếu đặc điểm sinh học và quy tắc xã hội cho phép.
-- Khác biệt tuổi thọ, trưởng thành, sinh lý hoặc nhu cầu sinh tồn có thể ảnh hưởng đến quan hệ lâu dài.
+- Khác biệt tuổi thọ và nhịp trưởng thành có thể làm các bên nhìn nhận khác nhau về khái niệm lâu dài, nghĩa vụ kế thừa và ký ức về xung đột; đây là một yếu tố có thể ảnh hưởng đến độ bền cam kết, không phải quy luật áp dụng cho mọi cá nhân.
 - Không mặc định quan hệ cá nhân đại diện cho thái độ của cả cộng đồng.
 
 ### 2.2. Quan hệ cộng đồng
@@ -58,15 +63,20 @@ Có thể phân tích quan hệ theo các cấp độ sau; đây là khung tham 
 
 ### 2.3. Quan hệ tổ chức và thế lực
 - Tông môn, thương hội, học viện, tổ chức nghề nghiệp, liên minh bộ tộc và thiết chế tín ngưỡng có thể hợp tác xuyên chủng tộc.
+- **Tổ chức** nhấn mạnh một cấu trúc hoạt động có thành viên, mục tiêu hoặc cách phối hợp tương đối xác định; **thế lực** nhấn mạnh khả năng gây ảnh hưởng hoặc chi phối, có thể dựa trên một tổ chức chính thức hoặc mạng lưới quan hệ rộng hơn.
 - Quan hệ có thể dựa trên lợi ích, chuyên môn, thành viên, bảo trợ, hợp đồng hoặc mục tiêu chung.
 - Thành viên cùng chủng tộc có thể thuộc các tổ chức cạnh tranh; tổ chức đa chủng tộc cũng có thể có bất bình đẳng nội bộ.
 
 ### 2.4. Quan hệ giữa chính thể và chủ thể đại diện
 - Thương lượng, công nhận, trao đổi sứ giả, ký kết thỏa thuận và xử lý khủng hoảng.
 - Một bên có thể đại diện cho chính thể, liên minh, cộng đồng hoặc lợi ích giới hạn; cần xác định rõ phạm vi ủy quyền.
+- Tính chính danh của người đại diện có thể bắt nguồn từ sự bổ nhiệm của chính thể, sự đồng thuận của cộng đồng, vị thế truyền thống/tín ngưỡng hoặc vai trò nghề nghiệp/thương mại. Một người được công nhận từ bên ngoài không mặc nhiên có tiếng nói hoặc thẩm quyền tương ứng trong nội bộ; ngược lại, người có uy tín trong cộng đồng cũng không mặc nhiên được các bên khác công nhận.
+- Một đại diện có thể chỉ đại diện cho một phe hoặc bộ phận, trong khi các nhóm khác bất đồng hoặc không chấp nhận quyết định đó. Cam kết do người vượt quá phạm vi ủy quyền đưa ra có thể gây tranh cãi về tính chính danh, lòng tin và mức độ chấp nhận; việc xác định hiệu lực pháp lý thuộc Module 28.
 - Không mặc định có một cơ quan ngoại giao toàn cầu hoặc một hội đồng chủng tộc duy nhất.
 
 ## 3. Động lực hợp tác và phụ thuộc lẫn nhau
+
+Module 15 giữ phần phân loại mạng lưới và dạng xung đột xuyên vùng. Phần này chỉ xét các động lực quan hệ có thể thúc đẩy hợp tác hoặc tạo ra phụ thuộc giữa các bên, không nhằm lập lại danh mục tuyến giao lưu hay phân loại xung đột ở cấp toàn cầu.
 
 Các bên có thể hợp tác khi lợi ích bổ sung hoặc khi một bên cần nguồn lực mà bên kia có khả năng cung cấp.
 
@@ -93,7 +103,7 @@ Xung đột có thể xuất phát từ nhiều nguyên nhân kết hợp:
 - Bất cân xứng sức mạnh và nỗ lực áp đặt quyền kiểm soát.
 - Khủng hoảng do thông tin sai lệch, sự cố biên giới hoặc hành động của cá nhân bị quy kết cho cả cộng đồng.
 
-Cần phân biệt:
+Các biểu hiện trên được dùng để mô tả trạng thái và mức độ căng thẳng trong quan hệ giữa các bên, không thay thế hệ thống phân loại dạng xung đột xuyên vùng của Module 15:
 - **Bất đồng:** khác biệt lợi ích hoặc quan điểm nhưng chưa nhất thiết có hành vi thù địch.
 - **Cạnh tranh:** các bên cùng theo đuổi mục tiêu hoặc nguồn lực khan hiếm.
 - **Phân biệt đối xử:** đối xử bất lợi dựa trên căn tính hoặc nguồn gốc.
@@ -111,31 +121,30 @@ Các hoạt động có thể gồm:
 - Gặp mặt, hội nghị và thương lượng song phương/đa phương.
 - Thiết lập thỏa thuận thương mại, đi lại, cư trú, cứu hộ hoặc sử dụng tài nguyên.
 - Công nhận đại diện, địa vị và phạm vi quyền hạn của các bên.
-- Hòa giải, trọng tài hoặc điều tra sự cố.
+- Hòa giải, trung gian và tìm hiểu sự cố nhằm hỗ trợ thương lượng hoặc khôi phục liên lạc.
 - Trao đổi tù nhân, người mất tích, người tị nạn hoặc người cần bảo hộ.
 - Duy trì liên lạc trong thời bình và khi xảy ra khủng hoảng.
+
+Các hoạt động hòa giải, trung gian hoặc tìm hiểu sự cố trong module này được xét ở góc độ ngoại giao và ngoài tố tụng. Chúng không xác lập thẩm quyền xét xử, hội đồng trọng tài pháp lý, quy trình điều tra vi phạm hay cơ chế cưỡng chế thi hành; các nội dung đó thuộc Module 28. Quan hệ cũng có thể được kết nối qua thương nhân, người quen đáng tin cậy, cộng đồng địa phương hoặc cá nhân có uy tín, không nhất thiết thông qua cơ quan ngoại giao chính thức.
 
 Việc lựa chọn hình thức ngoại giao phụ thuộc quy mô, khoảng cách, mức độ tin cậy, năng lực truyền tin, tập quán và tương quan quyền lực. Không cần xây dựng hệ thống nghi lễ ngoại giao phức tạp nếu không phục vụ tình tiết.
 
 ## 6. Hiệp ước, thỏa thuận và cam kết
 
-Module 15 đã nêu các nhóm hiệp ước có thể tồn tại. Module 33 chỉ xét cách cam kết được hình thành, diễn giải, duy trì và phá vỡ.
+Module 15 giữ phần phân loại hiệp ước và cấu trúc/mẫu hồ sơ cam kết. Module 33 không lặp lại các trường dữ liệu đó, mà tập trung vào động lực quan hệ xoay quanh cam kết:
+- Vì sao các bên chấp nhận, trì hoãn hoặc từ chối ký kết.
+- Khác biệt trong cách diễn giải nghĩa vụ, quyền lợi và mục đích của cam kết.
+- Vai trò của tính chính danh, lòng tin, tương quan quyền lực và lợi ích trong việc duy trì thỏa thuận.
+- Những điều kiện khiến cam kết bị điều chỉnh, mất hiệu lực thực tế, bị rút lui hoặc đổ vỡ.
+- Khoảng cách giữa nội dung đã cam kết và năng lực thực tế của các bên trong việc thực hiện.
 
-Một thỏa thuận cần làm rõ ở mức phù hợp với câu chuyện:
-- Ai là các bên tham gia và ai có quyền đại diện?
-- Phạm vi địa lý, đối tượng và vấn đề được điều chỉnh.
-- Nghĩa vụ, quyền lợi và điều kiện thực hiện.
-- Thời hạn, điều kiện gia hạn, sửa đổi hoặc rút khỏi.
-- Cách xử lý vi phạm, tranh chấp và tình huống khẩn cấp.
-- Năng lực thực tế để giám sát và thực thi.
+Cam kết có thể dựa trên văn bản, lời thề, tập quán, bảo chứng, trao đổi lợi ích hoặc nhiều hình thức kết hợp. Hiệp ước, lời thề và khế ước **không mặc nhiên có hiệu lực siêu nhiên**. Nếu tồn tại hiệu lực như vậy, chúng phải tuân theo các quy luật, điều kiện và giới hạn về năng lượng đã được xác lập trong Module 23; không thể chỉ dựa vào việc các bên tuyên bố hoặc tin rằng cam kết có hiệu lực.
 
-Cam kết có thể dựa trên văn bản, lời thề, tập quán, bảo chứng, trao đổi lợi ích hoặc nhiều hình thức kết hợp. Không mặc định lời thề hay khế ước có hiệu lực siêu nhiên; nếu có, phải kế thừa giới hạn đã được xác lập ở các module về quy luật và năng lượng.
-
-Một hiệp ước có thể được ký vì lợi ích ngắn hạn, nhưng vẫn để lại bất mãn hoặc bất cân xứng. Việc tuân thủ phụ thuộc lợi ích, năng lực, chính danh, áp lực và hậu quả khi vi phạm.
+Một hiệp ước có thể được ký vì lợi ích ngắn hạn nhưng vẫn để lại bất mãn hoặc bất cân xứng. Việc tuân thủ phụ thuộc vào lợi ích, năng lực, tính chính danh, lòng tin, áp lực và hậu quả thực tế khi vi phạm. Cấu trúc điều khoản, phân loại hiệp ước và mẫu hồ sơ cụ thể được quản lý tại Module 15; hiệu lực pháp lý và cơ chế cưỡng chế thuộc Module 28.
 
 ## 7. Giao lưu văn hóa và cộng đồng đa chủng tộc
 
-Giao lưu văn hóa có thể diễn ra qua cư trú, thương mại, học tập, hôn phối, hành hương, lao động, chiến tranh và di cư.
+Module 15 giữ phần mạng lưới di cư, hành lang giao lưu và các luồng di chuyển xuyên vùng. Module 33 chỉ xét hệ quả của giao lưu đối với quan hệ giữa các cộng đồng: định kiến có thể suy giảm hoặc gia tăng, lòng tin có thể hình thành không đồng đều, và mức độ hòa trộn có thể khác nhau giữa các lĩnh vực hoặc qua từng thế hệ.
 
 Biểu hiện có thể gồm:
 - Vay mượn hoặc biến đổi ngôn ngữ, cách gọi, kỹ thuật và tri thức.
@@ -156,7 +165,7 @@ Tránh mô tả văn hóa như một khối bất biến. Tập quán có thể 
 
 ## 8. Khác biệt sinh học và điều kiện cùng tồn tại
 
-Module 17 và hồ sơ chủng tộc là nguồn tham chiếu cho đặc điểm sinh học. Module 33 chỉ ghi nhận hệ quả quan hệ khi khác biệt đó thực sự có ý nghĩa.
+Module 17 là nguồn tham chiếu về danh mục loài sinh vật, đặc điểm và công dụng ứng dụng; không mặc nhiên là hồ sơ sinh học của các chủng tộc có trí tuệ. Đặc điểm sinh học của từng chủng tộc phải dựa trên hồ sơ chủng tộc tương ứng. Module 33 chỉ ghi nhận hệ quả quan hệ khi khác biệt đó thực sự có ý nghĩa.
 
 Các vấn đề có thể cần cân nhắc:
 - Tuổi thọ và nhịp trưởng thành khác nhau.
@@ -183,9 +192,9 @@ Nông trang không cần trở thành trung tâm ngoại giao hay biểu tượn
 ## 10. Quan hệ với các module khác
 
 - **Module 13:** lịch sử toàn cầu, biến cố và di sản ảnh hưởng đến quan hệ hiện tại.
-- **Module 14:** hồ sơ khu vực và cộng đồng; cung cấp bối cảnh địa phương.
-- **Module 15:** di cư, giao lưu văn minh, mạng lưới xuyên vùng và các nhóm hiệp ước.
-- **Module 17:** đặc điểm loài, sinh vật và khác biệt sinh học đã xác lập.
+- **Module 14:** hồ sơ khu vực và cộng đồng; cung cấp bối cảnh địa phương, phân bố và điều kiện tiếp xúc giữa các cộng đồng.
+- **Module 15:** di cư, hành lang giao lưu, mạng lưới xuyên vùng, dạng xung đột xuyên vùng và nhóm/mẫu hồ sơ hiệp ước.
+- **Module 17:** danh mục loài sinh vật, đặc điểm và công dụng ứng dụng; không thay thế hồ sơ sinh học chủng tộc.
 - **Module 28:** thẩm quyền, quyền tài phán, luật pháp và năng lực thực thi cam kết.
 - **Module 29:** địa vị, phân tầng, gia đình, di cư và bất bình đẳng xã hội.
 - **Module 30:** tín ngưỡng, ký ức, thiết chế văn hóa và di sản.
@@ -209,8 +218,8 @@ Chỉ giải quyết câu hỏi khi cần phát triển một khu vực, cộng 
 
 - Module 33 là hồ sơ nguồn đại cương về quan hệ liên chủng tộc, hợp tác, cạnh tranh, xung đột, ngoại giao và giao lưu văn hóa.
 - Các nhóm quan hệ và hình thức tương tác trong tài liệu là khung phân tích PROVISIONAL, không xác nhận rằng mọi hình thức đều tồn tại ở mọi khu vực.
-- Chưa xác lập chủng tộc nào có một chính quyền đại diện duy nhất; chưa đặt tên liên minh, hiệp ước, cơ quan ngoại giao hoặc sự kiện cụ thể.
+- Chưa xác lập chủng tộc nào có một chính thể hoặc chính quyền đại diện duy nhất; chưa đặt tên liên minh, hiệp ước, cơ quan ngoại giao hoặc sự kiện cụ thể.
 - Không biến khác biệt chủng tộc thành định kiến bản chất; không mặc định hòa hợp hay thù địch.
 - Không trùng lặp việc thiết kế luật pháp, lịch sử di cư, cấu trúc xã hội hoặc mạng lưới giao thông đã thuộc module khác.
 
-**Trạng thái cuối:** PROVISIONAL — chờ tác giả rà soát và duyệt phạm vi/cấu trúc. Không có nội dung mới nào tự động chuyển thành CANON.
+**Trạng thái cuối:** PROVISIONAL — Draft 0.2 đã tiếp thu phản biện và chỉnh ranh giới module; chờ tác giả rà soát và duyệt. Không có nội dung mới nào tự động chuyển thành CANON.
