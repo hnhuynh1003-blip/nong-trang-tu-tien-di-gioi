@@ -197,7 +197,6 @@
 - Liên kết 10 linh thú ứng viên của Module 16 với các hướng ứng dụng có thể nghiên cứu, không tự ý xác nhận công dụng hoặc biến chúng thành vật cưỡi.
 - Cập nhật liên kết Module 17 trong Module 16, Master Story Bible và README. Toàn bộ loài, công dụng, công thức và phân bố trong Module 17 vẫn PROVISIONAL/OPEN, chờ tác giả duyệt.
 
-
 ## v2.5 — 31/12/2026
 - Tạo `01_WORLD/18_REGIONAL_FLORA_FAUNA_CATALOGUE_DRAFT_0.1.md` làm danh mục khởi tạo loài theo khu vực A–E.
 - Bổ sung 44 mã thực vật, 46 mã động vật và 17 mã biến thể fantasy ứng viên; phân biệt cây trồng, thực vật hoang dã, vật nuôi, động vật hoang dã và loài có đặc tính linh tính.
@@ -258,3 +257,9 @@
 - Phân biệt Ma Thần tự đọa, Ma tộc thích nghi và sinh vật bị tha hóa; giữ nguyên tắc ma khí không đồng nghĩa với tà ác. Toàn bộ nội dung mới trong Module 24 vẫn PROVISIONAL/OPEN.
 - Tạo Module 25 01_WORLD/25_FATE_CAUSALITY_AND_TIME_DRAFT_0.1.md: phân biệt vận mệnh, nhân quả, thời gian, tiên đoán, thao túng nhân quả và quay ngược thời gian; đặt giới hạn cho Thần Vận Mệnh và khung kiểm tra hai lần quay ngược thời gian trong giả thuyết ba kiếp.
 - Đồng bộ Master Story Bible và README; không nâng các giả thuyết mới thành CANON.
+
+## v3.2 — 01/01/2027
+- Tạo Module 26 01_WORLD/26_WORLD_ENERGY_CIRCULATION_DRAFT_0.1.md, xây dựng khung tuần hoàn năng lượng, vai trò linh mạch, linh khí, năng lượng ngoại lai và các giả thuyết hình thành ma khí.
+- Bổ sung mô hình tác động của ma khí lên sinh vật, sinh thái, nông nghiệp và kinh tế; phân biệt Ma tộc thích nghi, Ma Thần tự đọa, sinh vật bị tha hóa và sinh vật thích nghi.
+- Giữ các mô hình nguồn gốc ma khí, chuyển hóa năng lượng và phương pháp xử lý ở trạng thái PROVISIONAL/OPEN.
+- Đồng bộ Master Story Bible và README.
