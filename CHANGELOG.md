@@ -300,3 +300,10 @@
 - Bổ sung Module 13 về mốc lịch sử, sáu thời đại, tầng di sản khảo cổ, bảo tàng/thư khố, bí cảnh và yêu cầu phân biệt dị thường thời gian với nhánh lịch sử.
 - Đồng bộ liên kết Module 20, 27, 28 và 29 về tu luyện qua thời đại, di tích/bí cảnh, quản trị di sản và vai trò xã hội.
 - Tạo `01_WORLD/30_RELIGION_FAITH_AND_CULTURAL_INSTITUTIONS_DRAFT_0.1.md` làm khung nghiên cứu ban đầu; bổ sung liên kết README. Module 30 vẫn PROVISIONAL và sẽ được phát triển từng cụm; chưa chuyển các cơ chế còn OPEN/PROVISIONAL thành CANON.
+
+
+## v2.10 — 01/01/2027
+- Tác giả duyệt nguyên tắc quản lý độ sâu hồ sơ: phân tầng cốt lõi, nền tảng, bổ trợ và trang trí; độ sâu nghiên cứu phải tương xứng với mức độ quan trọng và nhu cầu thể hiện trong truyện.
+- Bổ sung nguyên tắc hồ sơ nguồn tối thiểu: bản chất/khái niệm, nguồn gốc, đặc điểm, quan hệ, khả năng khai thác và giới hạn/điểm mở; không bắt buộc mọi mục phải triển khai đầy đủ.
+- Điều chỉnh Module 30 từ khung nghiên cứu rộng thành hồ sơ nguồn đại cương; loại bỏ yêu cầu phát triển toàn diện các hệ thống tín ngưỡng, nghi lễ, thiết chế và cơ chế năng lượng khi truyện chưa cần.
+- Đồng bộ nguyên tắc phạm vi vào Master Story Bible. Giữ nguyên toàn bộ CANON đã duyệt; không phát sinh quyết định canon mới về nội dung tín ngưỡng.
