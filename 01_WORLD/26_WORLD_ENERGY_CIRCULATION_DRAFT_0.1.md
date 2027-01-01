@@ -272,12 +272,14 @@ Khi viết một địa điểm hoặc sinh vật chịu ảnh hưởng năng l�
 
 ### A.1. Thời đại thần linh
 - Trong thời đại thần linh cổ đại, linh mạch còn dư thừa năng lượng ở mức vượt xa điều kiện của thời đại hiện tại.
+- Linh mạch cũng có thể nuôi dưỡng và duy trì một sinh mệnh nhân loại đã vô tình rơi vào đó: trường hợp nữ chính là ngoại lệ đặc biệt. Việc linh mạch nuôi dưỡng/bảo tồn nàng không có nghĩa linh mạch diễn sinh thân thể hay linh hồn của nàng.
 - Thần linh cổ đại sử dụng năng lượng linh mạch để duy trì thần thể và thi triển thần thông. Khả năng này gắn với cấu trúc tồn tại của thần linh cổ đại, không thể mặc định mọi tu sĩ/tiên nhân đều vận hành giống vậy.
 - Môi trường năng lượng dồi dào góp phần tạo điều kiện cho quy mô phát triển mạnh mẽ của văn minh thần linh. Tuy nhiên, không nên giải thích toàn bộ ưu thế cổ đại chỉ bằng lượng năng lượng; tri thức, cấu trúc thần thể, sinh thái và cơ sở hạ tầng cũng cần được khảo sát.
 
 ### A.2. Sau Chư Thần Chiến
 - Phần lớn thần linh cổ đại ngã xuống trong Chư Thần Chiến.
 - Năng lượng còn lại từ thần linh ngã xuống có thể hoàn trả về linh mạch. Việc hoàn trả không đồng nghĩa linh mạch lập tức phục hồi trạng thái dư thừa nguyên thủy.
+- Sau khi nữ chính cùng Thần Vận Mệnh tái lập thế giới và diễn sinh Tiên giới, Ma giới, Thần Vận Mệnh thao túng hai giới giao chiến. Nguồn linh lực vừa hoàn trả về linh mạch lại bị dẫn đi trong quá trình xung đột, góp phần khiến thế giới suy thoái. Cơ chế dẫn đi, chủ thể trung gian và tỷ lệ thất thoát vẫn OPEN.
 - Cần nghiên cứu riêng tỷ lệ hoàn trả, thất thoát, biến đổi, phân tán, tích tụ và khả năng tái sử dụng; chưa tự đặt con số hoặc cơ chế cụ thể.
 - Sự kiện thần linh ngã xuống và sự biến đổi của linh mạch là hai quá trình có liên hệ nhưng không được giản lược thành “toàn bộ năng lượng thần linh trở lại nguyên vẹn”.
 
