@@ -422,4 +422,5 @@
 - Rà soát tính nhất quán nội bộ và dẫn chiếu của Module 35 sau khi Module 36 được tạo.
 - Bổ sung Module 27 vào danh sách phụ thuộc của Module 35 vì §5.3 và §10 có dẫn chiếu trực tiếp đến cấu trúc không gian/dịch chuyển.
 - Đồng bộ các dẫn chiếu Module 36 từ trạng thái “dự kiến” sang module đã được tạo; không thay đổi ranh giới chuyên môn giữa cơ chế chiến đấu và vật phẩm/trang bị.
+- Làm rõ câu về điều kiện vận dụng: giới hạn kích hoạt/phạm vi/tiếp nhận/chi phí áp dụng cho mỗi lần vận dụng năng lực, không hàm ý mọi hành động chiến đấu đều phải kích hoạt năng lực.
 - Giữ Module 35 ở trạng thái PROVISIONAL; không bổ sung CANON hoặc cơ chế chiến đấu mới.
