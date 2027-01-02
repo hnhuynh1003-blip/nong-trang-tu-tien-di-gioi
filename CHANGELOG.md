@@ -480,3 +480,10 @@
 - Tách chăn nuôi, nuôi dưỡng, sinh sản, thuần dưỡng và sức khỏe động vật/linh thú sang Module 40; giữ các liên hệ giữa trồng trọt và chăn nuôi ở mức phụ thuộc sản xuất, không lặp kỹ thuật chuyên môn.
 - Điều chỉnh phạm vi cây trồng thủy sinh, vườn rừng, đầu vào, tổ chức sản xuất, kinh tế và nội dung liên hệ nông trang; không tạo danh mục loài hoặc thông số mới.
 - Cập nhật README và Master Story Bible. Module 39 chuyển Draft 0.2 để tác giả xem xét; vẫn PROVISIONAL, chưa phát sinh CANON.
+
+
+## v3.23 — 02/01/2027
+- Tác giả duyệt Module 39 Draft 0.2 ở cấp phạm vi và cấu trúc hồ sơ nguồn đại cương, tập trung trồng trọt và kinh tế nông nghiệp dựa trên thực vật.
+- Giữ ranh giới Module 40 phụ trách chăn nuôi, nuôi dưỡng, sinh sản, thuần dưỡng và sức khỏe động vật/linh thú.
+- Cập nhật trạng thái Module 39 trong tài liệu module, README, Master Story Bible và Project Roadmap; các mô hình, ví dụ và chi tiết cụ thể vẫn PROVISIONAL/OPEN, không phát sinh CANON mới.
+- Chuyển bước triển khai tiếp theo sang Module 40.
