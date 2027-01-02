@@ -220,7 +220,7 @@ Mỗi vùng định cư cần có lịch mùa vụ riêng dựa trên:
 - Khả năng sấy, muối, lên men, hun khói, làm lạnh hoặc dùng kho bảo quản.
 - Thời gian vận chuyển trước khi đường núi, sông hoặc biển bị chia cắt.
 
-Nông nghiệp là một hệ thống theo mùa và theo vùng; không có một loại cây hoặc lịch gieo trồng tối ưu cho toàn thế giới.
+Nông nghiệp là một hệ thống theo mùa và theo vùng; không có một loại cây hoặc lịch gieo trồng tối ưu cho toàn thế giới. Module 09 cung cấp điều kiện khí hậu, đất và sinh thái; việc chuyển các điều kiện đó thành mô hình sản xuất, quản lý nông trang và kinh tế nông nghiệp thuộc Module 39.
 
 ## 8. Kiểm tra nhất quán bắt buộc
 
