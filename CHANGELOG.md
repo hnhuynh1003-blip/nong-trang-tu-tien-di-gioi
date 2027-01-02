@@ -457,3 +457,11 @@
 - Tự rà soát ranh giới với Module 17–20, 23, 26, 29, 31–37; làm rõ không dùng đặc điểm một cá thể để khái quát toàn chủng tộc, không đồng nhất tiềm năng với thành tựu và không tạo thứ hạng tổng thể.
 - Cập nhật README và Master Story Bible. Module 38 giữ PROVISIONAL; không xác lập đặc điểm cụ thể cho chủng tộc nào, không tạo bảng xếp hạng hoặc quy đổi sức mạnh phổ quát, không phát sinh CANON mới.
 - Qua tự phản biện, làm rõ ranh giới với Module 20: phần so sánh chủng tộc trong Module 20 chỉ là ghi nhận sơ bộ gắn với nền tảng tu luyện; Module 38 phụ trách phương pháp so sánh đa tiêu chí. Bổ sung dẫn chiếu hai chiều để tránh trùng lặp và khái quát hóa các ví dụ PROVISIONAL.
+
+
+## v3.20 — 02/01/2027
+- Tạo Module 39 `01_WORLD/39_AGRICULTURE_AND_AGRICULTURAL_ECONOMY_DRAFT_0.1.md` làm hồ sơ nguồn đại cương về nông nghiệp và kinh tế nông nghiệp.
+- Xây dựng khung về trồng trọt, chăn nuôi, nuôi trồng thủy sinh, lâm nghiệp/vườn rừng, điều kiện đất–nước–khí hậu–sinh thái, giống, đầu vào, lao động, tổ chức sản xuất, thu hoạch, bảo quản, thị trường và rủi ro.
+- Tự rà soát ranh giới với Module 09, 16, 20–21, 23, 26, 28–29, 31–32, 36, 41 và 43; phân định điều kiện sinh thái, dữ liệu loài, khía cạnh xã hội, vận tải, vật phẩm và quy trình chế biến/sản xuất.
+- Làm rõ nông trang nữ chính có thể phát triển theo giai đoạn, thử nghiệm và điều chỉnh; hệ thống không mặc định bảo đảm mùa màng, xóa bỏ thời gian sinh trưởng hoặc tạo tài nguyên vô hạn.
+- Cập nhật README và Master Story Bible. Module 39 giữ PROVISIONAL, chưa xác lập danh mục giống, lịch mùa vụ, bảng giá, sản lượng định lượng hoặc CANON mới.
