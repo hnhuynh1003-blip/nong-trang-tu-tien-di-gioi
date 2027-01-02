@@ -914,8 +914,9 @@ Với chủ đề nền/bổ trợ, chỉ cần ghi nhận khi phù hợp: bản
 
 ## Module 39 — Nông nghiệp và kinh tế nông nghiệp (PROVISIONAL)
 
-- Module 39 Draft 0.1 xây dựng khung về trồng trọt, chăn nuôi, nuôi trồng thủy sinh, lâm nghiệp/vườn rừng, nền tảng đất–nước–khí hậu–sinh thái, giống, lao động, kỹ thuật, tổ chức sản xuất, thu hoạch, bảo quản và kinh tế nông nghiệp.
+- Module 39 Draft 0.2 tập trung trồng trọt và kinh tế nông nghiệp dựa trên thực vật: điều kiện đất–nước–khí hậu–sinh thái, giống cây, mùa vụ, lao động, kỹ thuật, tổ chức sản xuất, thu hoạch, bảo quản và trao đổi.
+- Chăn nuôi, nuôi dưỡng, sinh sản, thuần dưỡng và sức khỏe động vật/linh thú được tách sang Module 40; Module 39 chỉ đề cập các mối liên hệ cần thiết với sản xuất cây trồng.
 - Phân biệt điều kiện sinh thái do Module 09 cung cấp, dữ liệu loài ở Module 16, khía cạnh xã hội ở Module 29, vận tải/hậu cần ở Module 32, vật phẩm/công cụ ở Module 36 và quy trình sản xuất chuyên sâu thuộc Module 41 dự kiến.
 - Với nông trang nữ chính, nhấn mạnh phát triển theo giai đoạn, thử nghiệm và điều chỉnh; hệ thống có thể hỗ trợ nhưng không tự động bảo đảm mùa màng, xóa bỏ thời gian sinh trưởng hoặc tạo tài nguyên vô hạn.
-- Module 39 giữ PROVISIONAL; chưa xác lập danh mục cây/con giống, lịch mùa vụ, bảng giá, sản lượng định lượng hoặc cơ chế hệ thống nông nghiệp mới. Không phát sinh CANON mới.
+- Module 39 giữ PROVISIONAL; chưa xác lập danh mục giống, lịch mùa vụ, bảng giá, sản lượng định lượng hoặc cơ chế hệ thống nông nghiệp mới. Không phát sinh CANON mới.
 - Tài liệu: `01_WORLD/39_AGRICULTURE_AND_AGRICULTURAL_ECONOMY_DRAFT_0.1.md`.
