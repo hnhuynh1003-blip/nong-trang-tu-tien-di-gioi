@@ -94,10 +94,10 @@ Mức ưu tiên có thể thay đổi theo tiến độ truyện. Không cần h
 - Module 23 và Module 28: đã được tác giả duyệt ở cấp khung nguyên tắc.
 - Module 29–30: PROVISIONAL.
 - Module 31–38: phạm vi và cấu trúc hồ sơ nguồn đại cương đã được tác giả duyệt; nội dung chi tiết vẫn PROVISIONAL/OPEN.
-- Module 39: Draft 0.1, đang chờ tác giả duyệt; cần xác nhận ranh giới với Module 40.
+- Module 39: Draft 0.2, tác giả đã duyệt phạm vi và cấu trúc hồ sơ nguồn đại cương; nội dung chi tiết vẫn PROVISIONAL/OPEN.
 - Module 40 trở đi: chưa triển khai theo roadmap hiện tại.
 
-**Việc tiếp theo:** hoàn thiện ranh giới Module 39–40, trình duyệt Module 39, sau đó triển khai Module 40 nếu vẫn cần thiết.
+**Việc tiếp theo:** triển khai Module 40 — Chăn nuôi và dưỡng linh thú theo phạm vi đã phân định.
 
 ## 5. Quy tắc cập nhật
 
