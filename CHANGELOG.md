@@ -473,3 +473,10 @@
 - Rút gọn mô tả từng module, bổ sung mức ưu tiên và trạng thái triển khai; bỏ phần khung 10 quyển khỏi roadmap để tránh trùng với tài liệu cấu trúc truyện.
 - Làm rõ ranh giới dự kiến giữa Module 39 (trồng trọt và kinh tế nông nghiệp) và Module 40 (chăn nuôi, dưỡng linh thú).
 - Cập nhật README và Master Story Bible để dẫn chiếu roadmap mới; không thay đổi CANON.
+
+
+## v3.22 — 02/01/2027
+- Rà soát Module 39 theo ranh giới mới của Project Roadmap; chuyển từ phạm vi nông nghiệp bao gồm cả chăn nuôi sang trồng trọt và kinh tế nông nghiệp dựa trên thực vật.
+- Tách chăn nuôi, nuôi dưỡng, sinh sản, thuần dưỡng và sức khỏe động vật/linh thú sang Module 40; giữ các liên hệ giữa trồng trọt và chăn nuôi ở mức phụ thuộc sản xuất, không lặp kỹ thuật chuyên môn.
+- Điều chỉnh phạm vi cây trồng thủy sinh, vườn rừng, đầu vào, tổ chức sản xuất, kinh tế và nội dung liên hệ nông trang; không tạo danh mục loài hoặc thông số mới.
+- Cập nhật README và Master Story Bible. Module 39 chuyển Draft 0.2 để tác giả xem xét; vẫn PROVISIONAL, chưa phát sinh CANON.
