@@ -3,7 +3,7 @@
 
 **Mã:** MOD-039  
 **Phiên bản:** Draft 0.2 — Hồ sơ nguồn đại cương đã rà soát ranh giới  
-**Trạng thái:** PROVISIONAL — phạm vi và cấu trúc hồ sơ nguồn đại cương được xây dựng để tác giả xem xét; chưa được duyệt thành CANON  
+**Trạng thái:** PROVISIONAL — tác giả đã duyệt phạm vi và cấu trúc hồ sơ nguồn đại cương; các mô hình, ví dụ và chi tiết cụ thể vẫn PROVISIONAL/OPEN, chưa được xác lập thành CANON  
 **Phạm vi:** Trồng trọt và sản xuất nông nghiệp dựa trên thực vật; điều kiện đất–nước–khí hậu–sinh thái; giống cây, mùa vụ, lao động, kỹ thuật, tổ chức sản xuất, thu hoạch, bảo quản và kinh tế nông nghiệp. Chăn nuôi, nuôi dưỡng/thuần dưỡng động vật và linh thú thuộc Module 40.
 
 ---
@@ -216,6 +216,6 @@ Chỉ mở rộng các vấn đề trên khi cần cho địa vực, cộng đ�
 
 ## 14. Trạng thái và nguyên tắc sử dụng
 
-Module 39 là hồ sơ nguồn đại cương về trồng trọt và kinh tế nông nghiệp dựa trên thực vật. Chăn nuôi và dưỡng linh thú thuộc Module 40. Các mô hình, ví dụ và chi tiết cụ thể vẫn PROVISIONAL/OPEN; chưa có nội dung nào được xác lập thành CANON chỉ bằng việc tạo tài liệu.
+Module 39 là hồ sơ nguồn đại cương về trồng trọt và kinh tế nông nghiệp dựa trên thực vật. Chăn nuôi và dưỡng linh thú thuộc Module 40. Phạm vi và cấu trúc hồ sơ nguồn đại cương đã được tác giả duyệt; các mô hình, ví dụ và chi tiết cụ thể vẫn PROVISIONAL/OPEN, chưa được xác lập thành CANON.
 
 Ưu tiên tính hợp lý sinh thái, kinh tế và tổ chức sản xuất. Không biến nông trang thành hệ thống tự cung tự cấp tuyệt đối hoặc nguồn tài nguyên vô hạn. Độ sâu triển khai phải tương xứng với vai trò của nông nghiệp trong cốt truyện.
