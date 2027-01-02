@@ -466,3 +466,10 @@
 - Làm rõ nông trang nữ chính có thể phát triển theo giai đoạn, thử nghiệm và điều chỉnh; hệ thống không mặc định bảo đảm mùa màng, xóa bỏ thời gian sinh trưởng hoặc tạo tài nguyên vô hạn.
 - Cập nhật README và Master Story Bible. Module 39 giữ PROVISIONAL, chưa xác lập danh mục giống, lịch mùa vụ, bảng giá, sản lượng định lượng hoặc CANON mới.
 - Làm rõ ranh giới với Module 09: Module 09 phụ trách điều kiện khí hậu/đất/sinh thái; Module 39 phụ trách áp dụng các điều kiện đó vào mô hình sản xuất và kinh tế nông nghiệp.
+
+
+## v3.21 — 02/01/2027
+- Tái cấu trúc Project Roadmap theo sáu nhóm chức năng: nền tảng thế giới; xã hội và cộng đồng; tu luyện và năng lực; nông nghiệp và đời sống; tổ chức và thế lực; tuyến truyện và nhân vật.
+- Rút gọn mô tả từng module, bổ sung mức ưu tiên và trạng thái triển khai; bỏ phần khung 10 quyển khỏi roadmap để tránh trùng với tài liệu cấu trúc truyện.
+- Làm rõ ranh giới dự kiến giữa Module 39 (trồng trọt và kinh tế nông nghiệp) và Module 40 (chăn nuôi, dưỡng linh thú).
+- Cập nhật README và Master Story Bible để dẫn chiếu roadmap mới; không thay đổi CANON.
