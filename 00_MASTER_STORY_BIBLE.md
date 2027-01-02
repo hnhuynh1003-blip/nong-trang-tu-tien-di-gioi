@@ -274,15 +274,7 @@ Mỗi nhân vật quan trọng cần có:
 
 ## 10. Lộ trình xây dựng tiếp theo
 
-Thứ tự làm việc đề xuất:
-1. Hoàn thiện hồ sơ nguyên chủ và timeline tiền truyện.
-2. Hoàn thiện hồ sơ nữ chính xuyên việt.
-3. Hoàn thiện nữ chính nguyên tác, nam chính nguyên tác, ma chủ và người xúi giục.
-4. Xây dựng dàn nhân vật nữ và sơ đồ quan hệ.
-5. Đặc tả hệ thống nông nghiệp, giới hạn và tiến trình mở khóa.
-6. Xây dựng hệ thống tu luyện, ma pháp, chủng tộc và địa lý.
-7. Xây dựng cốt truyện nguyên tác, phó bản và timeline.
-8. Lập đại cương dài kỳ và kiểm tra continuity.
+Roadmap module và trạng thái triển khai được quản lý tại [Project Roadmap — Module 23–56](00_PROJECT_ROADMAP_DRAFT_0.1.md). Master Story Bible chỉ giữ các quyết định nền tảng đã được xác nhận, không lặp lại danh sách công việc.
 
 Không bắt đầu viết chương truyện cho đến khi tác giả yêu cầu.
 
