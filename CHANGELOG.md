@@ -465,3 +465,4 @@
 - Tự rà soát ranh giới với Module 09, 16, 20–21, 23, 26, 28–29, 31–32, 36, 41 và 43; phân định điều kiện sinh thái, dữ liệu loài, khía cạnh xã hội, vận tải, vật phẩm và quy trình chế biến/sản xuất.
 - Làm rõ nông trang nữ chính có thể phát triển theo giai đoạn, thử nghiệm và điều chỉnh; hệ thống không mặc định bảo đảm mùa màng, xóa bỏ thời gian sinh trưởng hoặc tạo tài nguyên vô hạn.
 - Cập nhật README và Master Story Bible. Module 39 giữ PROVISIONAL, chưa xác lập danh mục giống, lịch mùa vụ, bảng giá, sản lượng định lượng hoặc CANON mới.
+- Làm rõ ranh giới với Module 09: Module 09 phụ trách điều kiện khí hậu/đất/sinh thái; Module 39 phụ trách áp dụng các điều kiện đó vào mô hình sản xuất và kinh tế nông nghiệp.
